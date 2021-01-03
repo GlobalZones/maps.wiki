@@ -1,6 +1,6 @@
 __TOC__
 
-==Desain==
+==Skema==
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
 
@@ -12,7 +12,7 @@ Ini akan kita ''[[Collections#destinasi|terjemahkan]]'' kedalam bentuk program d
 
 [[Home|<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=500>]]
 
-==Skema==
+==Desain==
 
 ```json
 Twin Primes: 
