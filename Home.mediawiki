@@ -16,6 +16,10 @@ Untuk implementasinya saya gunakan proses pembelajaran yang bisa Anda dapatkan v
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103477085-affb4500-4ded-11eb-9597-e4cb3c079fa6.png width=600>|https://github.com/chetabahana/core]]
 
+* Developer: [[freeCodeCamp.org|https://github.com/freeCodeCamp]]
+* Base Study: [[GitHub Action|https://github.com/chetabahana/core/actions]] & [[Wiki|https://github.com/chetabahana/chetabahana.github.io/wiki/]]
+* Demo: [[Test Page|https://chetabahana.github.io/core/]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
+
 ==Desain==
 
 ```json
