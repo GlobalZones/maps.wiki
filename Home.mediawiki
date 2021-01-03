@@ -12,8 +12,7 @@ Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algo
 
 [[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=500>|https://chetabahana.github.io/core/]]
 
-Untuk implementasinya saya gunakan proses pembelajaran yang bisa Anda dapatkan via freeCodeCamp dimana Anda pun bisa ''[[berkontribusi|https://chetabahana.github.io/core/]]
-]]'' dalam pengembangannya.
+Untuk implementasinya saya gunakan proses pembelajaran yang bisa Anda dapatkan via freeCodeCamp dimana Anda pun bisa ''[[berkontribusi|https://chetabahana.github.io/core/]]'' dalam pengembangannya.
 
 ==Desain==
 
