@@ -63,6 +63,8 @@ layer|  i  |   f
         6   6   6   6   6   6   6   6   6    6    6    6   
 ```
 
+====Primes====
+
 ; 5 + 6 = 11
 
 ```json
@@ -84,7 +86,7 @@ layer|  i  |   f
        {7}
 ```
 
-====Primes====
+====Proses====
 
 ```json
 -----+-----+-----+-----+
@@ -177,7 +179,6 @@ layer|  i  |   f
         1     1     1     1    1     1     1     1     1   
 ```
 
-====Proses====
 ===System===
 
 Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript repository dari '''empat (4)''' angka yaitu (2,3,4,5) dimana sel ke-24 dari ''Skema-139'' adalah juga empat (4).
