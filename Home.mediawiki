@@ -10,7 +10,7 @@ __TOC__
 
 Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]'' kedalam bentuk program dengan mengambil topik ''[[e-Commerce|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]''. Jadi tahap berikutnya adalah menerapkan karakter pada semua kasus.
 
-[[Home|<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=500>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=500>|https://chetabahana.github.io/core/]]
 
 ==Desain==
 
