@@ -199,10 +199,6 @@ Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript rep
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
-
-
-
 ====Filosofi====
 ====Analogi====
 
@@ -213,5 +209,8 @@ Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript rep
 ===Struktur===
 ====Frames====
 ====Delivery====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+
 
 ==''Referensi''==
