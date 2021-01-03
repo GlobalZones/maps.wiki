@@ -4,17 +4,17 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
 
-[[https://user-images.githubusercontent.com/36441664/103477085-affb4500-4ded-11eb-9597-e4cb3c079fa6.png]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png>|https://github.com/MarketLeader/pusblishing/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=800>|https://github.com/MarketLeader/pusblishing/wiki]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]  
 
 Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]'' kedalam bentuk program dengan mengambil topik ''[[e-Commerce|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]''. Jadi tahap berikutnya adalah menerapkan karakter pada semua kasus.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=500>|https://chetabahana.github.io/core/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=600>|https://chetabahana.github.io/core/]]
 
 Untuk implementasinya saya gunakan proses pembelajaran yang bisa Anda dapatkan via freeCodeCamp dimana Anda pun bisa ''[[berkontribusi|https://chetabahana.github.io/core/]]'' dalam pengembangannya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103477085-affb4500-4ded-11eb-9597-e4cb3c079fa6.png width=500>|https://github.com/chetabahana/core]]
 
 ==Desain==
 
