@@ -2,6 +2,44 @@ Welcome to the core wiki!
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
 
+
+```json
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (5) 
+  1  +-----+       } 12   
+     |  2  | (7)        
+-----+-----+------      
+     |  3  |({11}) 
+  2  +-----+       } 24 
+     |  4  |({13})       
+-----+-----+------   
+     |  5  | (17) 
+  3  +-----+       } 36
+     |  6  | (19)
+-----+-----+------
+```
+
+Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript repository dari '''empat (4)''' angka yaitu (2,3,4,5) dimana sel ke-24 dari ''Skema-139'' adalah juga empat (4).
+
+; 1 + 2 + 3 + 4 = 10 = 6 + 4
+
+```json
+            0   1   2   3  {4}  5   6   7    8   9   {10}
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+
+  #8  |------ {5®} -------|------------ {7®} ------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
 
