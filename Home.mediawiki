@@ -65,6 +65,8 @@ layer|  i  |   f
 
 ===Frame===
 
+==Struktur==
+
 Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript repository dari '''empat (4)''' angka yaitu (2,3,4,5) dimana sel ke-24 dari ''Skema-139'' adalah juga empat (4).
 
 ; 1 + 2 + 3 + 4 = 10 = 6 + 4
@@ -75,8 +77,6 @@ Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript rep
  repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}|
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
 ```
-
-==Struktur==
 
 ===Skema===
 
