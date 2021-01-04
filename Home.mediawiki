@@ -346,8 +346,6 @@ True Prime Pairs:
                     Δ                 Δ                 Δ       
 ```
 
-[[https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg]]
-
 ====Theory====
 
 Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka 
@@ -428,6 +426,8 @@ True Prime Pairs:
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-------+                ---
        21    22    23    24    25    26    27    28    29
 ```
+
+[[https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg]]
 
 ====Outline====
 
