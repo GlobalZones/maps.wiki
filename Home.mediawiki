@@ -67,7 +67,7 @@ layer|  i  |   f
 
 Alokasi keenam angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'' yaitu bilangan prima dengan selisih dua (2):
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
 
 Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existensi angka enam (6) melainkan ''tigapuluh enam (36)'' seperti di ''[[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
 
