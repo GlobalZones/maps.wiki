@@ -82,7 +82,7 @@ Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexag
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
 
-Formasi ini akan kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' dari objek yang diulas di bagian sebelumnya. Katena angka enam (6) muncul dua (2) kali maka dalam projek ini objek utamanya adalah duabelas (12) repository (lihat pojok kanan atas).
+Karena disini kemunculan angka 36 diinisiasi oleh angka enam (6)  sebanyak dua (2) kali maka dalam projek ini objek utamanya adalah duabelas (12) repository (lihat pojok kanan atas).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
@@ -112,6 +112,8 @@ Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya
 ```
 
 [[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
+
+Formasi ini akan kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' dari objek yang diulas di bagian sebelumnya. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
