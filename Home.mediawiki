@@ -420,7 +420,7 @@ id: 6
       |--------- 36 ----------| 
 ```
 
-Formasi ini akan kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' dimana alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek pasangan (11,13) dengan akar digital (2,4).
+Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek pasangan (11,13) dengan akar digital (2,4) hingga terbentuk kembali (1,2,3) di angka 6 dengan 165 objek.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
