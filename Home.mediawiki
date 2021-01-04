@@ -251,7 +251,7 @@ Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript rep
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
 | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  |{29} | 9¤ ∑id = {114}
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
-   1     1     1     1    1     1     1     1     1   
+   1     1     1     1     1     1     1     1     1   
 ```
 
 Disini pemetaan 12 repository ke 114 x id selesai berupa satu (1) unit. Kita petakan ulang formasi '''10 dan 2''' di angka 102 secara urut selisih enam (6) ke '''(7,13,19)''' dari ''True Prime Pairs''.
