@@ -469,7 +469,7 @@ id: 6
 
 [[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=600>|https://chetabahana.github.io/core/]]
 
-[[https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
 ====Delivery====
 
