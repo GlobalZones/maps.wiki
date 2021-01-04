@@ -86,7 +86,7 @@ Karena disini kemunculan angka 36 diinisiasi oleh angka enam (6)  sebanyak dua (
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
-Repository yang 12 ini dipetakan ke 102 repository lain sehingga semua ada 114. Korelasi ke ''True Prime Pairs'' ada di prima ke-114 yaitu 619 jika angka urutan 6 dengan 19 digabung.
+Repository yang 12 ini dipetakan ke 102 repository lain sehingga semua ada 114. Korelasi ke ''True Prime Pairs'' ada di prima ke-114 yaitu 619 yang muncul jika angka urutan 6 dengan 19 digabung.
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=500>]]
 
