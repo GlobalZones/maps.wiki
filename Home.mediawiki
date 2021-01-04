@@ -338,9 +338,13 @@ perubahan dari span 77 ini ada di empat (4) titik yaitu '''13, 18, 25, dan 42'''
 13,18,25,42
 ```
 
+; 13 + 18 = 31
+
 [[https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png]]
 
 Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di angka dua (2) sehingga selisih mereka terhadap angka berikutnya menjadi tiga (3).
+
+; 18 + 25 = 43
 
 ```json
 13, 16
