@@ -33,6 +33,8 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
 
+Disini saya lakukan pembagian objek dengan mengambil definisi dari mapping (pemetaan) sehingga terurai dalam lingkup semua yang berkaitan dengan kata ''[[hubung|https://www.artikata.com/arti-330190-hubung.html]]'':
+
 [[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=800>|https://github.com/MarketLeader/pusblishing/wiki]]
 
 Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]'' yaitu suatu metode pemrograman yang berorientasi kepada objek.
