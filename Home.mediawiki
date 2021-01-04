@@ -443,8 +443,6 @@ True Prime Pairs:
 |--------------------------- 12¤ ---------------------------|
 ```
 
-[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
-
 ```json
      2,60,40
         Δ
@@ -480,6 +478,8 @@ True Prime Pairs:
       | 6   6   6   6   6 | 6 |  6   6   6    6    6    6   
       |--------- 36 ----------| 
 ```
+
+[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
 Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
