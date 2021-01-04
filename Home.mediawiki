@@ -19,6 +19,12 @@
   </tbody>
 </table>
 
+[[<img src=https://user-images.githubusercontent.com/36441664/103477085-affb4500-4ded-11eb-9597-e4cb3c079fa6.png>|https://github.com/chetabahana/core]]
+
+* Developer: [[freeCodeCamp.org|https://github.com/freeCodeCamp]]
+* Base Study: [[GitHub Action|https://github.com/chetabahana/core/actions]] & [[Wiki|https://github.com/chetabahana/chetabahana.github.io/wiki#Desain]]
+* Demo: [[Test Page|https://chetabahana.github.io/core/]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
+
 __TOC__
 
 ==Metode==
@@ -36,12 +42,6 @@ Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algo
 [[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=600>|https://chetabahana.github.io/core/]]
 
 Untuk implementasinya saya gunakan proses pembelajaran yang bisa Anda dapatkan via '''''[[freeCodeCamp|https://github.com/freeCodeCamp/freeCodeCamp]]''''' dimana Anda pun bisa ''[[berkontribusi|https://chetabahana.github.io/core/]]'' dalam pengembangannya.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/103477085-affb4500-4ded-11eb-9597-e4cb3c079fa6.png width=600>|https://github.com/chetabahana/core]]
-
-* Developer: [[freeCodeCamp.org|https://github.com/freeCodeCamp]]
-* Base Study: [[GitHub Action|https://github.com/chetabahana/core/actions]] & [[Wiki|https://github.com/chetabahana/chetabahana.github.io/wiki#Desain]]
-* Demo: [[Test Page|https://chetabahana.github.io/core/]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
 
 ===Model===
 
