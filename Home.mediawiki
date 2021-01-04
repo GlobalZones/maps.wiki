@@ -258,6 +258,29 @@ Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript rep
 
 ==Realisasi==
 
+Repository yang 12 ini dipetakan ke 102 repository lain sehingga semua ada 114. Korelasi ke ''True Prime Pairs'' ada di prima ke-114 yaitu 619 yang muncul jika angka urutan 6 dengan 19 digabung.
+
+; 6 & 19 = 619 = 114th prime
+
+```json
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (5) 
+  1  +-----+       } 12   
+     |  2  | (7)        
+-----+-----+------      
+     |  3  | (11) 
+  2  +-----+       } 24 
+     |  4  | (13)       
+-----+-----+------   
+     |  5  | (17) 
+  3  +-----+       } 36
+     | {6} |({19})
+-----+-----+------
+```
 
 ===Logics===
 
@@ -383,8 +406,6 @@ id: 6
  7 |{156}|{165} Δ9
 ---+-----+-----
 ```
-
-Repository yang 12 ini dipetakan ke 102 repository lain sehingga semua ada 114. Korelasi ke ''True Prime Pairs'' ada di prima ke-114 yaitu 619 yang muncul jika angka urutan 6 dengan 19 digabung.
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=500>]]
 
