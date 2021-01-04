@@ -82,7 +82,7 @@ Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexag
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
 
-Formasi ini akan kita gunakan untuk koneksi dari objek yang diulas di bagian sebelumnya. Dalam projek ini objek utamanya adalah Mapping dari 12 repository (lihat pojok kanan atas).
+Formasi ini akan kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' dari objek yang diulas di bagian sebelumnya. Dalam projek ini objek utamanya adalah 12 repository (lihat pojok kanan atas).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
