@@ -19,7 +19,7 @@
   </tbody>
 </table>
 
-'''''[[Core|https://github.com/chetabahana/core]]''''' merupakan inti dari ''[[Chetabahana Project|https://github.com/MarketLeader]]''. Untuk implementasinya saya metode yang bisa Anda dapatkan via '''''[[freeCodeCamp|https://github.com/freeCodeCamp/freeCodeCamp]]''''' dimana Anda pun bisa ''[[berkontribusi|https://chetabahana.github.io/core/]]'' dalam pengembangannya.
+'''''[[Core|https://github.com/chetabahana/core]]'''''adalah inti dari ''[[Chetabahana Project|https://github.com/MarketLeader]]''. Untuk implementasinya digunakan metode yang bisa Anda dapatkan via '''''[[freeCodeCamp|https://github.com/freeCodeCamp/freeCodeCamp]]''''' dimana Anda pun bisa ''[[berkontribusi|https://chetabahana.github.io/core/]]'' dalam pengembangannya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103477085-affb4500-4ded-11eb-9597-e4cb3c079fa6.png>|https://github.com/chetabahana/core]]
 
