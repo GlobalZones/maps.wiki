@@ -593,7 +593,7 @@ Berikut keistimewaan angka ''[[duapuluh delapan (28)|https://primes.utm.edu/curi
 
 </blockquote>''
 
-[[#|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=700>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=700>|https://github.com/chetabahana/core/wiki/26#Skema]]
 
 Berikutnya (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
