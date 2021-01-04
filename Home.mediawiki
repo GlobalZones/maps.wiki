@@ -69,7 +69,6 @@ Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existens
 * The smallest number which is the sum of two distinct odd primes in four ways (36 = 5 + 31 = 7 + 29 = 13 + 23 = 17 + 19).
 * The smallest square that is the sum of a Twin prime pair {17, 19}.
 * The smallest number expressible as the sum of consecutive primes in two ways (5 + 7 + 11 + 13 and 17 + 19).
-* The smallest square n such that if you square the n first prime numbers and add them up, the result is a prime number.
 * 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
 </blockquote>''
 
