@@ -308,6 +308,8 @@ True Prime Pairs:
 ```
 
 ```json
+       102
+        Δ
 -----+-----+-----+-----+-----+
  19¨ |  1  |  2  |  3  |  4  | 4¤
 -----+-----+-----+-----+-----+
@@ -326,6 +328,8 @@ True Prime Pairs:
 ```
 
 ```json
+       102
+        Δ
 -----+-----+-----+-----+-----+                                               ---
  19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
 -----+-----+-----+-----+-----+                                                |
@@ -347,6 +351,8 @@ True Prime Pairs:
 ```
 
 ====Theory====
+
+id = 122
 
 Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka 
 perubahan dari span 77 ini ada di empat (4) titik yaitu '''13, 18, 25, dan 42'''.
