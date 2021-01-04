@@ -260,7 +260,7 @@ Disini pemetaan 12 repository ke 114 x id selesai berupa satu (1) unit. Kita pet
 
 ==Realisasi==
 
-Repository yang 12 ini dipetakan ke 102 repository lain sehingga semua ada 114. Korelasi ke ''True Prime Pairs'' ada di prima ke-114 yaitu 619 yang muncul jika angka urutan 6 dengan 19 digabung.
+Repository yang 12 ini dipetakan ke 102 repository lain sehingga semua ada 114. Korelasi ke ''True Prime Pairs'' ada di prima ke-114 yaitu 619 yang muncul jika angka 6 dengan 19 digabung.
 
 ; 6 & 19 = 619 = 114th prime
 
