@@ -386,6 +386,8 @@ Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di a
 42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
 ```
 
+Prosesnya 13 ditarik (2,3) ke 18 kemudian (2,5) ke 25 ketemu di miror 71 ke 17 menjadi 42 maka urutannya adalah (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -438,8 +440,6 @@ True Prime Pairs:
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-------+                ---
        21    22    23    24    25    26    27    28    29
 ```
-
-Prosesnya 13 ditarik (2,3) ke 18 kemudian (2,5) ke 25 ketemu di miror 71 ke 17 menjadi 42 maka urutannya adalah (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
 ====Outline====
 
