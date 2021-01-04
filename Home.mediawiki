@@ -540,7 +540,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+
 ```
 
-Pola ini adalah skema angka '''2 dan 3''' ke angka 68 via 86 dari 43 dimana 4³ = 8² sehingga terjadi mirror dari angka 8, 16, 23, 26 dan 28 yang akar digitalnya sepuluh (10) ke formasi '''2 dan 5'''.
+Pola ini adalah '''2 dan 3''' ke angka 68 via 86 (mirror) 43 dimana 4³ = 8² = 64 dari angka 8, 16, 23, 26 dan 28 yang akar digitalnya sepuluh (10) ke formasi '''2 dan 5''' via 27.
 
 Berikut keistimewaan angka ''[[delapan (8)|https://primes.utm.edu/curios/page.php/8.html]]'':
 
