@@ -552,7 +552,7 @@ Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' 
 
 Hal ini tak lain adalah peran mereka dalam skema bilangan² prima kembar dimana kedua angka ini terhubung via 25+1 dan (6,6) ke 66 ke angka ''[[26#Pola|duapuluh enam (26)]]''.
 
-Pola ini adalah '''2 dan 3''' ke angka 68 via 86 (mirror) 43 dimana 4³ = 8² = 64 dari angka 8, 16, 23 ke '''26 dan 28''' selisih Δ2 di akar digital (8,10) dan π(π(109)) = 10 ke formasi '''2 dan 5''' via 27.
+Pola ini adalah '''2 dan 3''' ke angka 68 via 86 (mirror) 43 dimana 8<sup>2</sup> = 4<sup>3</sup> = 2<sup>6</sup> = 64 dari angka 8, 16, 23 ke '''26 dan 28''' selisih Δ2 di akar digital (8,10) dan π(π(109)) = 10 ke formasi '''2 dan 5''' via 27.
 
 Berikut keistimewaan angka ''[[delapan (8)|https://primes.utm.edu/curios/page.php/8.html]]'':
 
