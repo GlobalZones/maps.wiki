@@ -359,6 +359,8 @@ id = 122
 Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka 
 perubahan dari span 77 ini ada di empat (4) titik yaitu '''13, 18, 25, dan 42'''.
 
+[[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
+
 ; 42 + 6x12 = 42 + 72 = 114
 
 ```json
@@ -439,12 +441,6 @@ True Prime Pairs:
 
 ====Outline====
 
-Yang khusus disini adalah bahwasanya ada dua angka dominan yaitu dua (2) dan enam (6) sedangkan prosesnya adalah dari 2 ke 5 berlanjut hingga berujung di angka '''25 ke 66'''.
-
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
-
-Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
-
 ; 71 + 68 = 139
 
 ```json
@@ -499,6 +495,12 @@ Scheme 13:9
 |--------------------------- 192 ---------------------------|
 |--------------------------- 12¤ ---------------------------|
 ```
+
+Yang khusus disini adalah bahwasanya ada dua angka dominan yaitu dua (2) dan enam (6) sedangkan prosesnya adalah dari 2 ke 5 berlanjut hingga berujung di angka '''25 ke 66'''.
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
 
 ; Φ(1,4,3) = 13 + 2<sup>6</sup> = 77
 
