@@ -684,6 +684,33 @@ id: 6
       | 2 + 5 = 7 |
 ```
 
+; 73 x id
+* id: 1 sd 7
+* id: 8 sd 31
+* id: 32 sd 73
+
+; 21 x id
+* id: 74 sd 84
+* id: 85 sd 94
+
+; 19 x id
+* id: 95 sd 106
+* id: 106 sd 114
+
+; 8 x id
+* id: 115
+* id: 116 sd 121
+
+; 14 x id
+* id: 122 sd 135
+
+; 20 x id
+* id: 136 sd 155
+
+; 10 x id
+* id: 156 sd 165
+
+
 Berdasarkan pemetaan pada projek ini yaitu '''''[[Mapping#Penelusuran|Skema-1729]]''''' maka pola dari angka '''dua (2)''' muncul dari bangun lingkaran ke bidang persegi seperti ini:
 
 ''<blockquote>Squaring the circle:<br>
