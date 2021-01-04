@@ -281,48 +281,6 @@ True Prime Pairs:
 |--------------------------- 12¤ ---------------------------|
 ```
 
-====Outline====
-
-Pada [[13#Logics|literatur]] yang saya jadikan referensi maka angka 13 merupakan level terakhir pembentukan kromosom dimana kita sudah bahas bahwa formasinya adalah proses dari '''[[13#Khusus|22 ke 23]]'''. 
-
-Hal ini bisa dijelaskan dengan tabel dari Faktor Replikasi dengan jumlah seluruhnya ''[[duapuluh sembilan (29)|https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png]]''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
-
-[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
-
-Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka 1771 berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor ''[[41|empatpuluh satu (41)]]'' ada di ujung kanan atas dengan angka tunggal 2009.
-
-```json
-+------+------+------+------+------+------+------+------+
-| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6¤ ---+
-+------+------+------+------+------+------+------+------+       | 86
-| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8¤ ---+ 
-+------+------+------+------+------+------+------+------+ 
-                     | 2057 | 2023 | 1547 | 1309 |  833 | 5¤ ---+  
-                     +------+------+------+------+------+       | 35
-                                   | 1729 | 1463 |  931 | 3¤ ---+  
-                                   +------+------+------+
-                                   | 2093 | 1771 | 1127 | 3¤ ---+    
-                                   +------+------+------+       |
-                                                 | 1421 | 1¤ ---+
-                                                 +------+       |    
-                                                 | 1519 | 1¤    | 43 
-                                                 +------+       |    
-                                                 | 1813 | 1¤    |
-                                                 +------+       |
-                                                 | 2009 | 1¤ ---+
-                                                 +------+
-Replicants:
-7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
-```
-
-Angka 41 merupakan mirror dari 14 atau jumlah dari angka rangkap 77. Skema rangkap ini yang membawa 86 ke mirrornya yaitu 68 dimana selisih kedua angka ini persis ''[[22#Pola|duapuluh dua (22)]]''.
-
-Maka antara keduanya terjadi perkawinan vektor di angka ''[[50#Pola|limapuluh (50)]]'' via angka tiga (3) dan (5) dari gabungan silang 35 ke angka perkalian 15 yang memiliki korelasi dengan modulus 30.
-
-Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formasi 35 hasilnya secara keseluruhan adalah transformasi 5' dan 3' di blok 11 ke formasi 3' dan 5' di blok 43.
-
-; 1 + 7 = 8 = 2 x 2 x 2 = 2³ » 23
-
 ```json
 -----+-----+-----+-----+-----+                                               ---
  19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
@@ -344,17 +302,9 @@ Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formas
                     Δ                 Δ                 Δ       
 ```
 
-Pada konfigurasi 43 ini formasi (3,6,9) terbagi kedalam (13,15,15) dan mengantarkan formasi 3' dan 5' ke dua (2) formasi dari 5' dan 3' sehingga secara vektor akan membawa 43 ke 86 tadi.
+====Outline====
 
-Dari skema 2x48 ini akan kita dapatkan transformasi 18 ke 43 secara rangkap ''25+25'' menjadi '''43 ke 68''' yang polaritasnya berujung ke pertemuan vektor '''68 dan 86''' di angka 50.
 
-[[Home#Delegasi|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>]]
-
-Kesimpulannya transformasi dari skema 29 dan 43 ke skema 68 dan 86 inilah yang memfasilitasi skema 3' dan 5' untuk menjadi rangkap 5' dan 3'.
-
-Inilah yang saya maksud dengn skema replikasi.<br>Lalu apa peran dari angka 13 disini?
-
-Kita akan bahas dengan menelusuri formasi pada Level-13 yaitu urutan 64.
 
 ===Struktur===
 
