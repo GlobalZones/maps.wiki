@@ -63,7 +63,7 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari angka enam (6) melainkan '''tigapuluh enam (36)''' seperti di ''[[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
+Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existensi angka enam (6) melainkan '''tigapuluh enam (36)''' seperti di ''[[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
 
 ''<blockquote>
 * The smallest number which is the sum of two distinct odd primes in four ways (36 = 5 + 31 = 7 + 29 = 13 + 23 = 17 + 19).
