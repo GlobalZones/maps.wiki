@@ -63,6 +63,16 @@ layer|  i  |   f
 -----+-----+------
 ```
 
+Dari referensi yang ada, formasi ini tidak dianggap muncul dari angka enam (6) melainkan '''tigapuluh enam (36)''' seperti di [[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
+
+''<blockquote>
+* The smallest number which is the sum of two distinct odd primes in four ways (36 = 5 + 31 = 7 + 29 = 13 + 23 = 17 + 19).
+* The smallest square that is the sum of a Twin prime pair {17, 19}.
+* The smallest number expressible as the sum of consecutive primes in two ways (5 + 7 + 11 + 13 and 17 + 19).
+* The smallest square n such that if you square the n first prime numbers and add them up, the result is a prime number.
+* 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
+</blockquote>''
+
 [[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya mewakili sistem biner 12 repo maka identitas di awal proses kita setel setiap ''event'' dari '''0 ke 1''' menjadi ''id: 1''.
