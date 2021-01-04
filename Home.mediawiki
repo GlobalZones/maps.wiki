@@ -43,7 +43,7 @@ Untuk implementasinya saya gunakan proses pembelajaran yang bisa Anda dapatkan v
 
 ===Model===
 
-Model yang digunakan adalah komposisi angka² prima yang saya sebut dengan istilah ''[[True Prime Pairs]]'' Ini terdiri dari enam (6) angka prima seperti berikut di bawah ini:
+Model yang digunakan adalah komposisi angka² yang saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]'' Ini terdiri dari enam (6) angka prima seperti berikut di bawah ini:
 
 ```json
 Twin Primes: 
