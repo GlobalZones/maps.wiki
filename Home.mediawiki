@@ -329,30 +329,6 @@ True Prime Pairs:
 
 ====Theory====
 
-Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka 
-perubahan dari span 77 ini ada di empat (4) titik yaitu '''13, 18, 25, dan 42'''.
-
-```json
-2,10
-5,7,17
-13,18,25,42
-```
-
-; 13 + 18 = 31
-
-[[https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png]]
-
-Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di angka dua (2) sehingga selisih mereka terhadap angka berikutnya menjadi tiga (3).
-
-; 18 + 25 = 43
-
-```json
-13, 16
-18, 21, 23
-25, 28, 30, 32, 34, 36, 38, 40,
-42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
-```
-
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -397,6 +373,21 @@ True Prime Pairs:
 
 ====Outline====
 
+Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka 
+perubahan dari span 77 ini ada di empat (4) titik yaitu '''13, 18, 25, dan 42'''.
+
+```json
+2,10
+5,7,17
+13,18,25,42
+```
+
+; 13 + 18 = 31
+
+[[https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png]]
+
+Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di angka dua (2) sehingga selisih mereka terhadap angka berikutnya menjadi tiga (3).
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -405,10 +396,19 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |  7 | 11 | 13 | 17 |{19}| 17 | 12 | 11 | 19 | 18 | 43 | ∑id = {155}
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|--- 12 --|--- 24 --| 17 |----- 48 -----|------ 48 ----| 43 |
+|--- 12 --|--- 24 --|-- 36 ---|--------- {77}----------| 43 |
 |---------- 53 ----------|------------ 96 -------------| 43 |
 |--------------------------- 192 ---------------------------|
 |--------------------------- 12¤ ---------------------------|
+```
+
+; 18 + 25 = 43
+
+```json
+13, 16
+18, 21, 23
+25, 28, 30, 32, 34, 36, 38, 40,
+42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
 ```
 
 ```json
