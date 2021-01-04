@@ -443,7 +443,7 @@ Yang khusus disini adalah bahwasanya ada dua angka dominan yaitu dua (2) dan ena
 
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
-Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs''.
+Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
 
 ; 71 + 68 = 139
 
@@ -548,8 +548,6 @@ True Prime Vektors ζ(s):
 ----------------------+-----+
 ```
 
-Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
-
 Hal ini tak lain adalah peran mereka dalam skema bilangan² prima kembar dimana kedua angka ini terhubung via 25+1 dan (6,6) ke 66 ke angka ''[[26#Pola|duapuluh enam (26)]]''.
 
 Pola ini adalah '''2 dan 3''' ke angka 68 via 86 (mirror) 43 dimana 8<sup>2</sup> = 4<sup>3</sup> = 2<sup>6</sup> = 64 dari angka 8, 16, 23 ke '''26 dan 28''' selisih Δ2 di akar digital (8,10) dan π(π(109)) = 10 ke formasi '''2 dan 5''' via 27.
@@ -599,6 +597,8 @@ Berikutnya (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
 Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
 kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
+
+Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs''.
 
 ===Struktur===
 
