@@ -592,7 +592,7 @@ Hal ini tak lain adalah peran mereka dalam skema bilangan² prima kembar dimana 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Pola]]
 
-Prosesnya 13 ditarik (2,3) ke 18 kemudian (2,5) ke 25 ketemu miror 71 ke 17 menjadi 42 maka urutannya adalah (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
+Prosesnya 13 ditarik (2,3) ke 18 kemudian (2,5) ke 25 ketemu di miror 71 ke 17 menjadi 42 maka urutannya adalah (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
 Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
 kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
