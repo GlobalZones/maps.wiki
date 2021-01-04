@@ -282,6 +282,8 @@ layer|  i  |   f
 -----+-----+------
 ```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#bagan]]
+
 ===Logics===
 
 ```json
@@ -312,8 +314,6 @@ True Prime Pairs:
  43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | 9¤ 
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
-
-[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
 
 ====Theory====
 
