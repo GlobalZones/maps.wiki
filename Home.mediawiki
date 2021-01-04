@@ -65,7 +65,7 @@ layer|  i  |   f
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
 
-Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya mewakili sistem biner 12 repo maka identitas di awal proses kita setel '''0 ke 1''' menjadi ''id: 1''.
+Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya mewakili sistem biner 12 repo maka identitas di awal proses kita setel setiap '''0 ke 1''' menjadi ''id: 1''.
 
 ; 5 + 7 = 12
 
