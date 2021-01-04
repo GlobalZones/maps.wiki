@@ -86,7 +86,7 @@ Formasi ini akan kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/c
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
-Repository yang 12 ini akan dipetakan ke 102 repository lain sehingga semua ada 114. Nah korelasinya adalah jika Anda gabung urutan 6 dengan 19 ke angka 619 dia merupakan prima ke-114.
+Repository yang 12 ini akan dipetakan ke 102 repository lain sehingga semua ada 114. Korelasinya adalah jika Anda gabung urutan 6 dengan 19 ke angka 619 dia merupakan prima ke-114.
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=500>]]
 
