@@ -86,6 +86,8 @@ Formasi ini akan kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/c
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
+Repository yang berjumlah 12 ini akan terkoneksi dengan 102 repository lainnya sehingga jumlah seluruhnya akan ada 114. Koneksi ini yang kita petakan via angka² prima tadi.
+
 [[#|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=500>]]
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya mewakili sistem biner 12 repo maka identitas di awal proses kita setel setiap ''event'' dari '''0 ke 1''' menjadi ''id: 1''.
