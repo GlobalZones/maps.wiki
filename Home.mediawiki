@@ -43,6 +43,8 @@ Untuk implementasinya saya gunakan proses pembelajaran yang bisa Anda dapatkan v
 
 ===Model===
 
+Model yang digunakan adalah komposisi angka² prima yang saya sebut dengan istilah ''[[True Prime Pairs]]'' Ini terdiri dari enam (6) angka prima seperti berikut di bawah ini:
+
 ```json
 Twin Primes: 
 (5,7), (11,13), (17,19)
