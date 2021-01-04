@@ -256,6 +256,8 @@ Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript rep
    1     1     1     1    1     1     1     1     1   
 ```
 
+Sampai disini pemetaan 12 repository ke angka 114xid selesai.
+
 ==Realisasi==
 
 Repository yang 12 ini dipetakan ke 102 repository lain sehingga semua ada 114. Korelasi ke ''True Prime Pairs'' ada di prima ke-114 yaitu 619 yang muncul jika angka urutan 6 dengan 19 digabung.
