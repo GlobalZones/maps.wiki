@@ -111,8 +111,6 @@ Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya
         6   6   6   6   6 | 6   6   6   6    6    6    6   
 ```
 
-[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
-
 Formasi ini akan kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' dari objek yang diulas di bagian sebelumnya. 
 
 ====Primes====
@@ -139,6 +137,8 @@ Formasi ini akan kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/c
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
        {7}
 ```
+
+[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
 
 ====Proses====
 
