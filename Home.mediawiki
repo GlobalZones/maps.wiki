@@ -157,6 +157,8 @@ Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript rep
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
 ```
 
+[[https://user-images.githubusercontent.com/36441664/72667103-cd06fe80-3a4a-11ea-85fe-c75d551fa049.jpg]]
+
 ===System===
 
 ```json
