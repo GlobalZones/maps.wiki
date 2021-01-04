@@ -82,6 +82,8 @@ Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexag
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
+
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya mewakili sistem biner 12 repo maka identitas di awal proses kita setel setiap ''event'' dari '''0 ke 1''' menjadi ''id: 1''.
 
 ; 5 + 7 = 12
