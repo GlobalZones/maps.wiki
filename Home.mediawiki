@@ -456,6 +456,8 @@ id: 6
 
 ; 6 x 6 = 36
 
+====Frames====
+
 ```json
   #1  |------ {5®} -------|------------  7®  ------------|
 ------+---+---+---+---+---+---+---+---+---+----+----+----+
@@ -466,8 +468,6 @@ id: 6
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
-
-====Frames====
 
 Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
