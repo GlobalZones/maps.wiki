@@ -675,6 +675,15 @@ id: 6
 ---+-----+-----
 ```
 
+```json
+|------ {5®} -------|------------  7®  ------------|
++---+---+---+---+---+---+---+---+---+----+----+----+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}|
++---+---+---+---+---+---+---+---+---+----+----+----+
+      Δ           Δ
+      | 2 + 5 = 7 |
+```
+
 Berdasarkan pemetaan pada projek ini yaitu '''''[[Mapping#Penelusuran|Skema-1729]]''''' maka pola dari angka '''dua (2)''' muncul dari bangun lingkaran ke bidang persegi seperti ini:
 
 ''<blockquote>Squaring the circle:<br>
