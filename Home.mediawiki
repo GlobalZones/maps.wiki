@@ -574,6 +574,10 @@ Berikut keistimewaan angka ''[[duapuluh delapan (28)|https://primes.utm.edu/curi
 
 </blockquote>''
 
+[[#|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=700>]]
+
+Berikutnya (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
+
 ===Struktur===
 
 ; 6 x 6 = 36
@@ -647,8 +651,6 @@ id: 6
  7 |{156}|{165} Δ9
 ---+-----+-----
 ```
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=500>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
