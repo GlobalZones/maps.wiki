@@ -548,8 +548,6 @@ True Prime Vektors ζ(s):
 ----------------------+-----+
 ```
 
-Hal ini tak lain adalah peran mereka dalam skema bilangan² prima kembar dimana kedua angka ini terhubung via 25+1 dan (6,6) ke 66 ke angka ''[[26#Pola|duapuluh enam (26)]]''.
-
 Pola ini adalah '''2 dan 3''' ke angka 68 via 86 (mirror) 43 dimana 8<sup>2</sup> = 4<sup>3</sup> = 2<sup>6</sup> = 64 dari angka 8, 16, 23 ke '''26 dan 28''' selisih Δ2 di akar digital (8,10) dan π(π(109)) = 10 ke formasi '''2 dan 5''' via 27.
 
 Berikut keistimewaan angka ''[[delapan (8)|https://primes.utm.edu/curios/page.php/8.html]]'':
@@ -591,14 +589,14 @@ Berikut keistimewaan angka ''[[duapuluh delapan (28)|https://primes.utm.edu/curi
 
 </blockquote>''
 
+Hal ini tak lain adalah peran mereka dalam skema bilangan² prima kembar dimana kedua angka ini terhubung via 25+1 dan (6,6) ke 66 ke angka ''[[26#Pola|duapuluh enam (26)]]''.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Pola]]
 
 Berikutnya (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
 Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
 kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
-
-Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs''.
 
 ===Struktur===
 
@@ -652,6 +650,10 @@ True Prime Pairs:
                     Δ                 Δ                 Δ       
 ```
 
+Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs''.
+
+[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
+
 ====Frames====
 
 ```json
@@ -675,8 +677,6 @@ id: 6
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
-
-[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
 Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
