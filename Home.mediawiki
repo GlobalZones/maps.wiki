@@ -328,7 +328,7 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+  
 ```
 
-Sedangkan angka 43 merupakan angka batas pada putaran hexagon yang ke-2.
+Sedangkan angka 43 merupakan angka batas pada enam (6) putaran hexagon yang ke-2 yaitu 12 putaran sesangkan batas 6 putaran ke-1 ada di angka 19 yaitu angka ujung dari ''True Prime Pairs''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#bagan]]
 
