@@ -698,6 +698,8 @@ Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repositor
 
 ====Frames====
 
+Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
+
 ```json
 id: 6
 
@@ -747,8 +749,6 @@ id: 6
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 
-Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
-
 ; 73 x id
 * id: 1 sd 7
 * id: 8 sd 31
@@ -779,11 +779,11 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 ; 10 x id
 * id: 156 sd 165
 
+<br>Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+
 Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewakili repository via 6 putaran minor hexagon 72 x id: 2 sd 73 yang diintegrasikan via tujuh (7) alur di atas.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
-
-Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://chetabahana.wordpress.com]]
 
