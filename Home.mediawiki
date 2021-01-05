@@ -296,6 +296,8 @@ layer|  i  |   f
 
 Karenanya skema yang akan kita lakukan adalah melakukan lagi enam (6) kali putaran dari angka 114 ini agar didapatkan korelasi dengan gabungan indeks dan angka dari ''True Prime Pairs''.
 
+; 31 = 11th prime
+
 ```json
  i  |  n |  i&n | 114i |  Δ
 ----+----+------+------+-----
@@ -313,6 +315,8 @@ Karenanya skema yang akan kita lakukan adalah melakukan lagi enam (6) kali putar
 ----+----+------+------+-----
  ∑  | 72 | 1902 | 2394 | 492
 ```
+
+Hasilnya kita dapatkan urutan pada digit pertama mulai angka 31 di baris ke-3 dimana dia adalah bilangan prima ke-11. Sedangkan angka 43 merupakan angka batas pada putaran hexagon yang ke-2.
 
 ```json
 True Prime Pairs:
