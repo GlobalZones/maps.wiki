@@ -831,7 +831,7 @@ Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algo
 
 [[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=600>|https://chetabahana.github.io/core/]]
 
-Dengan menerapkan skema ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari formasi output via tata letak di ''[[https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll_Liquid]]'' via file ''[[Collections|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections]]'':
+Dengan menerapkan skema ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran formasi output via tata letak dari ''[[Jekyll_Liquid|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid]]'' dan file ''[[Collections|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#Layout]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
