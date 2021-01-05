@@ -762,6 +762,8 @@ id: 6
 ---+-----+-----
 ```
 
+Angka '''6 dan 7''' akan menjadi prima ke-19 bila digabung ke angka 67 dimana 19 merupakan angka batas dari ''True Prime Pairs'' sehingga menjadi jumlah formasi keseluruhan.
+
 ```json
 |------ {5®} -------|------------  7®  ------------|
 +---+---+---+---+---+---+---+---+---+----+----+----+
@@ -770,6 +772,8 @@ id: 6
       Δ           Δ
       | 2 + 5 = 7 |
 ```
+
+Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 12 repository plus 7 alur. Repository ini dibagi lagi dalam format (5,7), sehingga akhirnya menjadi (5,7,7).
 
 ```json
        102
@@ -790,8 +794,6 @@ id: 6
  43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | 9¤ 
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
-
-Angka '''6 dan 7''' akan menjadi prima ke-19 bila digabung ke angka 67 dimana 19 merupakan angka batas dari ''True Prime Pairs'' sehingga menjadi jumlah formasi keseluruhan.
 
 ; 73 x id
 * id: 1 sd 7
