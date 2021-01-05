@@ -98,7 +98,7 @@ Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexag
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya mewakili sistem biner 12 repo maka identitas di awal proses kita setel setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' dari '''0 ke 1''' menjadi ''id: 1''.
 
-; 5 + 7 = 12
+; 12 / 6 = 2 = 1st prime
 
 ```json
   #1  |------ {5®} -------|------------ {7®} ------------|
