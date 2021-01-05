@@ -807,6 +807,26 @@ Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 
 |--------------------------- 12¤ ---------------------------|
 ```
 
+Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki#theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |   15 |  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 | {31}|  139 |  41 | {98}
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 | {43}|  286 | 200 |  86
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 |  53 | {157}|  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 | {65}|  786 | 192 | 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
+```
+
 ; 73 x id
 * id: 1 sd 7
 * id: 8 sd 31
@@ -843,7 +863,51 @@ Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://git
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]
 
-<br>Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 » 6®
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36 » 6'®
+     |  6  | 19
+-----+-----+---------
+
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        ----------
+| 102 |   1 |   - |   - |   - |   - |   - | {11}| 114     5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----
+|   - |   - | 200 |   - |   - |   - |   - | {47}| 247     7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        ----- 
+|   - |   - |   - | {40}|   1 |   - |   - | {98}| 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----
+|   - |   - |   - |   - |   - | 200 |   - | {86}| 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        -----------
+|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}    17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        ----- 
+|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}    19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        -----------
+  168 |  31   208   {90}|  31   208    50 | 943 |{1729}  
+                     Δ
+                   77|78
+```
+
+Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
@@ -868,26 +932,6 @@ Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.gi
 ; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>|https://chetabahana.github.io/feed.json]]
-
-Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki#theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
-
-```json
- i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
-----+----+------+------+-----+------+-----+-----
- 1  |  5 |   15 |  114 |  99 |  114 | 103 | {11}
-----+----+------+------+-----+------+-----+-----
- 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
-----+----+------+------+-----+------+-----+-----
- 3  | 11 |  311 |  342 | {31}|  139 |  41 | {98}
-----+----+------+------+-----+------+-----+-----
- 4  | 13 |  413 |  456 | {43}|  286 | 200 |  86
-----+----+------+------+-----+------+-----+-----
- 5  | 17 |  517 |  570 |  53 | {157}|  50 | 107
-----+----+------+------+-----+------+-----+-----
- 6  | 19 |  619 |  684 | {65}|  786 | 192 | 594
-----+----+------+------+-----+------+-----+-----
- ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
-```
 
 Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]'' kedalam bentuk program dengan mengambil topik ''[[e-Commerce|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]''. Jadi tahap berikutnya adalah menerapkan karakter pada semua kasus.
 
