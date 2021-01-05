@@ -845,7 +845,7 @@ Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://git
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]
 
-====Grounds====
+====Outlook====
 
 Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.github.io/feed.json]]''. Kita buat '''10 vs 12''' susunan angka sehingga output dari angka enam (6) ada di urutan ke empat (4). Detilnya bisa Anda simak di ''[[Publishing|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]''.
 
