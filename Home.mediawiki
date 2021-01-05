@@ -294,14 +294,14 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Karenanya skema yang akan kita lakukan adalah melakukan lagi enam (6) kali putaran terhadap angka 114 ini ke gabungan indeks dan angka dari ''True Prime Pairs''.
+Karenanya skema yang akan kita lakukan adalah melakukan lagi enam (6) kali putaran dari angka 114 ini sehingga kita dapatkan korelasi dengan gabungan indeks dan angka dari ''True Prime Pairs''.
 
 ```json
  i  |  n |  i&n | 114i |  Δ
 ----+----+------+------+-----
- 1  |  5 |  {15}|  114 |  99 
+ 1  |  5 |   15 |  114 |  99 
 ----+----+------+------+-----
- 2  |  7 |  {27}|  228 | 201 
+ 2  |  7 |   27 |  228 | 201 
 ----+----+------+------+-----
  3  | 11 |  311 |  342 | {31}
 ----+----+------+------+-----
