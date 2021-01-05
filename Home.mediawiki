@@ -843,7 +843,7 @@ Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://git
 
 ; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
 
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/attribute/wiki/31#Skema]]
 
 ====Outlook====
 
