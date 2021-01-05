@@ -119,6 +119,12 @@ Disini kita dapatkan jumlah putaran untuk 12 repository ini adalah ''tujuhpuluh 
         6   6   6   6   6 | 6   6   6   6    6    6    6   
 ```
 
+Angka 73 merupakan bilangan prima ke-21. Apa yang spesial dengan angka ini. Ada anekdot tentang angka 73 sehubungan dengan keberadaannya sebagai bilangan prima.
+
+''<blockquote>
+Sheldon: "Bilangan terbaik adalah 73. Mengapa? 73 adalah bilangan prima 21. Cerminnya, 37, adalah ke-12 dan cerminnya, 21, adalah hasil perkalian 7 dan 3 ... dan dalam biner 73 adalah palindrom, 1001001, yang mundur adalah 1001001."
+</blockquote>''
+
 Berikutnya kita bahas bagaimana cara menerapkan keenam angka prima ini.
 
 ====Primes====
