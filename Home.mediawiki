@@ -815,6 +815,15 @@ Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipil
 
 [[https://user-images.githubusercontent.com/36441664/86282634-cf7c9f80-bc09-11ea-9ce3-fa247524b00a.png]]
 
+Sampai disini saya kira secara garis besar Anda sudah dapat gambaran bagimana projek ini bisa dikembangkan sehingga dapat diaplikasikan terhadap tujuan yang kita inginkan.
+
+Tentunya uraian² ini masih berupa pengantar dari sistematik program keseluruhan. Jika Anda berminat masuk ke lebih detil dapat Anda simak uraian di halaman ''[[Bentuk#Skema|berikutnya]]''.
+
+Sekian.<br><br>
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
 ==''Referensi''==
 
 <table>
