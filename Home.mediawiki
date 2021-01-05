@@ -734,7 +734,7 @@ True Prime Pairs:
 
 Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs''.
 
-[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png>|https://github.com/chetabahana/flowchart/wiki]]
 
 Dengan demikian secara garis besar proses angka² yang terjadi pada pola dari angka dua (2) ini berhubungan dengan selisih di angka ''[[5#Pola|lima (5)]]'' terhadap angka ''[[7#Pola|tujuh (7)]]'' ke ''[[9#Pola|sembilan (9)]]''.
 
