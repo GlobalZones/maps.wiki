@@ -19,7 +19,7 @@
   </tbody>
 </table>
 
-Berikut ''[[pemetaan (mapping)|https://github.com/chetabahana/chetabahana.github.io/wiki/19]]'' angka '''''[[Tagar (#)|https://github.com/chetabahana/store/search?q=%22sembilan+belas+%2819%29%21&type=Wikis]]''''' kedalam ''[[piramida data|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/_skema/flowchart.json]]'' dari ''[[diagram|https://chetabahana.github.io/#chetabahana-skema?pad=1]]'' berupa [[konsep|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]], detil ''[[bagan|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#Metode]]'' dan ''[[modul²|https://github.com/chetabahana/flowchart/tree/gh-pages]]'' yang dipakai sebagai dasar ''[[pemrograman|https://github.com/chetabahana/chetabahana.github.io/wiki/139#manuscript]]''.
+Berikut ''[[pemetaan (mapping)|https://github.com/chetabahana/chetabahana.github.io/wiki/19]]'' angka '''''[[Tagar (#)|https://github.com/chetabahana/store/search?q=%22Tagar+%28%23%29%22&type=Wikis]]''''' kedalam ''[[piramida data|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/_skema/flowchart.json]]'' dari ''[[diagram|https://chetabahana.github.io/#chetabahana-skema?pad=1]]'' berupa [[konsep|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]], detil ''[[bagan|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#Metode]]'' dan ''[[modul²|https://github.com/chetabahana/flowchart/tree/gh-pages]]'' yang dipakai sebagai dasar ''[[pemrograman|https://github.com/chetabahana/chetabahana.github.io/wiki/139#manuscript]]''.
 
 __TOC__
 
