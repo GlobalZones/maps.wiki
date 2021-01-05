@@ -805,6 +805,26 @@ Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.gi
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>|https://chetabahana.github.io/feed.json]]
 
+Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki/Home#Theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |   15 |  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 | {31}|  139 |  41 | {98}
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 | {43}|  286 | 200 |  86
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 |  53 | {157}|  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 | {65}|  786 | 192 | 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=600>|https://chetabahana.github.io/core/]]
 
 Dengan demikian secara garis besar proses angka² yang terjadi pada pola dari angka dua (2) ini berhubungan dengan selisih di angka ''[[5#Pola|lima (5)]]'' terhadap angka ''[[7#Pola|tujuh (7)]]'' ke ''[[9#Pola|sembilan (9)]]''.
