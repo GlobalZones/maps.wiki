@@ -49,6 +49,8 @@ Metode yang digunakan adalah komposisi angka² sedangkan tujuan yang ingin dicap
 
 Model dari komposisi angka² prima ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''. Ini terdiri dari enam (6) angka prima seperti berikut di bawah ini:
 
+; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 36 + 36 = 72 = 12 x 6
+
 ```json
 Twin Primes: 
 (5,7), (11,13), (17,19)
