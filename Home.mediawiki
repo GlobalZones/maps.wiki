@@ -789,7 +789,7 @@ Pada contoh ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewa
 
 ====Delivery====
 
-Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.github.io/feed.json]]''. Kita buat '''10 vs 12''' susunan angka sehingga output dari angka enam (6) ada di urutan ke empat (4). Detilnya bisa Anda simak di ''[[Publishing#Delegasi|Publishing]]''.
+Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.github.io/feed.json]]''. Kita buat '''10 vs 12''' susunan angka sehingga output dari angka enam (6) ada di urutan ke empat (4). Detilnya bisa Anda simak di ''[[Publishing|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]''.
 
 ; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
 
@@ -803,7 +803,7 @@ Dengan demikian secara garis besar proses angka² yang terjadi pada pola dari an
 
 [[https://user-images.githubusercontent.com/36441664/86282634-cf7c9f80-bc09-11ea-9ce3-fa247524b00a.png]]
 
-[[https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
 ==''Referensi''==
 
