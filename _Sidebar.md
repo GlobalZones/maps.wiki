@@ -18,4 +18,22 @@ You are on the **[[wiki|#]]** of our **repo**
 * [Basis Implementasi](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
 ### [[Daftar Isi|https://github.com/chetabahana/chetabahana.github.io/wiki/6]] ![Chetabahana Project](https://avatars1.githubusercontent.com/u/36441664?f=1&v=3&s=20)
-* [[Beranda|Home]]
+* **[[Beranda|Home]]**
+* [[Bentuk]]
+  * [[Similar]]
+* [[Logics]]
+  * [[Layout]]
+  * [[Typical]]
+* [[Struktur]]
+  * [[Sinergi]]
+  * [[Matriks]]
+  * [[Internal]]
+* [[Interaksi]]
+  * [[Kategori]]
+  * [[Delegasi]]
+  * [[Interface]]
+  * [[Formulasi]]
+* [[Eksternal]]
+  * [[Parameter]]
+  * [[Identifikasi]]
+
