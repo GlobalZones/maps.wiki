@@ -791,7 +791,7 @@ Alur ini adalah koneksi antara 12 repository utama dengan repository² lainnya. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
-Anda juga dapat menarik paket² lain sesuai kebutuhan contohnya dari ''[[freeCodeCamp|https://github.com/chetabahana/core#certifications]]'' yang saya pilih pada repository ''[[Core|https://github.com/chetabahana/core]]'' ini.
+Anda juga dapat menarik paket² lain sesuai kebutuhan contohnya di ''[[freeCodeCamp|https://github.com/chetabahana/core#certifications]]'' yang saya pilih pada repository ''[[Core|https://github.com/chetabahana/core]]'' ini tersedia paket berikut perangkat tes seperti dijelaskan berikut ini:
 
 ''<blockquote>
 You can pull in these test suites through [[freeCodeCamp's CDN|https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js]]. This means you can build these projects on websites like CodePen and Glitch - or even on your local computer's development environment.
