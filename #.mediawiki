@@ -84,6 +84,8 @@ Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 
 
 ====Basis====
 
+Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki#theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
+
 ; 5 + 30 + 30 + 7 + 42 = 114
 
 ```json
@@ -97,8 +99,6 @@ Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 
 |--------------------------- 192 ---------------------------|
 |--------------------------- 12¤ ---------------------------|
 ```
-
-Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki#theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
 
 ; 73 x id
 * id: 1 sd 7
