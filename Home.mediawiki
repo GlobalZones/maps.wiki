@@ -784,6 +784,8 @@ Angka '''6 dan 7''' akan menjadi prima ke-19 bila digabung ke angka 67 dimana 19
 
 Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 12 repository plus 7 alur. Repository ini dibagi lagi dalam format (5,7), sehingga akhirnya menjadi (5,7,7).
 
+; 5 + 30 + 30 + 7 + 42 = 114
+
 ```json
 |---------- 5¤ ----------|--------------- 7¤ ---------------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
