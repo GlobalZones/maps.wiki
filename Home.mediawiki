@@ -110,6 +110,9 @@ Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya
 ------+---+---+---+---+---+---+---+---+---+----+----+----+
         6   6   6   6   6 | 6   6   6   6    6    6    6   
 ```
+Disini kita dapatkan jumlah putaran untuk 12 repository ini adalah ''tujuhpuluh dua (72)'' samap persis dengan jumlah dari enam (6) angka dari ''True Prime Pairs''.
+
+Berikutnya kita bahas bagaimana cara menerapkan keenam angka prima ini.
 
 ====Primes====
 
