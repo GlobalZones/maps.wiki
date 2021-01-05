@@ -125,7 +125,10 @@ Angka 73 merupakan bilangan prima ke-21. Apa yang spesial dengan angka ini. Ada 
 Sheldon: "Bilangan terbaik adalah 73. Mengapa? 73 adalah bilangan prima 21. Cerminnya, 37, adalah ke-12 dan cerminnya, 21, adalah hasil perkalian 7 dan 3 ... dan dalam biner 73 adalah palindrom, 1001001, yang mundur adalah 1001001."
 </blockquote>''
 
-Berikutnya kita bahas bagaimana cara menerapkan keenam angka prima ini.
+Menurut saya masih ada lagi. Yaitu akar digutalnya sepuluh (10).<br>
+Ada apa dengan angka 10?
+
+Berikutnya kita bahas hubungan 10 dengan keenam angka prima ini.
 
 ====Primes====
 
