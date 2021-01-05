@@ -925,8 +925,6 @@ Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewak
 
 Alur ini adalah koneksi antara 12 repository utama dengan repository² lainnya. Detil dari metode untuk integrasinya bisa Anda simak di halaman ''[[Package|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
-
 Anda juga dapat menarik paket² lain sesuai kebutuhan contohnya di ''[[freeCodeCamp|https://github.com/chetabahana/core#certifications]]'' yang saya pilih pada repository ''[[Core|https://github.com/chetabahana/core]]'' ini tersedia paket berikut perangkat tes seperti dijelaskan berikut ini:
 
 ''<blockquote>
@@ -948,6 +946,8 @@ Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipil
 [[https://user-images.githubusercontent.com/36441664/86282634-cf7c9f80-bc09-11ea-9ce3-fa247524b00a.png]]
 
 Sampai disini saya kira secara garis besar Anda sudah dapat gambaran bagimana projek ini bisa dikembangkan sehingga dapat diaplikasikan terhadap tujuan yang kita inginkan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
 Tentunya uraian² ini masih berupa pengantar dari sistematik program keseluruhan. Jika Anda berminat masuk ke lebih detil dapat Anda simak uraian di halaman ''[[Bentuk#Skema|berikutnya]]''.
 
