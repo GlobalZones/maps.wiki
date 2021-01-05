@@ -789,6 +789,8 @@ id: 6
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 
+Angka '''6 dan 7''' akan menjadi prima ke-19 bila keduanya digabung ke angka 67 dimana 19 merupakan angka batas dari ''True Prime Pairs'' sehingga menjadi jumlah formasi keseluruhan.
+
 ; 73 x id
 * id: 1 sd 7
 * id: 8 sd 31
