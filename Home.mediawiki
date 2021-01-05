@@ -35,7 +35,7 @@ Disini saya lakukan pembagian objek dengan mengambil definisi dari mapping (peme
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
 
-Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]'' kedalam bentuk program dengan mengambil topik ''[[e-Commerce|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]''. Jadi tahap berikutnya adalah menerapkan karakter pada semua kasus.
+Dengan demikian kita akan berurusan dengan property dan data. Utamanya adalah agar kita dapat mengakses objek mengikuti pola yang kita akan implementasikan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=800>|https://github.com/MarketLeader/pusblishing/wiki]]
 
@@ -824,6 +824,8 @@ Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada obje
 ----+----+------+------+-----+------+-----+-----
  ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
 ```
+
+Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]'' kedalam bentuk program dengan mengambil topik ''[[e-Commerce|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]''. Jadi tahap berikutnya adalah menerapkan karakter pada semua kasus.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=600>|https://chetabahana.github.io/core/]]
 
