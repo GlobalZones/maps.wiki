@@ -1,0 +1,81 @@
+<table>
+  <thead>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[wiki|https://github.com/chetabahana/chetabahana.github.io/wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[Sinergi#Skema|:arrow_backward:]] [[Sinergi#Skema|Prev]]</th>
+      <th>[[:repeat:|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Matriks]] [[Base|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Matriks]]</th>
+      <th>[[Internal#Skema|Next]] [[Internal#Skema|:arrow_forward:]]</th>
+      <th>[[Identifikasi#Manuscript|Last]] [[Identifikasi#Manuscript|:fast_forward:]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
+    </tr>
+  </tbody>
+</table>
+
+Alur '''[[5 ke 4|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#MlFaktor]]''' berasal dari alur [[Layout|3 ke 5]] adalah proses ke-2/3 Formasi '''18-20 (id: 81)''' pada [[Struktur|Partisi ke-3]] atau ke-5/12 dari Flowchart. Scope: Grup-2 Formasi-1729 yaitu Blok 19 ke (25,26) via 16.
+
+__TOC__
+
+==Skema==
+
+===Pola===
+
+====Basis====
+====Frame====
+===Form===
+====Shape====
+====Profile====
+===Node===
+====Theory====
+====Outline====
+
+==Konsep==
+===Logics===
+====Umum====
+====Khusus====
+===System===
+====Filosofi====
+====Analogi====
+===Pattern===
+====Outlook====
+====Scheme====
+
+==Realisasi==
+===Korelasi===
+====Grounds====
+====Diagram====
+===Template===
+====Package====
+====Updating====
+===Delivery===
+====Branching====
+====Manuscript====
+==''Referensi''==
+
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[Sinergi#Skema|:arrow_backward:]] [[Sinergi#Skema|Prev]]</th>
+      <th>[[:repeat:|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Matriks]] [[Base|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Matriks]]</th>
+      <th>[[Internal#Skema|Next]] [[Internal#Skema|:arrow_forward:]]</th>
+      <th>[[Identifikasi#Manuscript|Last]] [[Identifikasi#Manuscript|:fast_forward:]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[Matriks#table-of-contents|wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </tbody>
+</table>
