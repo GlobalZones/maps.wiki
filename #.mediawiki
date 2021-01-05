@@ -100,7 +100,7 @@ Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada obje
 |--------------------------- 12¤ ---------------------------|
 ```
 
-; 73 x id
+; 1 + 72 = 73 x id
 * id: 1 sd 7
 * id: 8 sd 31
 * id: 32 sd 73
