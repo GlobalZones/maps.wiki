@@ -332,9 +332,7 @@ Sedangkan angka 43 merupakan angka batas pada enam (6) putaran hexagon yang '''k
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#bagan]]
 
-Detilnya bisa Anda ikuti pada bahasan tentang ''[[polaritas|https://github.com/chetabahana/chetabahana.github.io/wiki#bagan]]'' yang membahas korelasi signifikan antara perkalian dari 114 terhadap gabungan indeks angka² prima. 
-
-Berikut kita bahas peran dari angka² ini.
+Detilnya bisa Anda ikuti pada bahasan ''[[polaritas|https://github.com/chetabahana/chetabahana.github.io/wiki#bagan]]'' tentang korelasi signifikan antara perkalian dari 114 terhadap gabungan dari indeks ke angka² prima. 
 
 ===Logics===
 
