@@ -818,36 +818,6 @@ Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 
 
 Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki#theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
 
-; 73 x id
-* id: 1 sd 7
-* id: 8 sd 31
-* id: 32 sd 73
-
-; 21 x id
-* id: 74 sd 84
-* id: 85 sd 94
-
-; 19 x id
-* id: 95 sd 106
-* id: 106 sd 114
-
-; 8 x id
-* id: 115
-* id: 116 sd 121
-
-; 14 x id
-* id: 122 sd 123
-* id: 124 sd 135
-
-; 20 x id
-* id: 136 sd 139
-* id: 140 sd 143
-* id: 144 sd 145
-* id: 146 sd 155
-
-; 10 x id
-* id: 156 sd 165
-
 Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
 
 ; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
