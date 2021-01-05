@@ -805,7 +805,7 @@ Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.gi
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>|https://chetabahana.github.io/feed.json]]
 
-Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki/Home#Theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
+Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki#theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
 
 ```json
  i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
