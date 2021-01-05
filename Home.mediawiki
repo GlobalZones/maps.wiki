@@ -923,14 +923,6 @@ Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewak
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://chetabahana.wordpress.com]]
 
-Alur ini adalah koneksi antara 12 repository utama dengan repository² lainnya. Detil dari metode untuk integrasinya bisa Anda simak di halaman ''[[Package|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]''.
-
-Anda juga dapat menarik paket² lain sesuai kebutuhan contohnya di ''[[freeCodeCamp|https://github.com/chetabahana/core#certifications]]'' yang saya pilih pada repository ''[[Core|https://github.com/chetabahana/core]]'' ini tersedia paket berikut perangkat tes seperti dijelaskan berikut ini:
-
-''<blockquote>
-You can pull in these test suites through [[freeCodeCamp's CDN|https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js]]. This means you can build these projects on websites like CodePen and Glitch - or even on your local computer's development environment.
-</blockquote>''
-
 ====Delivery====
 
 Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]'' kedalam bentuk program dengan mengambil topik ''[[e-Commerce|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]''. Jadi tahap berikutnya adalah menerapkan karakter pada semua kasus.
@@ -940,6 +932,14 @@ Ini akan kita ''[[terjemahkan|https://www.freecodecamp.org/learn/javascript-algo
 Dengan menerapkan skema ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran via tata letak. Disini digunakan ''[[Jekyll/Liquid|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#Desain]]'' dan file ''[[Collections|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#Layout]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
+
+Alur ini adalah koneksi antara 12 repository utama dengan repository² lainnya. Detil dari metode untuk integrasinya bisa Anda simak di halaman ''[[Package|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]''.
+
+Anda juga dapat menarik paket² lain sesuai kebutuhan contohnya di ''[[freeCodeCamp|https://github.com/chetabahana/core#certifications]]'' yang saya pilih pada repository ''[[Core|https://github.com/chetabahana/core]]'' ini tersedia paket berikut perangkat tes seperti dijelaskan berikut ini:
+
+''<blockquote>
+You can pull in these test suites through [[freeCodeCamp's CDN|https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js]]. This means you can build these projects on websites like CodePen and Glitch - or even on your local computer's development environment.
+</blockquote>''
 
 Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipilih seluruhnya bersesuaian dengan Skema-139 agar terkoneksi kedalam sistem alamiah dari angka² ini.
 
