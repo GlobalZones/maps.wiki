@@ -410,8 +410,6 @@ id = 122
 Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka 
 perubahan dari span 77 ini ada di empat (4) titik yaitu '''13, 18, 25, dan 42'''.
 
-[[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
-
 ; 42 + 6x12 = 42 + 72 = 114
 
 ```json
