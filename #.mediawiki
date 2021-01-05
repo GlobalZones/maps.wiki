@@ -82,6 +82,8 @@ Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 
+====Basis====
+
 ; 5 + 30 + 30 + 7 + 42 = 114
 
 ```json
@@ -128,7 +130,6 @@ Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada obje
 ; 10 x id
 * id: 156 sd 165
 
-====Basis====
 ====Frame====
 
 Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
