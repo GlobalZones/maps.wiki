@@ -98,7 +98,7 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6)  sebanyak dua (2) kali maka d
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
-<br>Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya mewakili sistem biner 12 repo maka identitas dimana saat awal proses kita setel setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' dari '''0 ke 1''' menjadi ''id: 1''.
+<br>Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 repo dimana saat awal proses kita setel setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' dari '''0 ke 1''' menjadi ''id: 1''.
 
 ; (5+7) / 6 = 12 / 6 = 2 = 1st prime
 
