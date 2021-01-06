@@ -402,6 +402,14 @@ Sebagai ilustrasi berikut ini adalah daftar bilangan² prima sampai nilai 1000 y
 (997, 3, 1, -3)
 ```
 
+Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|http://www.hexspin.com/minor-hexagons/]]'' dan mulai berputar lagi.
+
+; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
+
+<br>Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36. Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
 ```json
