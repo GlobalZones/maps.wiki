@@ -115,7 +115,7 @@ Disini kita dapatkan jumlah putaran untuk 12 repository ini adalah ''tujuhpuluh 
         6   6   6   6   6 | 6   6   6   6    6    6    6   
 ```
 
-Dari id: 1 maka ujungnya masuk di angka tujuhpuluh tiga (73) yang merupakan bilangan prima ke-21. Apa yang spesial dengan angka ini. Ada aneknot tentang angka ini.
+Dari id: 1 maka ujungnya masuk di angka ''tujuhpuluh tiga (73)'' yang merupakan bilangan prima ke-21. Apa yang spesial dengan angka 73 ini. Simak pernyataan berikut ini.
 
 ''<blockquote>
 Sheldon: "Bilangan terbaik adalah 73. Mengapa? 73 adalah bilangan prima 21. Cerminnya, 37, adalah ke-12 dan cerminnya, 21, adalah hasil perkalian 7 dan 3 ... dan dalam biner 73 adalah palindrom, 1001001, yang mundur adalah 1001001."
