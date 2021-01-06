@@ -576,7 +576,7 @@ Sekarang bayangkan 5, 7, 11 dan 13 adalah umur pasangan dari hewan ternak domba,
 
 [[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
 
-Tentunya kelahirannya yang tidak dalam satu waktu. Nah bagaimana perbandingannya dengan berjalannya waktu? Apakah masih akan sama? Tentu tidak kan. Bagaimana menghitubgnya?
+Tentunya kelahirannya yang tidak dalam satu waktu. Nah bagaimana perbandingannya dengan berjalannya waktu? Apakah masih akan sama? Tentu tidak kan. Bagaimana menghitungnya?
 
 ===Logics===
 ====Umum====
