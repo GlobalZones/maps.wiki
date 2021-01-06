@@ -552,8 +552,6 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 
 ==Konsep==
 
-[[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
-
 ```json
 Twin Primes: 
 (5,7), (11,13), (17,19)
@@ -561,18 +559,20 @@ Twin Primes:
 layer|  i  |   f
 -----+-----+------
      |  1  |  5
-  1  +-----+     } 12 + 7 = 19
+  1  +-----+
      |  2  |  7     
------+-----+------                } 56
+-----+-----+------
      |  3  | 11
-  2  +-----+     } 24 + 13 = 37
-     |  4  | 13                           } 111
+  2  +-----+
+     |  4  | 13
 -----+-----+------   
-     |  5  | 17              17
-  3  +-----+                      } 55
-     | {6} | 19              38
+     |  5  | 17
+  3  +-----+
+     | {6} | 19
 -----+-----+------
 ```
+
+[[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
 
 ===Logics===
 ====Umum====
