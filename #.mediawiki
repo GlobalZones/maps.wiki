@@ -420,7 +420,7 @@ layer|  i  |   f
 -----+-----+------
      |  5  | 17
   3  +-----+     } 36
-     |  6  | 19
+     | {6} |{19}
 -----+-----+-----
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -479,6 +479,8 @@ Compositions
      |--------------- 13¨ ---|
      |-- {12¨} --|
 ```
+
+Seperti yang Anda lihat pada tabulasi di atas maka fenomena dari angka dasar 114 sekali lagi tampil dimana dia jatuh di angka enam (6) tepat pada putaran ke-19.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|]]
 
