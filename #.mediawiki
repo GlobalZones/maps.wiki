@@ -572,7 +572,7 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Sekarang bayangkan 5, 7, 11 dan 13 adalah umur pasangan jantan betina hewan ternak domba, kambing, sapi dan unta. Kudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
+Sekarang bayangkan 5, 7, 11 dan 13 adalah umur pasangan dari hewan ternak domba, kambing, sapi dan unta. Kudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
 
 [[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
 
