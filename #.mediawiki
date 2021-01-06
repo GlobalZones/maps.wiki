@@ -480,6 +480,8 @@ Compositions
      |-- {12¨} --|
 ```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|]]
+
 ====Frame====
 
 ; 1 + 72 = 73xid
