@@ -92,7 +92,7 @@ Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexag
 
 <br>Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36. Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
 
-Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak dua (2) kali maka dalam projek ini objek utamanya adalah '''duabelas (12) repository''' (lihat sidebar bagian atas).
+Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak dua (2) kali maka dalam projek ini objek utamanya adalah '''duabelas (12) repository''' (lihat daftarnya di sidebar bagian atas).
 
 ; 72 / 6 = 12
 
