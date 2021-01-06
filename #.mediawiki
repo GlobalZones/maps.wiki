@@ -134,6 +134,8 @@ Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 
+[[https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png]]
+
 ====Basis====
 
 Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[31 titik|https://github.com/chetabahana/core/wiki#theory]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
@@ -184,8 +186,6 @@ Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada obje
 * (7) id: 156 sd 157
 * (8) id: 158 sd 160
 * (9) id: 161 sd 165
-
-[[https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png]]
 
 ====Frame====
 
