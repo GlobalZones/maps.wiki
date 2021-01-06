@@ -576,7 +576,7 @@ Sekarang bayangkan 5, 7, 11 dan 13 adalah umur pasangan dari hewan ternak domba,
 
 [[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
 
-Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka sepasang jantan betina dengan 2 pasang anak maka masing² hewan 2 induk plus 4 anak total enam (6) ekor.
+Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka masing² hewan ternak ada sepasang jantan betina dengan 4 anak total enam (6) ekor.
 
 Nah bagaimana perbandingannya dengan berjalannya waktu?<br>
 Apakah masih akan sama? Tentu tidak kan.<br> 
