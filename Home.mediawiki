@@ -84,7 +84,7 @@ Alokasi keenam angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bil
 * 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
 </blockquote>''
 
-Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya. Ini istilahnya ''[[minor hexagon|http://www.hexspin.com/minor-hexagons/]]'' dan mulai berputar lagi.
+Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|http://www.hexspin.com/minor-hexagons/]]'' dan mulai berputar lagi.
 
 ; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
 
