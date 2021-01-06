@@ -92,6 +92,12 @@ Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexag
 
 <br>Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36. Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
 
+Kemunculan angka 36 diinisiasi oleh angka enam (6)  sebanyak dua (2) kali maka dalam projek ini objek utamanya adalah duabelas (12) repository (lihat sidebar bagian atas).
+
+; 72 / 6 = 12
+
+[[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
+
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya mewakili sistem biner 12 repo maka identitas di awal proses kita setel setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' dari '''0 ke 1''' menjadi ''id: 1''.
 
 ; (5+7) / 6 = 12 / 6 = 2 = 1st prime
@@ -124,12 +130,6 @@ Sheldon: "Bilangan terbaik adalah 73. Mengapa? 73 adalah bilangan prima 21. Cerm
 Menurut saya masih ada lagi. Yaitu akar digitalnya '''sepuluh (10)'''. Ada apa dengan angka 10? Berikutnya kita bahas hubungan 10 dengan keenam angka prima ini.
 
 ====Primes====
-
-Kemunculan angka 36 diinisiasi oleh angka enam (6)  sebanyak dua (2) kali maka dalam projek ini objek utamanya adalah duabelas (12) repository (lihat sidebar bagian atas).
-
-; 72 / 6 = 12
-
-[[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
 Polarisasi ini terjadi secara dengan siklus '''18''' seperti pada gambar dibawah ini.
 
