@@ -402,7 +402,7 @@ Sebagai ilustrasi berikut ini adalah daftar bilangan² prima sampai nilai 1000 y
 (997, 3, 1, -3)
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/core/wiki/Publishing%23Identifikasi]]
+[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
 ```json
 True Prime Pairs:
