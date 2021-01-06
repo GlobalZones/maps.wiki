@@ -25,9 +25,6 @@ __TOC__
 
 ==Skema==
 
-===Pola===
-
-Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
 ```json
 id: 6
@@ -48,6 +45,11 @@ id: 6
  7 |{156}|{165} Δ9
 ---+-----+-----
 ```
+
+===Pola===
+
+Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
+
 
 Angka '''6 dan 7''' akan menjadi prima ke-19 bila digabung ke angka 67 dimana 19 merupakan angka batas dari ''True Prime Pairs'' sehingga menjadi jumlah formasi keseluruhan.
 
