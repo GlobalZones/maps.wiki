@@ -9,8 +9,8 @@
       <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
-      <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
-      <th>[[0#Manuscript|:repeat:]] [[0#Manuscript|Base]]</th>
+      <th>[[#|:arrow_backward:]] [[#|Prev]]</th>
+      <th>[[#|:repeat:]] [[#|Base]]</th>
       <th>[[Project-Online|Next]] [[Project-Online|:arrow_forward:]]</th>
       <th>[[Directions#Penyambungan|Last]] [[Directions#Penyambungan|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
@@ -923,8 +923,8 @@ Sekian.<br><br>
       <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
-      <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
-      <th>[[0#Manuscript|:repeat:]] [[0#Manuscript|Base]]</th>
+      <th>[[#|:arrow_backward:]] [[#|Prev]]</th>
+      <th>[[#|:repeat:]] [[#|Base]]</th>
       <th>[[Project-Online|Next]] [[Project-Online|:arrow_forward:]]</th>
       <th>[[Directions#Penyambungan|Last]] [[Directions#Penyambungan|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
