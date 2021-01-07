@@ -39,7 +39,7 @@ Metode yang digunakan adalah komposisi angka² sedangkan tujuan yang ingin dicap
 
 [[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=800>|https://github.com/MarketLeader/pusblishing/wiki]]
 
-Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]''. Saya ambil metoda pembagian yang berlanjut yaitu terdiri dari enam (6) tahap:
+Metoda pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]''. Saya ambil cara pembagian secara bertingkat yang terdiri dari enam (6) tahap:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]  
 
