@@ -45,9 +45,13 @@ Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriente
 
 Metode yang digunakan adalah komposisi angka² sedangkan tujuan yang ingin dicapai adalah agar semua objek terintegrasi mengikuti bentuk komposisi dari bilangan² prima.
 
-===Model===
+Alokasi keenam angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'' yaitu bilangan prima dengan selisih dua (2):
 
-Model dari komposisi angka² prima ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''. Ini terdiri dari enam (6) angka prima seperti berikut di bawah ini:
+; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 72
+
+[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
+
+<br>Model dari komposisi angka² prima ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''. Ini terdiri dari enam (6) angka prima seperti berikut di bawah ini:
 
 ```json
 Twin Primes: 
@@ -69,13 +73,7 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Alokasi keenam angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'' yaitu bilangan prima dengan selisih dua (2):
-
-; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 72
-
-[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
-
-<br>Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existensi angka enam (6) melainkan ''tigapuluh enam (36)'' seperti di ''[[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
+Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existensi angka enam (6) melainkan ''tigapuluh enam (36)'' seperti di ''[[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
 
 ''<blockquote>
 * The smallest number which is the sum of two distinct odd primes in four ways (36 = 5 + 31 = 7 + 29 = 13 + 23 = 17 + 19).
@@ -84,7 +82,11 @@ Alokasi keenam angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bil
 * 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
 </blockquote>''
 
-Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|http://www.hexspin.com/minor-hexagons/]]'' dan mulai berputar lagi.
+Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. 
+
+===Model===
+
+Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|http://www.hexspin.com/minor-hexagons/]]'' dan mulai berputar lagi.
 
 ; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
 
@@ -133,7 +135,7 @@ Menurut saya masih ada lagi. Yaitu akar digitalnya '''sepuluh (10)'''. Ada apa d
 
 Polarisasi ini terjadi secara dengan siklus '''18''' seperti pada gambar dibawah ini.
 
-[[[https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png]]
+[[https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png]]
 
 ; 5 + 6 = 11
 
