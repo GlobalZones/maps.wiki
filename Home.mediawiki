@@ -35,7 +35,7 @@ Disini saya lakukan pembagian objek dengan mengambil definisi dari mapping (peme
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
 
-Dengan demikian kita akan berurusan dengan property dan data. Utamanya adalah agar kita dapat mengakses objek mengikuti pola yang kita akan implementasikan.
+Metode yang digunakan adalah komposisi angka² sedangkan tujuan yang ingin dicapai adalah agar semua objek terintegrasi mengikuti bentuk komposisi dari bilangan² prima.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=800>|https://github.com/MarketLeader/pusblishing/wiki]]
 
@@ -43,7 +43,7 @@ Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriente
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]  
 
-Metode yang digunakan adalah komposisi angka² sedangkan tujuan yang ingin dicapai adalah agar semua objek terintegrasi mengikuti bentuk komposisi dari bilangan² prima. Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
+Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
 
 [[https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png]]
 
