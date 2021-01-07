@@ -583,6 +583,19 @@ Apakah masih akan sama? Tentu tidak kan.<br>
 Bagaimana menghitungnya?
 
 ===Logics===
+
+Proses '''6 ke 7''' ini dilakukan seperti halnya kita melakukan usaha kembang biak hewan ternak dengan skema expansi angka '''delapan (8)''' berikut ini:
+
+# Dikandung oleh angka lima (5) ke angka (7) ini adalah proses pasangan prima pertama.
+
+# sebelas ke tigabelas (13) kita analogikan dengan hewan ternak kambing
+
+# Berikutnya kita lakukan lagi proses pertama menjadi 17 ini analogi hewan ternak sapi
+
+# tujuhbelas ke sembilan belas (19) sebagai hewan ternak unta.
+
+Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap angka '''7 ke 1''' di angka 71.
+
 ====Umum====
 ====Khusus====
 ===System===
