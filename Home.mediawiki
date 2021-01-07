@@ -119,7 +119,7 @@ Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 
 
 ====Primes====
 
-Repository Core ini disetel di angka enam (6). Tugas awal mewakili 12 repository via putaran angka prima 5 dan 7 ke angka ''tujuhpuluh dua (72)''. Persis jumlah enam (6) angka ''True Prime Pairs''.
+Repository Core ini disetel di angka enam (6) mewakili 12 repository via putaran pasangan prima 5 dan 7 ke angka ''tujuhpuluh dua (72)''. Persis jumlah enam (6) angka ''True Prime Pairs''.
 
 ; 5x6 + 7x6 = 30 + 42 = 72
 
