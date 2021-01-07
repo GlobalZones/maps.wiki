@@ -496,6 +496,93 @@ Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar
 
 ====Frame====
 
+
+```json
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  |  5
+  1  +-----+
+     |  2  |  7     
+-----+-----+------
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------   
+     |  5  | 17
+  3  +-----+
+     | {6} | 19
+-----+-----+------
+```
+
+Sekarang bayangkan ada delapan (8) ekor hewan ternak yaitu domba, kambing, sapi dan unta. Kemudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
+
+[[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
+
+Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka masing² hewan ternak ada sepasang jantan betina dengan 4 anak total enam (6) ekor.
+
+Nah bagaimana perbandingannya dengan berjalannya waktu?<br>
+Apakah masih akan sama? Tentu tidak kan.<br> 
+Bagaimana menghitungnya?
+
+Proses '''6 ke 7''' ini dilakukan seperti halnya kita melakukan usaha kembang biak hewan ternak dengan skema expansi angka '''delapan (8)''' berikut ini:
+
+# Dikandung oleh angka lima (5) ke angka (7) ini adalah proses pasangan prima pertama.
+
+# sebelas ke tigabelas (13) kita analogikan dengan hewan ternak kambing
+
+# Berikutnya kita lakukan lagi proses pertama menjadi 17 ini analogi hewan ternak sapi
+
+# tujuhbelas ke sembilan belas (19) sebagai hewan ternak unta.
+
+Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
+
+Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
+
+<br>Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka [[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home/_edit#Model]] dimana hasilnya adalah seperti berikut ini:
+
+* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
+* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
+* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
+
+Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
+
+===Form===
+====Shape====
+====Profile====
+===Node===
+====Theory====
+====Outline====
+
+==Konsep==
+
+===Logics===
+
+====Umum====
+====Khusus====
+===System===
+====Filosofi====
+====Analogi====
+===Pattern===
+====Outlook====
+====Scheme====
+
+==Realisasi==
+===Korelasi===
+====Grounds====
+====Diagram====
+===Template===
+====Package====
+====Updating====
+===Delivery===
+====Branching====
+
 ; 1 + 72 = 73xid
 * (1) id: 1 sd 7
 * (2) id: 8 sd 31
@@ -529,91 +616,6 @@ Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar
 * (8) id: 158 sd 160
 * (9) id: 161 sd 165
 
-Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
-
-[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
-
-<br>Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka [[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home/_edit#Model]] dimana hasilnya adalah seperti berikut ini:
-
-* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
-* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
-* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
-
-Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
-
-===Form===
-====Shape====
-====Profile====
-===Node===
-====Theory====
-====Outline====
-
-==Konsep==
-
-```json
-Twin Primes: 
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  |  5
-  1  +-----+
-     |  2  |  7     
------+-----+------
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+------   
-     |  5  | 17
-  3  +-----+
-     | {6} | 19
------+-----+------
-```
-
-Sekarang bayangkan ada delapan (8) ekor hewan ternak yaitu domba, kambing, sapi dan unta. Kemudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
-
-[[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
-
-Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka masing² hewan ternak ada sepasang jantan betina dengan 4 anak total enam (6) ekor.
-
-Nah bagaimana perbandingannya dengan berjalannya waktu?<br>
-Apakah masih akan sama? Tentu tidak kan.<br> 
-Bagaimana menghitungnya?
-
-===Logics===
-
-Proses '''6 ke 7''' ini dilakukan seperti halnya kita melakukan usaha kembang biak hewan ternak dengan skema expansi angka '''delapan (8)''' berikut ini:
-
-# Dikandung oleh angka lima (5) ke angka (7) ini adalah proses pasangan prima pertama.
-
-# sebelas ke tigabelas (13) kita analogikan dengan hewan ternak kambing
-
-# Berikutnya kita lakukan lagi proses pertama menjadi 17 ini analogi hewan ternak sapi
-
-# tujuhbelas ke sembilan belas (19) sebagai hewan ternak unta.
-
-Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
-
-====Umum====
-====Khusus====
-===System===
-====Filosofi====
-====Analogi====
-===Pattern===
-====Outlook====
-====Scheme====
-
-==Realisasi==
-===Korelasi===
-====Grounds====
-====Diagram====
-===Template===
-====Package====
-====Updating====
-===Delivery===
-====Branching====
 ====Manuscript====
 ==''Referensi''==
 
