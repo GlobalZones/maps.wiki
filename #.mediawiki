@@ -496,6 +496,7 @@ Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar
 
 ====Frame====
 
+Framingnya adalah via angka '''2 dan 3''' ke skema penjumlahan dan perkalian keduanya di angka '''5 dan 6''' kemudian lanjut ke pangkat yaitu 2<sup>3</sup> ke 8 sampai 2<sup>6</sup> ke 64.
 
 ```json
 Twin Primes: 
