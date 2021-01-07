@@ -540,7 +540,7 @@ Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir se
 
 Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
 
-[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
+<br>[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
 
 Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka [[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home/_edit#Model]] dimana hasilnya adalah seperti berikut ini:
 
