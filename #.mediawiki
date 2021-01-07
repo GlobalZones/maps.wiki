@@ -492,6 +492,10 @@ Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|https://www.youtube.com/watch?v=fQL4KRH3wUQ]]
 
+Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
 Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
 ====Frame====
@@ -536,13 +540,9 @@ Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir se
 
 Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
 
-Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
-
 [[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
 
-<br>Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka [[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home/_edit#Model]] dimana hasilnya adalah seperti berikut ini:
+Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka [[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home/_edit#Model]] dimana hasilnya adalah seperti berikut ini:
 
 * layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
 * layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
