@@ -528,6 +528,10 @@ Sekarang bayangkan ada delapan (8) ekor hewan ternak yaitu domba, kambing, sapi 
 
 [[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
 
+Nah bagaimana perbandingannya dengan berjalannya waktu?<br>
+Apakah masih akan sama? Tentu tidak kan.<br> 
+Bagaimana menghitungnya?
+
 Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka masing² hewan ternak ada sepasang jantan betina dengan 4 anak total enam (6) ekor.
 
 # Dikandung oleh angka lima (5) ke angka (7) ini adalah proses pasangan prima pertama.
@@ -549,10 +553,6 @@ Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) ob
 * layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
 
 Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
-
-Nah bagaimana perbandingannya dengan berjalannya waktu?<br>
-Apakah masih akan sama? Tentu tidak kan.<br> 
-Bagaimana menghitungnya?
 
 ===Form===
 ====Shape====
