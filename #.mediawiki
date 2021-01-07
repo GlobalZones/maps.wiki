@@ -69,7 +69,7 @@ id: 6
 ---+-----+-----+-----+-----+
 ```
 
-Angka prima pertama bukan angka satu (1) melainkan angka dua (2) yang tepat memiliki polaritas di angka delapanbelas (18) maka setiap proses angka ini akan melibatkan angka enam (6).
+Angka prima pertama bukan angka satu (1) melainkan dua (2) dimana dia tepat memiliki polaritas di angka delapanbelas (18) maka setiap proses angka ini akan melibatkan angka enam (6).
 
 ```json
 id: 2
