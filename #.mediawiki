@@ -572,7 +572,7 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Sekarang bayangkan 5, 7, 13 dan 19 adalah rasio umur pasangan hewan ternak domba, kambing, sapi dan unta. Kemudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
+Sekarang bayangkan ada delapan (8) ekor hewan ternak yaitu domba, kambing, sapi dan unta. Kemudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
 
 [[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
 
