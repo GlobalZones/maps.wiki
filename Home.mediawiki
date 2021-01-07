@@ -47,7 +47,7 @@ Alurnya berupa segi enam dengan cara memutar sampai bilangan prima terpenuhi, ke
 
 [[<img src=https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png>|https://youtu.be/fQL4KRH3wUQ]]
 
-Alokasi keenam angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'' yaitu bilangan prima dengan selisih dua (2):
+Alokasi putaran angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'' yaitu bilangan prima dengan selisih dua (2):
 
 ; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 72
 
