@@ -420,6 +420,8 @@ Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
+====Frame====
+
 Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari 18 putaran polarisasi angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]]. Angka² yang keluar dari hexagon sentral saya tandai warna merah.
 
 ```json
@@ -508,7 +510,9 @@ Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://git
 
 Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
-====Frame====
+===Form===
+====Shape====
+====Profile====
 
 Seperti yang sudah dijelaskan sebelumnya proses angka '''2 dan 6''' ini dilakukan via skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] dari angka dua (2) terhadap angka prima ke-2 yaitu angka tiga (3) ke angka '''delapan (8)'''.
 
@@ -552,9 +556,6 @@ Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir se
 
 Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
 
-===Form===
-====Shape====
-====Profile====
 ===Node===
 ====Theory====
 ====Outline====
