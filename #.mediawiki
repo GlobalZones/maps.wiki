@@ -579,7 +579,38 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
 ===Template===
 ====Package====
 ====Updating====
+
 ===Delivery===
+
+```json
+ #6  |--------- 6® ----------|---------- 6® ------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 |{5}| 6 | 7 | 8 |{9}| 10 | 11 | 12 | (1,77) = 12®
+------+---|---+---+---+---+---+---+---+---+----+----+----+----
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ main | - | 9 | 7 | 9 |{6}| - | - | 8 |{5}|  - |  - |  - | (4,2)= 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+                        Δ               Δ
+                       Φ56             Φ95
+```
+```json
+Scheme-139:
+
+ i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+ 11 |  3  | 2:1:0 |  40 |  30 |  20 |  -  |  -  |  -  |  -  |  -  |  90 |      3Φ
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
+ 12 |  3  | 2:2:1 |  10 |  6  | {40}|  -  |  -  |  -  |  -  |  -  | {56}|  241
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 13 |  5  |*2:2:2 |  1  |  30 |  4  |  10 | {50}|  -  |  -  |  -  | {95}|
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+```
+
+[[https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg]]
+
+''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
+
 ====Branching====
 
 ```json
