@@ -47,13 +47,13 @@ Alurnya berupa segi enam dengan cara memutar sampai bilangan prima terpenuhi, ke
 
 [[<img src=https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png>|https://youtu.be/fQL4KRH3wUQ]]
 
-Putaran minor hexagon berujung di angka 19 maka saya alokasikan tiga (3) putaran angka ini dengan memakai sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'':
+Pola putaran ini terdiri dari tiga (3) minor hexagon berujung di angka 19 maka saya alokasikan dengan memakai pasangan bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'':
 
 ; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 72
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
 
-<br>Mereka adalah pasangan² prima dengan selisih dua (2) dilakukan dalam tiga (3) layar. Model dari komposisi angka² prima ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
+<br>Mereka adalah pasangan² prima dengan selisih dua (2). Model dari komposisi angka² prima ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
 
 ```json
 Twin Primes: 
