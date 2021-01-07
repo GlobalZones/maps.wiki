@@ -53,7 +53,7 @@ Alokasi putaran angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bi
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
 
-<br>Putaran minor hexagon berujung di angka 19 maka saya susun enam (6) angka prima seperti berikut di bawah ini. Model dari komposisi angka² prima ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
+<br>Putaran minor hexagon berujung di angka 19 maka saya susun enam (6) angka prima berikut di bawah ini. Model dari komposisi angka² prima ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
 
 ```json
 Twin Primes: 
