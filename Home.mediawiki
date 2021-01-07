@@ -53,7 +53,7 @@ Pola putaran ini terdiri dari tiga (3) minor hexagon berujung di angka 19 maka s
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
 
-<br>Mereka adalah pasangan² prima dengan selisih dua (2) disusun dalam tiga (3) layar maka semuanya ada enam (6) angka. Model ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
+<br>Mereka adalah pasangan² prima dengan selisih dua (2) yang disusun dalam tiga (3) layar maka semuanya ada enam (6) angka. Model ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
 
 ```json
 Twin Primes: 
