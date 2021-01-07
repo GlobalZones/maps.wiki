@@ -161,6 +161,9 @@ Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 
+====Basis====
+====Frame====
+
 Itu sebabnya kita lebih memilih skema² yang dibuat berdasarkan kondisi yang terjadi secara alamiah bukan diatur (by design) contoh seperti ''[[chart astrologi|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' yang sudah dibahas.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
@@ -234,9 +237,6 @@ layer| 1st |   2nd (Route)   |           3rd (Channel)           |∑(2,3)
 ```
 
 Kendalanya adalah kita tidak menemukan hubungan signifikan antara angka '''2 dan 6'''. Berikutnya kita bahas bagaimana pola 114 angka ini dengan formasi ''prime hexagon''. 
-
-====Basis====
-====Frame====
 
 ===Form===
 
