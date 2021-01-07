@@ -594,7 +594,7 @@ Proses '''6 ke 7''' ini dilakukan seperti halnya kita melakukan usaha kembang bi
 
 # tujuhbelas ke sembilan belas (19) sebagai hewan ternak unta.
 
-Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap angka '''7 ke 1''' di angka 71 yanh mendaur ulang angka dua (2) di '''100 ke 50'''
+Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
 
 ====Umum====
 ====Khusus====
