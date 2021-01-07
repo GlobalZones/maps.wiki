@@ -510,7 +510,7 @@ Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetab
 
 ====Frame====
 
-Proses '''2 ke 6''' ini dilakukan seperti halnya kita melakukan usaha kembang biak hewan ternak dengan skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] angka 2 dan 3 ke angka '''delapan (8)'''.
+Proses '''2 ke 6''' ini dilakukanan dengan skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] angka dua (2) terhadap angka prima ke-2 yaitu angka tiga (3) ke angka '''delapan (8)'''.
 
 ```json
 Twin Primes: 
