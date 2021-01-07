@@ -238,7 +238,9 @@ Kendalanya adalah kita tidak menemukan hubungan signifikan antara angka '''2 dan
 ====Basis====
 ====Frame====
 
-Sebagai ilustrasi berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang dimunculkan berdasarkan kaidah ''prime hexagon''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
+===Form===
+
+Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang dimunculkan berdasarkan kaidah ''prime hexagon''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
 
 ; 619 = 114th prime
 
@@ -421,7 +423,6 @@ Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
-===Form===
 ====Shape====
 
 Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari 18 putaran polarisasi angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]]. Angka² yang keluar dari hexagon sentral saya tandai warna merah.
