@@ -43,7 +43,7 @@ Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriente
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]  
 
-Metode yang digunakan adalah komposisi angka² sedangkan tujuan yang ingin dicapai adalah agar semua objek terintegrasi mengikuti bentuk komposisi dari bilangan² prima.
+Metode yang digunakan adalah komposisi angka² sedangkan tujuan yang ingin dicapai adalah agar semua objek terintegrasi mengikuti bentuk komposisi dari bilangan² prima. Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
 
 [[https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png]]
 
@@ -84,7 +84,7 @@ Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existens
 * 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
 </blockquote>''
 
-Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. 
+Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36.
 
 ===Model===
 
@@ -93,8 +93,6 @@ Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, 
 ; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
-
-<br>Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36. Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
 
 Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' maka dalam projek ini objek utamanya adalah '''duabelas (12) repository''' (lihat daftarnya di sidebar bagian atas).
 
