@@ -43,7 +43,7 @@ Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriente
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]  
 
-Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]'' dan mulai berputar lagi.
+Alurnya mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]'' dan mulai berputar lagi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png>|https://www.hexspin.com/minor-hexagons/]]
 
