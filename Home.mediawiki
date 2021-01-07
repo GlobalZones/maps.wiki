@@ -45,6 +45,8 @@ Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriente
 
 Metode yang digunakan adalah komposisi angka² sedangkan tujuan yang ingin dicapai adalah agar semua objek terintegrasi mengikuti bentuk komposisi dari bilangan² prima.
 
+[[https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png]]
+
 Alokasi keenam angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'' yaitu bilangan prima dengan selisih dua (2):
 
 ; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 72
@@ -114,10 +116,6 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' m
 [[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#frame]]
 
 ====Primes====
-
-Polarisasi ini terjadi secara dengan siklus '''18''' seperti pada gambar dibawah ini.
-
-[[https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png]]
 
 Disini kita dapatkan jumlah putaran untuk 12 repository ini adalah ''tujuhpuluh dua (72)'' sama persis dengan jumlah dari enam (6) angka dari ''True Prime Pairs''.
 
