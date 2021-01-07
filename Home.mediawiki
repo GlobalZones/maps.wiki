@@ -94,7 +94,9 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' m
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
 
-; 72 / 6 = 12
+Disini kita dapatkan jumlah putaran untuk 12 repository ini adalah ''tujuhpuluh dua (72)'' sama persis dengan jumlah dari enam (6) angka dari ''True Prime Pairs''.
+
+; 6 x 12 = 72
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
@@ -115,7 +117,6 @@ Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di ske
 
 ====Primes====
 
-Disini kita dapatkan jumlah putaran untuk 12 repository ini adalah ''tujuhpuluh dua (72)'' sama persis dengan jumlah dari enam (6) angka dari ''True Prime Pairs''.
 
 ; 5x6 + 7x6 = 30 + 42 = 72
 
