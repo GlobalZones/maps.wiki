@@ -505,6 +505,8 @@ Compositions
 
 Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar 114 sekali lagi tampil dimana dia jatuh di angka enam (6) tepat pada putaran ujung yaitu yang ke-19.
 
+Pola pada putaran berikutnya adalah sama yaitu 1 ke 7, 13 dan 19 mewakili (2,3,5) sehingga totalnya 114 putaran. Pola berikutnya mulai di selisih prima ke-1 sd -5 atau 2 ke 11 yaitu 9.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|https://www.youtube.com/watch?v=fQL4KRH3wUQ]]
 
 Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
