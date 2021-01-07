@@ -510,6 +510,8 @@ Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetab
 
 ====Frame====
 
+Proses '''2 ke 6''' ini dilakukan seperti halnya kita melakukan usaha kembang biak hewan ternak dengan skema [[expansi|https://github.com/chetabahana/core/wiki/%23/_edit#Skema]] angka 2 dan 3 ke angka '''delapan (8)'''.
+
 ```json
 Twin Primes: 
 (5,7), (11,13), (17,19)
@@ -529,8 +531,6 @@ layer|  i  |   f
      | {6} | 19
 -----+-----+------
 ```
-
-Proses '''6 ke 19''' ini dilakukan seperti halnya kita melakukan usaha kembang biak hewan ternak dengan skema expansi angka '''delapan (8)''' berikut ini:
 
 Sekarang bayangkan ada delapan (8) ekor hewan ternak yaitu domba, kambing, sapi dan unta. Kemudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
 
