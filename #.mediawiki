@@ -45,7 +45,7 @@ id: 6
 ---+-----+-----
 ```
 
-Polaritas angka enam ada di angka prima ke-18 yaitu enampuluh satu (61). Dengan demikian proses angka ini akan ditrigger oleh angka prima terkecil yang memunculkan polaritas ini.
+Polaritas angka enam ada di angka prima ke-18 yaitu enampuluh satu (61). Karenanya proses angka ini akan ditrigger oleh angka prima terkecil yang memunculkan polaritas ini.
 
 ; 61 = 18th prime
 
