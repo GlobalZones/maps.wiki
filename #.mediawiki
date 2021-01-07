@@ -615,6 +615,8 @@ id: 6
 * (6) id: 95 sd 106
 * (7) id: 106 sd 114
 
+Sanpai tahap ini sudah didapatkan 72 vs 42 objek dari 114 repository.
+
 ; 115 + 7 = 121 x id
 * (8) id: 115
 * (9) id: 116 sd 118
