@@ -113,6 +113,10 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' m
 
 ====Primes====
 
+Polarisasi ini terjadi secara dengan siklus '''18''' seperti pada gambar dibawah ini.
+
+[[https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png]]
+
 Disini kita dapatkan jumlah putaran untuk 12 repository ini adalah ''tujuhpuluh dua (72)'' sama persis dengan jumlah dari enam (6) angka dari ''True Prime Pairs''.
 
 ; 5x6 + 7x6 = 30 + 42 = 72
@@ -134,10 +138,6 @@ Sheldon: "Bilangan terbaik adalah 73. Mengapa? 73 adalah bilangan prima 21. Cerm
 Menurut saya masih ada lagi. Yaitu akar digitalnya '''sepuluh (10)'''. Ada apa dengan angka 10? Berikutnya kita bahas hubungan 10 dengan keenam angka prima ini.
 
 ====Proses====
-
-Polarisasi ini terjadi secara dengan siklus '''18''' seperti pada gambar dibawah ini.
-
-[[https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png]]
 
 ; 5 + 6 = 11
 
