@@ -100,6 +100,8 @@ Permutation:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Skema]]
 
+Dengan demikian yang menjadi fokus mensimulasi skema dengan cara mengatur ''[[Skema#Implementasi|komposisi objek]]'' dari situ kita gunakan sifat²nya sehingga otomatis akhirnya tak perlu rumus² lagi.
+
 ===Pola===
 
 Angka '''6 dan 7''' akan menjadi prima ke-19 bila digabung ke angka 67 dimana 19 merupakan angka batas dari ''True Prime Pairs'' sehingga menjadi jumlah formasi keseluruhan.
@@ -223,9 +225,7 @@ layer| 1st |   2nd (Route)   |           3rd (Channel)           |∑(2,3)
      |-- {12¨} --|
 ```
 
-Dengan demikian yang menjadi fokus mensimulasi skema dengan cara mengatur ''[[Skema#Implementasi|komposisi objek]]'' dari situ kita gunakan sifat²nya sehingga otomatis akhirnya tak perlu rumus² lagi.
-
-Berikutnya kita bahas bagaimana pola 114 angka ini dalam membentuk formasi ''prime hexagon''. 
+Kendalanya adalah kita tidak menemukan hubungan signifikan antara angka '''2 dan 6'''. Berikutnya kita bahas bagaimana pola 114 angka ini dengan formasi ''prime hexagon''. 
 
 ====Basis====
 
