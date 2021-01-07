@@ -104,7 +104,7 @@ Permutation:
 10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
 ```
 
-[[Framingnya|https://github.com/chetabahana/core/wiki/%23/_edit#Frame]] ada di prima ke-2 yaitu angka 3 via jumlah dan kali di '''5 dan 6''' berlanjut pangkat yaitu 2<sup>3</sup> atau 8 ke angka 64 via 8² = 4³ = 2<sup>6</sup> hingga muncul di pola angka ''[[duapuluh enam (26)|https://github.com/chetabahana/chetabahana.github.io/wiki/26]]''..
+[[Framingnya|https://github.com/chetabahana/core/wiki/%23/_edit#Frame]] ada di prima ke-2 yaitu angka 3 via jumlah dan kali di '''5 dan 6''' berlanjut pangkat yaitu 2<sup>3</sup> atau 8 ke angka 64 via 8<sup>2</sup> = 4<sup>3</sup> = 2<sup>6</sup> hingga muncul di pola angka ''[[duapuluh enam (26)|https://github.com/chetabahana/chetabahana.github.io/wiki/26]]''..
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Skema]]
 
