@@ -25,6 +25,8 @@ __TOC__
 
 ==Skema==
 
+Pola dari Repository '''[[Core|https://github.com/chetabahana/core]]''' ini saya setel sebagai representasi dari angka enam (6). Detilnya bisa Anda simak di ''[[halaman terkait|https://github.com/chetabahana/chetabahana.github.io/wiki/6]]''.
+
 ```json
 id: 6
 
