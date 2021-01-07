@@ -31,7 +31,7 @@ __TOC__
 
 ==Metode==
 
-Disini saya lakukan ''[[pembagian objek|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]'' dengan mengambil definisi dari mapping (pemetaan) hingga terurai dalam lingkup semua yang berkaitan:
+Disini saya lakukan ''[[pembagian objek|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]'' hingga terurai dalam lingkup semua yang berkaitan berupa fungsi, skema, simbol, bentuk² geometri dan objek implementasi:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
 
