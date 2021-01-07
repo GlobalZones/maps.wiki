@@ -153,9 +153,9 @@ Berdasarkan pola angka enam (6) maka 19 ini kita bagi dalam format (12,7) yaitu 
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 
-Itu sebabnya kita lebih memilih skema² yang dibuat berdasarkan kondisi yang terjadi secara alamiah bukan diatur (by design) contoh seperti ''[[Publishing#Identifikasi|chart astrologi]]'' yang sudah kita bahas.
+Itu sebabnya kita lebih memilih skema² yang dibuat berdasarkan kondisi yang terjadi secara alamiah bukan diatur (by design) contoh seperti ''[[chart astrologi|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' yang sudah dibahas.
 
-[[Publishing#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg width=700>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
 Dari chart ini maka kita atur komposisi angka² kedalam tabulasi 114. Anda bisa lihat bahwa skema ini juga ternyata identik dengan konfigurasi bilangan prima dari ''[[Home#Object|True Prime Pairs]]'':
 
