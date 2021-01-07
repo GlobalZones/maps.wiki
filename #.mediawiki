@@ -554,14 +554,6 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
 
 <br>[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
 
-Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka [[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home/_edit#Model]] dimana hasilnya adalah seperti berikut ini:
-
-* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
-* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
-* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
-
-Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
-
 ===Form===
 ====Shape====
 ====Profile====
@@ -646,6 +638,15 @@ id: 6
 * (9) id: 161 sd 165
 
 ====Manuscript====
+
+Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka [[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home/_edit#Model]] dimana hasilnya adalah seperti berikut ini:
+
+* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
+* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
+* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
+
+Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
+
 ==''Referensi''==
 
 <table>
