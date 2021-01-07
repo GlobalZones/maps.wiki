@@ -518,13 +518,13 @@ layer|  i  |   f
 -----+-----+------
 ```
 
+Proses '''6 ke 19''' ini dilakukan seperti halnya kita melakukan usaha kembang biak hewan ternak dengan skema expansi angka '''delapan (8)''' berikut ini:
+
 Sekarang bayangkan ada delapan (8) ekor hewan ternak yaitu domba, kambing, sapi dan unta. Kemudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
 
 [[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
 
 Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka masing² hewan ternak ada sepasang jantan betina dengan 4 anak total enam (6) ekor.
-
-Proses '''6 ke 7''' ini dilakukan seperti halnya kita melakukan usaha kembang biak hewan ternak dengan skema expansi angka '''delapan (8)''' berikut ini:
 
 # Dikandung oleh angka lima (5) ke angka (7) ini adalah proses pasangan prima pertama.
 
