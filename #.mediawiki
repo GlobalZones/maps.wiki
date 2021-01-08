@@ -509,8 +509,6 @@ Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar
 
 ===Node===
 
-====Theory====
-
 Putaran awal angka enam (6) akan mewakili 12 repository via pasangan prima '''5 dan 7''' persis jumlah enam (6) angka ''True Prime Pairs'' sehingga menjadi ''tujuhpuluh dua (72)'' objek.
 
 ; 5x6 + 7x6 = 30 + 42 = 72
@@ -557,6 +555,9 @@ Pola pada putaran berikutnya adalah sama yaitu 1 ke 7, 13 dan 19 mewakili (2,3,5
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|https://www.youtube.com/watch?v=fQL4KRH3wUQ]]
 
 Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
+
+
+====Theory====
 
 ====Outline====
 
