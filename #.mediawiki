@@ -518,69 +518,6 @@ Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang dimunculkan be
 
 ===Node===
 
-Seperti yang sudah dijelaskan sebelumnya proses angka '''2 dan 6''' ini dilakukan via skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] dari angka dua (2) terhadap angka prima ke-2 yaitu angka tiga (3) ke angka '''delapan (8)'''.
-
-; 13 + 8² = 13 + 64 = 77
-
-```json
-Twin Primes: 
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  |  5
-  1  +-----+
-     |  2  |  7     
------+-----+------
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+------   
-     |  5  | 17
-  3  +-----+
-     | {6} | 19
------+-----+------
-```
-
-Sekarang bayangkan ada delapan (8) ekor hewan ternak yaitu domba, kambing, sapi dan unta. Kemudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
-
-[[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
-
-Nah bagaimana perbandingannya dengan berjalannya waktu?<br>
-Apakah masih akan sama? Tentu tidak kan.<br> 
-Bagaimana menghitungnya?
-
-Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka masing² hewan ternak ada sepasang jantan betina dengan 4 anak total enam (6) ekor.
-
-; Dikandung oleh angka lima (5) ke angka (7) 
-<blockquote>ini adalah proses pasangan prima pertama.
-```json
-Twin Primes: 
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  |  5
-  1  +-----+
-     |  2  |  7     
------+-----+------
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+------   
-     |  5  | 17
-  3  +-----+
-     | {6} | 19
------+-----+------
-```
-Can you rearrange these digits and achieve two dozen primes?</blockquote>
-# sebelas ke tigabelas (13) kita analogikan dengan hewan ternak kambing
-# Berikutnya kita lakukan lagi proses pertama menjadi 17 ini analogi hewan ternak sapi
-
-# tujuhbelas ke sembilan belas (19) sebagai hewan ternak unta.
-
-Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
-
 ====Theory====
 ====Outline====
 
@@ -878,6 +815,69 @@ Dengan berpijak kepada ''[[Program#assessment|assessment]]'' angka² dengan pros
 Sesuai dengan [[Home#prinsip|prinsip]] prosesnya saya bagi dalam '''''enam (6) tahap'''''. Masing² tahapan sangat panjang uraiannya. Jadi berikut ini saya sajikan berupa rangkuman dari ''[[Mapping#Penelusuran|hasil pemetaannya]]''.
 
 ===Korelasi===
+
+Seperti yang sudah dijelaskan sebelumnya proses angka '''2 dan 6''' ini dilakukan via skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] dari angka dua (2) terhadap angka prima ke-2 yaitu angka tiga (3) ke angka '''delapan (8)'''.
+
+; 13 + 8² = 13 + 64 = 77
+
+```json
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  |  5
+  1  +-----+
+     |  2  |  7     
+-----+-----+------
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------   
+     |  5  | 17
+  3  +-----+
+     | {6} | 19
+-----+-----+------
+```
+
+Sekarang bayangkan ada delapan (8) ekor hewan ternak yaitu domba, kambing, sapi dan unta. Kemudian tiap betina melahirkan anak dua (2) pasang jantan dan betina. 
+
+[[https://user-images.githubusercontent.com/36441664/103577483-80406000-4f07-11eb-8aaa-87b75fcfc85f.jpg]]
+
+Nah bagaimana perbandingannya dengan berjalannya waktu?<br>
+Apakah masih akan sama? Tentu tidak kan.<br> 
+Bagaimana menghitungnya?
+
+Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka masing² hewan ternak ada sepasang jantan betina dengan 4 anak total enam (6) ekor.
+
+; Dikandung oleh angka lima (5) ke angka (7) 
+<blockquote>ini adalah proses pasangan prima pertama.
+```json
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  |  5
+  1  +-----+
+     |  2  |  7     
+-----+-----+------
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------   
+     |  5  | 17
+  3  +-----+
+     | {6} | 19
+-----+-----+------
+```
+Can you rearrange these digits and achieve two dozen primes?</blockquote>
+# sebelas ke tigabelas (13) kita analogikan dengan hewan ternak kambing
+# Berikutnya kita lakukan lagi proses pertama menjadi 17 ini analogi hewan ternak sapi
+
+# tujuhbelas ke sembilan belas (19) sebagai hewan ternak unta.
+
+Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
 
 ====Grounds====
 ====Diagram====
