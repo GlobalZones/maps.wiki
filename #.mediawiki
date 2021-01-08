@@ -547,6 +547,8 @@ Karena objek pertama dialokasikan pada '''id: 1''' maka ujung putaran ada pada a
 
 ==Konsep==
 
+Konsep utama dari projek ini adalah merepresentasikan 114 repository secara keseluruhan. Ini akan dimulai pasangan '''11 dan 13''' dari id: 86 yang paling awal ada diluar hexagon sentral.
+
 ```json
 +-----+-----+-----+
 | 11‘ | 12‘ | 13‘ | {3¤}  ∑id = 86 - 88
