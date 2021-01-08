@@ -744,28 +744,6 @@ True Prime Pairs:
 
 ====Scheme====
 
-Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
-
-; 31 = 11th prime
-
-```json
- i  |  n |  i&n | 114i |  Δ
-----+----+------+------+-----
- 1  |  5 |   15 |  114 |  99 
-----+----+------+------+-----
- 2  |  7 |   27 |  228 | 201 
-----+----+------+------+-----
- 3  | 11 |  311 |  342 | {31}
-----+----+------+------+-----
- 4  | 13 |  413 |  456 | {43}
-----+----+------+------+-----
- 5  | 17 |  517 |  570 | {53}
-----+----+------+------+-----
- 6  | 19 |  619 |  684 | {65}
-----+----+------+------+-----
- ∑  | 72 | 1902 | 2394 | 492
-```
-
 ==Realisasi==
 
 
@@ -835,6 +813,29 @@ Can you rearrange these digits and achieve two dozen primes?</blockquote>
 Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
 
 ====Grounds====
+
+Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
+
+; 31 = 11th prime
+
+```json
+ i  |  n |  i&n | 114i |  Δ
+----+----+------+------+-----
+ 1  |  5 |   15 |  114 |  99 
+----+----+------+------+-----
+ 2  |  7 |   27 |  228 | 201 
+----+----+------+------+-----
+ 3  | 11 |  311 |  342 | {31}
+----+----+------+------+-----
+ 4  | 13 |  413 |  456 | {43}
+----+----+------+------+-----
+ 5  | 17 |  517 |  570 | {53}
+----+----+------+------+-----
+ 6  | 19 |  619 |  684 | {65}
+----+----+------+------+-----
+ ∑  | 72 | 1902 | 2394 | 492
+```
+
 ====Diagram====
 
 * [[DNA Recombination|https://docplayer.es/98179215-Reparacion-recombinacion-recombinacion.html]]
