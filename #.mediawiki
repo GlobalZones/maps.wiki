@@ -550,12 +550,6 @@ Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) ob
 
 Hal ini dimungkinkan karena pengalokasian objek dari angka '''30 ke 31''' bersesuaian dengan angka ''sembilan belas (19)'' tepat berada di atas angka '''''tujuhpuluh empat (74)'''''.
 
-Pola pada putaran berikutnya adalah sama yaitu 1 ke 7, 13 dan 19 mewakili (2,3,5) totalnya 19 x 6 atau 114 putaran. Pola berikutnya mulai di selisih prima ke-1 sd -5 atau 2 ke 11 yaitu 9.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|https://www.youtube.com/watch?v=fQL4KRH3wUQ]]
-
-Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
-
 ====Theory====
 
 Skema ini akan saya aplikasikan kedalam struktur pemrograman. Pada halaman ''[[Home#Komposisi|Pratinjau]]'' sudah dijelaskan tentang '''Skema 13:9'''. Nah komposisi ini yang kita akan gunakan.
@@ -725,6 +719,12 @@ Karena formasi 111+3 ini mulai dari angka 2, totalnya repdigit, tepat di angka 7
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
                                     1   1    1    1    1
 ```
+
+Pola pada putaran berikutnya adalah sama yaitu 1 ke 7, 13 dan 19 mewakili (2,3,5) totalnya 19 x 6 atau 114 putaran. Pola berikutnya mulai di selisih prima ke-1 sd -5 atau 2 ke 11 yaitu 9.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|https://www.youtube.com/watch?v=fQL4KRH3wUQ]]
+
+Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
 
 ==Konsep==
 
