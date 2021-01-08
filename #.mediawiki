@@ -1050,6 +1050,7 @@ Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) ob
 Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
 
 ==''Referensi''==
+* [[MediaWiki - Cara Format|https://m.mediawiki.org/wiki/Help:Formatting]]
 
 <table>
   <thead>
