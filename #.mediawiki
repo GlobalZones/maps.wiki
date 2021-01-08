@@ -1161,19 +1161,18 @@ id: 6
 ---+-----+-----+-----+-----+
 ```
 
-#; 1 + 72 = 73xid
+#; Tahap 1 ke 3 (Δ2): 72xid
 #* (1) id: 1 sd 7
 #* (2) id: 8 sd 31
 #* (3) id: 32 sd 73
 #
-#; 73 + 7x3 = 73 + 21 = 94xid
+#; Tahap 3 ke 5 (Δ5): 20xid
 #* (4) id: 74 sd 84
-#* (5) id: 85 sd 94
+#* (5) id: 85 sd 95
 #
-#; 95 + 19 = 114 x id
-#* (6) id: 95 sd 106
+#; Tahap 5 ke 12 (Δ7): 18xid
+#* (6) id: 96 sd 106
 #* (7) id: 106 sd 114
-#:::: Sampai tahap ini didapatkan format (12,7) dengan total 72 vs 42 objek dari 114 repository.
 #
 #; Tahap 12 ke 42 (Δ30): 7xid
 #* (8) id: 115
