@@ -1195,9 +1195,11 @@ id: 6
 #* (8) id: 158 sd 160
 #* (9) id: 161 sd 165
 
-Dari skema di atas dapat dilihat bahwa pola angka enam (6) ini melakukan transformasi palindrome dari 73 ke 37 via crossing (30,30,5) sehingga 12 x id bergabung dengan 102 ke 114.
+Dari skema di atas dapat dilihat pola angka enam (6) ini melakukan transformasi palindrome dari 73 ke 37 via crossing (30,30,5) sehingga 12 x id bergabung dengan 102 ke 114.
 
 ====Manuscript====
+
+Akar digital 19 adalah satu (1). Maka secara lengkapnya adalah via angka 39 dari format (7,13,19) sehingga menjadi '''65 ke 165''' dengan akar digital 11 ke 66 ke skema ''True Prime Pairs''.
 
 [[0#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/104045168-bbe16f80-5210-11eb-951d-bb1dddaae8a9.png width=300>]]
 
