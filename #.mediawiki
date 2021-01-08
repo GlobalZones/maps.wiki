@@ -539,6 +539,8 @@ Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) ob
 
 Konsep utama dari projek ini adalah merepresentasikan 114 repository secara keseluruhan. Ini akan dimulai pasangan '''11 dan 13''' dari '''id: 74''' yang paling awal ada diluar hexagon sentral.
 
+; 37 = mirror 73
+
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
 -----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
