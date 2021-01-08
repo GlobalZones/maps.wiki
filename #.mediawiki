@@ -559,8 +559,6 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 
 ====Theory====
 
-====Outline====
-
 ; 4 + 7 = 11
 
 ```json
@@ -595,6 +593,10 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
                                     1   1    1    1    1
 ```
+
+====Outline====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]
 
 ==Konsep==
 
