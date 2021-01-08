@@ -1162,7 +1162,7 @@ id: 6
 ---+-----+-----+-----+-----+
 ```
 
-#; Tahap 1 ke 3 (Δ2): 72xid
+#; Tahap 1 ke 3 (Δ2): 73xid
 #* (1) id: 1 sd 7
 #* (2) id: 8 sd 31
 #* (3) id: 32 sd 73
@@ -1194,6 +1194,8 @@ id: 6
 #* (7) id: 156 sd 157
 #* (8) id: 158 sd 160
 #* (9) id: 161 sd 165
+
+Dari skema di atas dapat dilihat bahwa pola angka enam (6) ini melakukan transformasi palindrome dari 73 ke 37 via crossing (30,30,5) sehingga 12 x id bergabung dengan 102 ke 114.
 
 ====Manuscript====
 
