@@ -31,7 +31,7 @@ __TOC__
 
 ==Metode==
 
-Disini saya lakukan pembagian objek hingga ''[[terhimpun|https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js]]'' dalam lingkup semua yang berkaitan berupa fungsi, skema, simbol, bentuk² geometri dan objek implementasi:
+Disini saya lakukan pembagian objek hingga ''[[terhimpun|https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js]]'' dalam lingkup semua hal yang berkaitan berupa fungsi, skema, simbol, bentuk² geometri dan objek implementasi:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
 
