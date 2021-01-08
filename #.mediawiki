@@ -517,30 +517,6 @@ Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetab
 
 ====Profile====
 
-Fenomena ini membentuk segitiga ''Tetraktis'' dimana 24 adalah batas terhadap jumlah bilangan prima yang dapat ditemukan pada konfigurasi ini. 
-
-<blockquote>The tetractys (pronounced "tet-trak'tis") is a triangular figure consisting of ten vertices arranged in four rows: one, two, three, and four dots in each row. It was a mystical symbol to the Pythagoreans, who lived during the 6th century B.C. There are fifteen primes in the figure below (reading forwards or backwards along the indicated lines), the largest of which is [[631|https://primes.utm.edu/curios/page.php?curio_id=16194]]<br><br>
-```json
-Twin Primes: 
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  |  5
-  1  +-----+
-     |  2  |  7     
------+-----+------
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+------   
-     |  5  | 17
-  3  +-----+
-     | {6} | 19
------+-----+------
-```
-Can you rearrange these digits and achieve two dozen primes?</blockquote>
-
 ===Node===
 
 Seperti yang sudah dijelaskan sebelumnya proses angka '''2 dan 6''' ini dilakukan via skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] dari angka dua (2) terhadap angka prima ke-2 yaitu angka tiga (3) ke angka '''delapan (8)'''.
@@ -578,7 +554,7 @@ Bagaimana menghitungnya?
 Tentunya kelahirannya yang tidak dalam satu waktu. Kita asumsikan sudah lahir semua maka masing² hewan ternak ada sepasang jantan betina dengan 4 anak total enam (6) ekor.
 
 ; Dikandung oleh angka lima (5) ke angka (7) 
-<blockquote>ini adalah proses pasangan prima pertama.<br><br>
+<blockquote>ini adalah proses pasangan prima pertama.
 ```json
 Twin Primes: 
 (5,7), (11,13), (17,19)
