@@ -664,6 +664,11 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
 ====Umum====
 ====Khusus====
 ===System===
+====Filosofi====
+
+====Analogi====
+
+===Pattern===
 
 ```json
 True Prime Pairs:
@@ -729,7 +734,7 @@ True Prime Pairs:
                     Δ                 Δ                 Δ       
 ```
 
-====Filosofi====
+====Outlook====
 
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
@@ -779,9 +784,6 @@ True Prime Pairs:
      |--- 2¨ --|
 ```
 
-====Analogi====
-===Pattern===
-====Outlook====
 ====Scheme====
 
 ==Realisasi==
