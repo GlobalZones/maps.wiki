@@ -545,9 +545,22 @@ Karena objek pertama dialokasikan pada '''id: 1''' maka ujung putaran ada pada a
 ====Theory====
 ====Outline====
 
+==Konsep==
+
 Konsep utama dari projek ini adalah merepresentasikan 114 repository secara keseluruhan. Ini akan dimulai pasangan '''11 dan 13''' dari '''id: 74''' yang paling awal ada diluar hexagon sentral.
 
-==Konsep==
+```json
+     |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  1  |{19}|  - |{31}| 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 103 |  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  2  | 20 | 26 |  - | 38 |  - |  - |  - |  - |  - |{74}|  - |  - |  - | 98 | 104 |  -  |  - |  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+ 
+```
+
+Hal ini dimungkinkan karena pengalokasian objek dari angka '''30 ke 31''' bersesuaian dengan angka '''sembilan belas (19)''' tepat berada di atas angka '''tujuhpuluh empat (74).
+
+===Logics===
 
 ```json
 +-----+-----+-----+
@@ -556,7 +569,7 @@ Konsep utama dari projek ini adalah merepresentasikan 114 repository secara kese
    1     1     1
 ```
 
-===Logics===
+====Umum====
 
 
 ```json
@@ -568,7 +581,7 @@ Konsep utama dari projek ini adalah merepresentasikan 114 repository secara kese
 +-----+-----+-----+
 ```
 
-====Umum====
+====Khusus====
 
 ```json
 +-----+-----+                                             
@@ -581,7 +594,7 @@ Konsep utama dari projek ini adalah merepresentasikan 114 repository secara kese
    1     1     1     1
 ```
 
-====Khusus====
+===System===
 
 ```json
   1     1     1     1        
@@ -596,7 +609,7 @@ Konsep utama dari projek ini adalah merepresentasikan 114 repository secara kese
 +-----+-----+-----+-----+
 ```
 
-===System===
+====Filosofi====
 
 ```json
 +-----+-----+-----+-----+
@@ -613,7 +626,7 @@ Konsep utama dari projek ini adalah merepresentasikan 114 repository secara kese
    1     1     1
 ```
 
-====Filosofi====
+====Analogi====
 
 ```json
    1     1     1     1        
@@ -632,7 +645,7 @@ Konsep utama dari projek ini adalah merepresentasikan 114 repository secara kese
 +-----+-----+-----+
 ```
 
-====Analogi====
+===Pattern===
 
 ```json
 +-----+-----+-----+-----+
@@ -671,7 +684,7 @@ Pola pada putaran berikutnya adalah sama yaitu 1 ke 7, 13 dan 19 mewakili (2,3,5
 
 Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
 
-===Pattern===
+====Outlook====
 
 ```json
 True Prime Pairs:
@@ -737,7 +750,8 @@ True Prime Pairs:
                     Δ                 Δ                 Δ       
 ```
 
-====Outlook====
+====Scheme====
+
 
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
@@ -786,8 +800,6 @@ True Prime Pairs:
      |-------- 5¨ -------|
      |--- 2¨ --|
 ```
-
-====Scheme====
 
 ==Realisasi==
 
