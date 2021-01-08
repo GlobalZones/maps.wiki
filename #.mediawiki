@@ -1161,16 +1161,17 @@ id: 6
 ---+-----+-----+-----+-----+
 ```
 
-#; Tahap 1 ke 3 (Δ2): 72xid
+#; Tahap 1 ke 3 (Δ2
+): 72xid
 #* (1) id: 1 sd 7
 #* (2) id: 8 sd 31
 #* (3) id: 32 sd 73
 #
-#; Tahap 3 ke 5 (Δ5): 20xid
+#; Tahap 3 ke 7 (Δ4): 20xid
 #* (4) id: 74 sd 84
 #* (5) id: 85 sd 95
 #
-#; Tahap 5 ke 12 (Δ7): 18xid
+#; Tahap 7 ke 12 (Δ5): 18xid
 #* (6) id: 96 sd 106
 #* (7) id: 106 sd 114
 #
