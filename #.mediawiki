@@ -1140,6 +1140,8 @@ Scheme-139:
 
 ====Branching====
 
+Uraian² di atas kita masih berada di kulit terluar belum masuk ke inti dari masing² karakter. Kita juga sama sekali belum masuk ke skema pemrograman. Katenanya kita akan lakukan pencabangan.
+
 ; (7+13+19+9) - (20+18) = 48 - 38 = 10
 
 ```json
