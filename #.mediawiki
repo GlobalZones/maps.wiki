@@ -731,6 +731,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 ===Logics===
 
 ```json
+  3x    3x    5x
 +-----+-----+-----+
 | 11‘ | 12‘ | 13‘ | {3¤}  ∑id = 86 - 88
 +-----+-----+-----+
