@@ -622,7 +622,6 @@ Scheme 13:9
            {43}
 ```
 
-Pada proses awalnya ini diinisiasi oleh angka '''2 dan 5''' ke '''10 dan 11''' yang ujungnya memberikan keluaran basis DNA dalam format (70,30,100) tadi. Detilnya diulas di angka ''[[10#Pola|sepuluh (10)]]''
 
 ; (43 + 157) / 2 = 100
 
@@ -664,6 +663,28 @@ Berikut ini yang saya maksud dengan ''Skema 111+3''. Diproses via prima kembar '
         Δ   Δ                                          Δ
        Φ17 Φ29.                                    111 object          
 ```
+
+; 57 + 81 = 139
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
+---+-----+-----
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
+---+-----+-----
+15 |
+
+```
+
+Pada proses awalnya ini diinisiasi oleh angka '''2 dan 5''' ke '''10 dan 11''' yang ujungnya memberikan keluaran basis DNA dalam format (70,30,100) tadi. Detilnya diulas di angka ''[[10#Pola|sepuluh (10)]]''
 
 ```json
       |-®-|--- 3® ----|--- 3® ----|-------- 5® ----------|
