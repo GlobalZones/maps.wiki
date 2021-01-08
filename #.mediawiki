@@ -535,7 +535,7 @@ Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) ob
 * layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
 * layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
 
-Konsep utama dari projek ini adalah merepresentasikan 114 repository secara keseluruhan. Ini akan dimulai pasangan '''11 dan 13''' dari '''id: 74''' yang paling awal ada diluar hexagon sentral.
+''[[Konsep|https://github.com/chetabahana/flowchart/wiki#model]]'' utama dari projek ini adalah merepresentasikan 114 repository secara keseluruhan. Ini akan dimulai pasangan '''11 dan 13''' dari '''id: 74''' yang paling awal ada diluar hexagon sentral.
 
 ; 37 = mirror 73
 
