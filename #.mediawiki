@@ -649,21 +649,6 @@ Formasi (70,30,100) ini mengandung filosofi tiga (3) layar dari '''''[[Home#Meto
 
 [[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101623118-8d724800-3a4a-11eb-8773-e2fb0033fa4b.png width=500>]]
 
-Berikut ini yang saya maksud dengan ''Skema 111+3''. Diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#penelusuran|Formasi-1729]]'''''.
-
-; 10x10 + 7+7 = 114 = 111+3 = Φ(11,13)
-
-```json
-  #5  | ® |------- 5® --------|----------- 6® -----------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |{1,77}
-------+---+---+---+---+---+---+---+---+---+----+----+----+----
- blok | 7 | 9 |{7}| 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 |  3 | 78
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-        Δ   Δ                                          Δ
-       Φ17 Φ29.                                    111 object          
-```
-
 ; 57 + 81 = 139
 
 ```json
@@ -682,6 +667,21 @@ id: 57
 ---+-----+-----
 15 |
 
+```
+
+Berikut ini yang saya maksud dengan ''Skema 111+3''. Diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#penelusuran|Formasi-1729]]'''''.
+
+; 10x10 + 7+7 = 114 = 111+3 = Φ(11,13)
+
+```json
+  #5  | ® |------- 5® --------|----------- 6® -----------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |{1,77}
+------+---+---+---+---+---+---+---+---+---+----+----+----+----
+ blok | 7 | 9 |{7}| 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 |  3 | 78
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+        Δ   Δ                                          Δ
+       Φ17 Φ29.                                    111 object          
 ```
 
 Pada proses awalnya ini diinisiasi oleh angka '''2 dan 5''' ke '''10 dan 11''' yang ujungnya memberikan keluaran basis DNA dalam format (70,30,100) tadi. Detilnya diulas di angka ''[[10#Pola|sepuluh (10)]]''
