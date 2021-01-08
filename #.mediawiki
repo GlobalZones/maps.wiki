@@ -507,6 +507,19 @@ Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar
 
 ====Profile====
 
+Putaran awal akan mewakili 12 repository via pasangan prima '''5 dan 7''' ke angka ''tujuhpuluh dua (72)''. Persis jumlah enam (6) angka ''True Prime Pairs''.
+
+; 5x6 + 7x6 = 30 + 42 = 72
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 73
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+        6   6   6   6   6 | 6   6   6   6    6    6    6   
+```
+
+
 ===Node===
 
 ====Theory====
