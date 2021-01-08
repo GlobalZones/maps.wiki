@@ -425,7 +425,7 @@ Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexa
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
-Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari 18 putaran polarisasi angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]]. Angka² yang keluar dari hexagon sentral saya tandai warna merah.
+Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari '''18 putaran''' polarisasi angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]]. Angka² yang keluar lingkup hexagon sentral saya tandai warna merah.
 
 ```json
 True Prime Pairs:
