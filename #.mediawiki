@@ -523,6 +523,39 @@ Putaran awal angka enam (6) akan mewakili 12 repository via pasangan prima '''5 
 
 Karena objek pertama dialokasikan pada '''id: 1''' maka ujung putaran ada pada angka '''tujuhpuluh tiga (73)''' yang jatuh di putaran ke-10 persis dengan akar digital dari angka ini.
 
+====Outline====
+
+Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
+
+Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka ''[[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home#Primes]]'' dimana hasilnya adalah seperti berikut ini:
+
+* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
+* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
+* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
+
+Pola pada putaran berikutnya adalah sama yaitu 1 ke 7, 13 dan 19 mewakili (2,3,5) totalnya 19 x 6 atau 114 putaran. Pola berikutnya mulai di selisih prima ke-1 sd -5 atau 2 ke 11 yaitu 9.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|https://www.youtube.com/watch?v=fQL4KRH3wUQ]]
+
+Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
+
+Konsep utama dari projek ini adalah merepresentasikan 114 repository secara keseluruhan. Ini akan dimulai pasangan '''11 dan 13''' dari '''id: 74''' yang paling awal ada diluar hexagon sentral.
+
+```json
+     |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  1  |{19}|  - | 31 | 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 103 |  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  2  | 20 | 26 |  - | 38 |  - |  - |  - |  - |  - |{74}|  - |  - |  - | 98 | 104 |  -  |  - |  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+ 
+```
+
+Hal ini dimungkinkan karena pengalokasian objek dari angka '''30 ke 31''' bersesuaian dengan angka '''sembilan belas (19)''' tepat berada di atas angka '''tujuhpuluh empat (74).
+
 ====Theory====
 
 ```json
@@ -543,22 +576,7 @@ Karena objek pertama dialokasikan pada '''id: 1''' maka ujung putaran ada pada a
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
        {7}
 ```
-====Outline====
-
 ==Konsep==
-
-Konsep utama dari projek ini adalah merepresentasikan 114 repository secara keseluruhan. Ini akan dimulai pasangan '''11 dan 13''' dari '''id: 74''' yang paling awal ada diluar hexagon sentral.
-
-```json
-     |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  1  |{19}|  - | 31 | 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 103 |  -  |  - |  - |
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  2  | 20 | 26 |  - | 38 |  - |  - |  - |  - |  - |{74}|  - |  - |  - | 98 | 104 |  -  |  - |  - |
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+ 
-```
-
-Hal ini dimungkinkan karena pengalokasian objek dari angka '''30 ke 31''' bersesuaian dengan angka '''sembilan belas (19)''' tepat berada di atas angka '''tujuhpuluh empat (74).
 
 ===Logics===
 
@@ -665,24 +683,6 @@ Hal ini dimungkinkan karena pengalokasian objek dari angka '''30 ke 31''' berses
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
    1     1     1     1     1     1     1     1     1   
 ```
-
-Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
-
-[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
-
-Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka ''[[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home#Primes]]'' dimana hasilnya adalah seperti berikut ini:
-
-* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
-* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
-* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
-
-Pola pada putaran berikutnya adalah sama yaitu 1 ke 7, 13 dan 19 mewakili (2,3,5) totalnya 19 x 6 atau 114 putaran. Pola berikutnya mulai di selisih prima ke-1 sd -5 atau 2 ke 11 yaitu 9.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg>|https://www.youtube.com/watch?v=fQL4KRH3wUQ]]
-
-Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
 
 ====Outlook====
 
