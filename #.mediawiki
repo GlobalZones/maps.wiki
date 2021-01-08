@@ -1196,6 +1196,8 @@ id: 6
 
 ====Manuscript====
 
+[[0#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/104045168-bbe16f80-5210-11eb-951d-bb1dddaae8a9.png width=400>]]
+
 ```json
 Compositions
 ============
