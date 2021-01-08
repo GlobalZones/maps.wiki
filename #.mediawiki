@@ -594,6 +594,9 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
    1     1     1
 ```
 
+===Logics===
+
+
 ```json
    1     1
 +-----+-----+                                             
@@ -602,6 +605,8 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
 | 11‘ | 12‘ | 13‘ | 3¤      
 +-----+-----+-----+
 ```
+
+====Umum====
 
 ```json
 +-----+-----+                                             
@@ -613,6 +618,8 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
 +-----+-----+-----+-----+
    1     1     1     1
 ```
+
+====Khusus====
 
 ```json
   1     1     1     1        
@@ -626,6 +633,8 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
 | 14  | 15  | 16  | 17  | 4¤  
 +-----+-----+-----+-----+
 ```
+
+===System===
 
 ```json
 +-----+-----+-----+-----+
@@ -641,6 +650,8 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
 +-----+-----+-----+
    1     1     1
 ```
+
+====Filosofi====
 
 ```json
    1     1     1     1        
@@ -658,13 +669,6 @@ Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasi
 | 18  | 19  | 20  | 3¤
 +-----+-----+-----+
 ```
-
-===Logics===
-
-====Umum====
-====Khusus====
-===System===
-====Filosofi====
 
 ====Analogi====
 
