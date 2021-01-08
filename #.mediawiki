@@ -1175,29 +1175,25 @@ id: 6
 #* (7) id: 106 sd 114
 #:::: Sampai tahap ini didapatkan format (12,7) dengan total 72 vs 42 objek dari 114 repository.
 #
-#; 115 + 7 = 121 x id
+#; Tahap 12 ke 42 (Δ30): 7xid
 #* (8) id: 115
 #* (9) id: 116 sd 118
 #* (0) id: 119 sd 121
-#::::; 12 + 30 = 42
 #
-#; 122 + 13 = 135 x id
+#; Tahap 42 ke 72 (Δ30): 13xid
 #* (1) id: 122 sd 123
 #* (2) id: 124 sd 135
 #* (3) id: 124 sd 135
-#::::; 42 + 30 = 72
 #
-#; 136 + 19 = 155 x id
+#; Tahap 72 ke 77 (Δ5): 19xid
 #* (4) id: 136 sd 139
 #* (5) id: 140 sd 143
 #* (6) id: 144 sd 155
-#::::; 72 + 5 = 77
 #
-#; 156 + 9 = 165 x id
+#; Tahap 77 ke 114 (Δ37): 9xid
 #* (7) id: 156 sd 157
 #* (8) id: 158 sd 160
 #* (9) id: 161 sd 165
-#::::; 77 + 37 = 114
 
 ====Manuscript====
 
