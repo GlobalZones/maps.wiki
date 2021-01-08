@@ -873,6 +873,7 @@ Can you rearrange these digits and achieve two dozen primes?</blockquote>
 Kesimpulannya skema ini adalah proses '''6 ke 8''' di angka 68 sehingga menghasilkan rangkap akar digital 8 dari angka '''7 ke 1''' di angka 71 yang mendaur ulang angka dua (2) di '''100 ke 50'''
 
 ====Grounds====
+====Diagram====
 
 Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
@@ -896,7 +897,7 @@ Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetab
  ∑  | 72 | 1902 | 2394 | 492
 ```
 
-====Diagram====
+===Template===
 
 * [[DNA Recombination|https://docplayer.es/98179215-Reparacion-recombinacion-recombinacion.html]]
 
@@ -943,7 +944,7 @@ Dengan berpijak kepada ''[[Program#assessment|assessment]]'' angka² dengan pros
 
 Sesuai dengan [[Home#prinsip|prinsip]] prosesnya saya bagi dalam '''''enam (6) tahap'''''. Masing² tahapan sangat panjang uraiannya. Jadi berikut ini saya sajikan berupa rangkuman dari ''[[Mapping#Penelusuran|hasil pemetaannya]]''.
 
-===Template===
+====Package====
 
 Masing² tahap saya namakan sesuai angka kunci (lihat tabulasi). Jadi tahap pertama kita namakan Tahap-139, disusul Tahap-247, Tahap-114, Tahap-286, Tahap-157, dan Tahap-786.
 
@@ -956,7 +957,6 @@ Masing² tahap saya namakan sesuai angka kunci (lihat tabulasi). Jadi tahap pert
 
 Hasil pemetaan dari Skema DNA ini berujung ke ''[[1#Manuscript|29 baris 8 kolom]]''. Nah jika Anda hitung jumlah sel didalamnya tepat ada <b>139</b>. Ini yang saya maksudkan dengan angka ini.
 
-====Package====
 ====Updating====
 
 ===Delivery===
