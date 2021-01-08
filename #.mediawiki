@@ -413,7 +413,7 @@ Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang dimunculkan be
 (997, 3, 1, -3)
 ```
 
-Bilangan² ini mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|http://www.hexspin.com/minor-hexagons/]]'' dan mulai berputar lagi.
+Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima ini terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|http://www.hexspin.com/minor-hexagons/]]'' dan mulai berputar lagi.
 
 ; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
 
