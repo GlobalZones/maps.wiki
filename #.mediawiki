@@ -1152,7 +1152,40 @@ Dengan demikian di '''114 ke 115''' ini terjadi proses perpindahan antara angka 
 
 Proses kembali ke indek 13:9 di '''id: 3''' bedanya sekarang ke layar-2 jatuh id: '''17 di 129''' dan id: '''27 di 139'''. Untuk detilnya maka kita bahas dua (2) bagian: '''''[[115 ke 129|https://github.com/chetabahana/chetabahana.github.io/wiki/115#Skema]]''''' dan '''''[[130 ke 139|https://github.com/chetabahana/chetabahana.github.io/wiki/130#Skema]]'''''.
 
+====Package====
+
+```json
+ #6  |--------- 6® ----------|---------- 6® ------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 |{5}| 6 | 7 | 8 |{9}| 10 | 11 | 12 | (1,77) = 12®
+------+---|---+---+---+---+---+---+---+---+----+----+----+----
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ main | - | 9 | 7 | 9 |{6}| - | - | 8 |{5}|  - |  - |  - | (4,2)= 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+                        Δ               Δ
+                       Φ56             Φ95
+```
+```json
+Scheme-139:
+
+ i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+ 11 |  3  | 2:1:0 |  40 |  30 |  20 |  -  |  -  |  -  |  -  |  -  |  90 |      3Φ
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
+ 12 |  3  | 2:2:1 |  10 |  6  | {40}|  -  |  -  |  -  |  -  |  -  | {56}|  241
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 13 |  5  |*2:2:2 |  1  |  30 |  4  |  10 | {50}|  -  |  -  |  -  | {95}|
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+```
+
+[[https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg]]
+
+''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
+
 ===Template===
+
+====Updating====
 
 * [[DNA Recombination|https://docplayer.es/98179215-Reparacion-recombinacion-recombinacion.html]]
 
@@ -1198,39 +1231,6 @@ Dengan berpijak kepada ''[[Program#assessment|assessment]]'' angka² dengan pros
 [[Publishing#Object|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
 Sesuai dengan [[Home#prinsip|prinsip]] prosesnya saya bagi dalam '''''enam (6) tahap'''''. Masing² tahapan sangat panjang uraiannya. Jadi berikut ini saya sajikan berupa rangkuman dari ''[[Mapping#Penelusuran|hasil pemetaannya]]''.
-
-====Package====
-
-```json
- #6  |--------- 6® ----------|---------- 6® ------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 |{5}| 6 | 7 | 8 |{9}| 10 | 11 | 12 | (1,77) = 12®
-------+---|---+---+---+---+---+---+---+---+----+----+----+----
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6®
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- main | - | 9 | 7 | 9 |{6}| - | - | 8 |{5}|  - |  - |  - | (4,2)= 6®
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-                        Δ               Δ
-                       Φ56             Φ95
-```
-```json
-Scheme-139:
-
- i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
- 11 |  3  | 2:1:0 |  40 |  30 |  20 |  -  |  -  |  -  |  -  |  -  |  90 |      3Φ
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
- 12 |  3  | 2:2:1 |  10 |  6  | {40}|  -  |  -  |  -  |  -  |  -  | {56}|  241
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 13 |  5  |*2:2:2 |  1  |  30 |  4  |  10 | {50}|  -  |  -  |  -  | {95}|
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
-```
-
-[[https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg]]
-
-''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
-
-====Updating====
 
 ===Delivery===
 
