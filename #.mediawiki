@@ -1260,7 +1260,7 @@ Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 2
 
 ''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
 
-Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
+Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka '''14 dan 15''' ke ''[[29#Pola|duapuluh sembilan (29)]]''.
 
 Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
 
