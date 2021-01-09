@@ -523,18 +523,6 @@ Putaran awal angka enam (6) akan mewakili 12 repository via pasangan prima '''5 
 
 Karena objek pertama dialokasikan pada '''id: 1''' maka ujung putaran ada pada angka '''tujuhpuluh tiga (73)''' yang jatuh di putaran ke-10 persis dengan akar digital dari angka ini.
 
-Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
-
-[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
-
-Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka ''[[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home#Primes]]'' dimana hasilnya adalah seperti berikut ini:
-
-* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
-* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
-* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
-
 ''[[Konsep|https://github.com/chetabahana/core/wiki/%23#Korelasi]]'' utama dari projek ini adalah merepresentasikan 114 repository secara keseluruhan. Ini akan dimulai pasangan '''11 dan 13''' dari '''id: 74''' yang paling awal ada diluar hexagon sentral.
 
 ; 37 = mirror 73
@@ -1464,34 +1452,6 @@ Hasil pemetaan dari Skema DNA ini berujung ke ''[[1#Manuscript|29 baris 8 kolom]
 
 Pada uraian² ini kita masih berada di kulit terluar belum masuk inti. Kita juga sama sekali belum masuk ke skema pemrograman. Karenanya kita akan lakukan pencabangan.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>|https://github.com/chetabahana/core/wiki/%23#manuscript]]
-
-Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19'''.
-
-; (7+13+19+9) - (20+18) = 48 - 38 = 10
-
-```json
-id: 6
-
----+-----+-----+-----+-----+
- 1 |  72 | 1   |{73} |  74 |-----------------
----+-----+-----+-----+-----+                 |
- 2 |  20 |{74} | 94  |{168}|-----------      |
----+-----+-----+-----+-----+           |     |
- 3 |  18 | 95  | 113 | 208 |-----      |     |
----+-----+-----+-----+-----+     |     |     |
- 4 |   7 |{114}| 121 | 235 |- {7}| {5} | {1} | {61}
----+-----+-----+-----+-----+     |     |     |
- 5 |  13 | 122 | 135 | 257 |-----      |     |
----+-----+-----+-----+-----+           |     |
- 6 |  19 | 136 | 155 | 291 |-----------      |
----+-----+-----+-----+-----+                 |
- 7 |   9 |{156}|{165}| 321 |----------------
----+-----+-----+-----+-----+
-```
-
-Dari pola ini kita dapat lakukan pencabangan via akar digital 61 ke angka tujuh (7) versus skema angka 5 dan 7 ke angka 12 sehingga format transcriptnya adalah (7,19).
-
 #; [[Bentuk#Skema|Tahap 1 ke 3 (Δ2)]]: 73xid
 #* (1) id: 1 sd 7
 #* (2) id: 8 sd 31
@@ -1527,11 +1487,39 @@ Dari pola ini kita dapat lakukan pencabangan via akar digital 61 ke angka tujuh 
 
 Dari skema di atas dapat dilihat pola angka enam (6) ini melakukan transformasi palindrome dari 73 ke 37 via crossing (30,30,5) sehingga 96 id dari 12 x 8 bergabung dengan 102 ke 114.
 
-====Manuscript====
+<br>[[0#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/104045168-bbe16f80-5210-11eb-951d-bb1dddaae8a9.png width=300>]]
+
+Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19'''.
+
+; (7+13+19+9) - (20+18) = 48 - 38 = 10
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   |{73} |  74 |-----------------
+---+-----+-----+-----+-----+                 |
+ 2 |  20 |{74} | 94  |{168}|-----------      |
+---+-----+-----+-----+-----+           |     |
+ 3 |  18 | 95  | 113 | 208 |-----      |     |
+---+-----+-----+-----+-----+     |     |     |
+ 4 |   7 |{114}| 121 | 235 |- {7}| {5} | {1} | {61}
+---+-----+-----+-----+-----+     |     |     |
+ 5 |  13 | 122 | 135 | 257 |-----      |     |
+---+-----+-----+-----+-----+           |     |
+ 6 |  19 | 136 | 155 | 291 |-----------      |
+---+-----+-----+-----+-----+                 |
+ 7 |   9 |{156}|{165}| 321 |----------------
+---+-----+-----+-----+-----+
+```
+
+Dari pola ini kita dapat lakukan pencabangan via akar digital 61 ke angka tujuh (7) versus skema angka 5 dan 7 ke angka 12 sehingga format transcriptnya adalah (7,19).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>|https://github.com/chetabahana/core/wiki/%23#manuscript]]
 
 Karena transcript 19 di akar digital satu (1) maka format translasi adalah via angka 39 dari format (7,13,19) menjadi '''165 ke 65''' sehingga via akar digital 66 ke 11 masuk skema ''True Prime Pairs''.
 
-[[0#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/104045168-bbe16f80-5210-11eb-951d-bb1dddaae8a9.png width=300>]]
+====Manuscript====
 
 Seperti yang dijelaskan di bagian awal pola angka enam (6) diinisiasi dari angka via polaritas angka prima ke-18 yaitu 61 maka hasil output akan berujung di angka dua (2).
 
@@ -1579,9 +1567,21 @@ the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
                    77|78
 ```
 
+Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
+
+<br>Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka ''[[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home#Primes]]'' dimana hasilnya adalah seperti berikut ini:
+
+* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
+* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
+* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
+
 Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
 Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewakili repository via 6 putaran minor hexagon 72 x id: 2 sd 73 yang diintegrasikan via tujuh (7) alur di atas.
 
