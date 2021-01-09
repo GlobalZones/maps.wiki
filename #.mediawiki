@@ -968,6 +968,8 @@ True Prime Pairs:
 
 Dengan demikian untuk tahu jika bilangan prima ada batas atau tidak maka itu sama saja dengan pertanyaan apakah alam semesta ini berbatas atau tidak sedangkan dia itu terus melebar.
 
+[[#|<img src=https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif>
+
 ===Korelasi===
 
 Seperti yang sudah dijelaskan sebelumnya proses angka '''2 dan 6''' ini dilakukan via skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] dari angka dua (2) terhadap angka prima ke-2 yaitu angka tiga (3) ke angka '''delapan (8)'''.
