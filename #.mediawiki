@@ -1521,7 +1521,7 @@ Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan pri
 
 ====Manuscript====
 
-Seperti yang dijelaskan di bagian awal pola angka enam (6) diinisiasi dari angka '''dua (2)''' via prima ke-18 yaitu 61 maka hasil output '''2 dan 9''' berulang kembali di angka ''[[11#Pola|sebelas (11)]]''.
+Seperti yang dijelaskan di bagian awal pola angka enam (6) diinisiasi dari angka '''dua (2)''' via prima ke-18 yaitu 61 maka dengan output '''2 dan 9''' sistem kembali berulang di angka ''[[11#Pola|sebelas (11)]]''.
 
 ```json
 Compositions
