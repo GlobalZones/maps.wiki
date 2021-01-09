@@ -264,7 +264,7 @@ Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatka
 
 ===Form===
 
-[[<img width=800 src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
+[[<img width=800 src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
 
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
