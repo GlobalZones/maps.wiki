@@ -9,7 +9,7 @@
       <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
-      <th>[[Sinergi#Skema|:arrow_backward:]] [[Sinergi#Skema|Prev]]</th>
+      <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
       <th>[[#|:repeat:]] [[#|Base]]</th>
       <th>[[Internal#Skema|Next]] [[Internal#Skema|:arrow_forward:]]</th>
       <th>[[Identifikasi#Manuscript|Last]] [[Identifikasi#Manuscript|:fast_forward:]]</th>
@@ -65,7 +65,7 @@ __TOC__
       <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
-      <th>[[Sinergi#Skema|:arrow_backward:]] [[Sinergi#Skema|Prev]]</th>
+      <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
       <th>[[#|:repeat:]] [[#|Base]]</th>
       <th>[[Internal#Skema|Next]] [[Internal#Skema|:arrow_forward:]]</th>
       <th>[[Identifikasi#Manuscript|Last]] [[Identifikasi#Manuscript|:fast_forward:]]</th>
