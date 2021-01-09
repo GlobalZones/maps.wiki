@@ -1207,7 +1207,7 @@ Dari pola ini kita dapat lakukan pencabangan via akar digital 61 ke angka tujuh 
 #* (5) id: 85 sd 95
 #
 #; Tahap 7 ke 12 (Δ5): 18xid
-#* (6) id: 96 sd 106
+#* (6) id: '''96''' sd 106
 #* (7) id: 106 sd 114
 #
 #; Tahap 12 ke 42 (Δ30): 7xid
@@ -1221,7 +1221,7 @@ Dari pola ini kita dapat lakukan pencabangan via akar digital 61 ke angka tujuh 
 #* (3) id: 129 sd 135
 #
 #; Tahap 72 ke 77 (Δ5): 19xid
-#* (4) id: 136 sd 139
+#* (4) id: 136 sd '''139'''
 #* (5) id: 140 sd 143
 #* (6) id: 144 sd 155
 #
@@ -1230,7 +1230,7 @@ Dari pola ini kita dapat lakukan pencabangan via akar digital 61 ke angka tujuh 
 #* (8) id: 158 sd 160
 #* (9) id: 161 sd 165
 
-Dari skema di atas dapat dilihat pola angka enam (6) ini melakukan transformasi palindrome dari 73 ke 37 via crossing (30,30,5) sehingga 12 x id bergabung dengan 102 ke 114.
+Dari skema di atas dapat dilihat pola angka enam (6) ini melakukan transformasi palindrome dari 73 ke 37 via crossing (30,30,5) sehingga 96 id dari 12 x 8 bergabung dengan 102 ke 114.
 
 ====Manuscript====
 
