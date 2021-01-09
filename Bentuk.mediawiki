@@ -25,6 +25,8 @@ __TOC__
 
 ==Skema==
 
+[[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
+
 ===Pola===
 
 Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
@@ -261,8 +263,6 @@ Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatka
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
 
 ; 6 x 12 = 72
-
-[[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
 
