@@ -29,7 +29,7 @@ __TOC__
 
 ====Basis====
 
-Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github.io/blob/a82aaf7c0409e39f042dd8c3bfc1cefdc19ed571/_data/_feeds/_section/skema.json#L6]]'' berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
+Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/skema.json#L6]]'' berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
 
 ; 619 = 114th prime
 
