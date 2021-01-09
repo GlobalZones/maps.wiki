@@ -229,7 +229,7 @@ Seperti yang Anda lihat daftar bilangan ini dimulai dari '''[[5 dan 7|https://gi
 
 [[<img width=300 src=https://user-images.githubusercontent.com/36441664/104091656-45487e80-52b1-11eb-8d29-2f246b56dd98.jpg>|https://jsonlint.com/]]
 
-Bilangan² ini ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/skema.json#L6]]'' dengan cara memasukannya sebagai text atau ''string'' dalam format json. Kita bisa padatkan spasi yang tidak diperlukan kemudian lakukan validasi.
+Bilangan² ini ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/skema.json#L6]]'' dengan mengalokasikan sebagai text atau ''string'' dalam format ''[[JSON|https://www.freecodecamp.org/learn/data-visualization/json-apis-and-ajax/]]''. Kita bisa padatkan spasi yang tidak diperlukan kemudian lakukan validasi.
 
 ```json
 {
