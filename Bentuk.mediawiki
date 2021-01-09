@@ -29,7 +29,7 @@ __TOC__
 
 ====Basis====
 
-Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[Bentuk#Pola|dimunculkan]]'' berdasarkan kaidah ''prime hexagon''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
+Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[Bentuk#Pola|dimunculkan]]'' berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
 
 ; 619 = 114th prime
 
