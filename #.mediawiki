@@ -951,6 +951,8 @@ id: 57
      |--- 2¨ --|
 ```
 
+Berikutnya saya uraikan cara merealisasikan koneksi ini.
+
 ==Realisasi==
 
 [[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/104076594-1ac2db00-5249-11eb-900d-b2008dbb3642.jpg>]]
