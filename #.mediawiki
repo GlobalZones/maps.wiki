@@ -1513,11 +1513,11 @@ id: 6
 ---+-----+-----+-----+-----+
 ```
 
-Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19'''.
+Karena transcript 19 di akar digital satu (1) maka format translasi adalah via angka 39 dari format (7,13,19) menjadi '''165 ke 65''' sehingga via akar digital 66 ke 11 masuk skema ''True Prime Pairs''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>|https://github.com/chetabahana/core/wiki/%23#manuscript]]
 
-Karena transcript 19 di akar digital satu (1) maka format translasi adalah via angka 39 dari format (7,13,19) menjadi '''165 ke 65''' sehingga via akar digital 66 ke 11 masuk skema ''True Prime Pairs''.
+Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19''' yang berujung di angka sembilan (9).
 
 ====Manuscript====
 
