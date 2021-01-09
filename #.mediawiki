@@ -954,9 +954,9 @@ True Prime Pairs:
 
 ==Realisasi==
 
-[[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/104076486-ca4b7d80-5248-11eb-8128-6c204639566c.jpeg>]]
-
 [[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/104076594-1ac2db00-5249-11eb-900d-b2008dbb3642.jpg>]]
+
+[[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/104076486-ca4b7d80-5248-11eb-8128-6c204639566c.jpeg>]]
 
 [[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/104076489-cddf0480-5248-11eb-8cc0-e89103271f54.jpg>]]
 
