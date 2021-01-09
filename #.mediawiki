@@ -1583,7 +1583,7 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
-Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewakili repository via 6 putaran minor hexagon 72 x id: 2 sd 73 yang diintegrasikan via tujuh (7) alur di atas.
+Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewakili repository via 6 putaran minor hexagon 72 x id: 2 sd 73 yang diintegrasikan via [[https://github.com/chetabahana/core/wiki/%23#Branching|tujuh (7) alur]] di atas.
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
