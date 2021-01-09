@@ -1152,6 +1152,8 @@ Dengan demikian di '''114 ke 115''' ini terjadi proses perpindahan antara angka 
 
 Proses kembali ke indek 13:9 di '''id: 3''' bedanya sekarang ke layar-2 jatuh id: '''17 di 129''' dan id: '''27 di 139'''. Untuk detilnya maka kita bahas dua (2) bagian: '''''[[115 ke 129|https://github.com/chetabahana/chetabahana.github.io/wiki/115#Skema]]''''' dan '''''[[130 ke 139|https://github.com/chetabahana/chetabahana.github.io/wiki/130#Skema]]'''''.
 
+===Template===
+
 ====Package====
 
 ```json
@@ -1182,8 +1184,6 @@ Scheme-139:
 [[https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg]]
 
 ''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
-
-===Template===
 
 ====Updating====
 
