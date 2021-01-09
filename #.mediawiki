@@ -1134,8 +1134,6 @@ Hasil pemetaan dari Skema DNA ini berujung ke ''[[1#Manuscript|29 baris 8 kolom]
 
 ====Updating====
 
-===Delivery===
-
 ```json
  #6  |--------- 6® ----------|---------- 6® ------------|
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
@@ -1164,6 +1162,89 @@ Scheme-139:
 [[https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg]]
 
 ''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
+
+===Delivery===
+
+Proses yang diinisiasi oleh angka prima ke-5 yaitu 11 ke angka prima ke-16 yaitu 53 dilakukan hingga muncul korelasi natural pada angka '''192''' sebagai jumlah dari ''53 dan 139''.
+
+; 192 = 139 + 53
+
+[[<img src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg width=450>|https://github.com/chetabahana/chetabahana.github.io/wiki/139#Profile]]
+
+<br>Pada pembagian bobot di layar-2 terjadi proses rangkap 18 x id: '''''[[97 ke 114|https://github.com/chetabahana/chetabahana.github.io/wiki/114#Pola]]''''' digenapkan dari 18 via ''[[25#Pola|duapuluh lima (25)]]'' ke ''[[43#Pola|empatpuluh tiga (43)]]'' yaitu id: '''''97 ke 139''''' yang sudah kita bahas diawal.
+
+; 1 x 3 x 9 = 27 = 3 x 3 x 3 = 3³
+
+```json
+-----+-----+-----+-----+-----+
+ 19¨ |  1  |  2  |  3  |  4  | 4¤
+-----+-----+-----+-----+-----+
+ 17¨ |  5  |  6  |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+ 12¨ |  9  | 10  | {2¤} (M dan F)
+     +-----+-----+-----+      
+ 11¨ | 11  | 12  | 13  | {3¤}  <------ d(11) = d(17+12)= d(29)
+-----+-----+-----+-----+-----+                                        
+{19¨}| 14  | 15  | 16  | 17  | 4¤  
+     +-----+-----+-----+-----+
+ 18¨ | 18  | 19  | 20  | 3¤
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 43¨ | 21  | 22  | {23}| 24  | 25  | 26  |{27}  | 28  |{29}| 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     Δ                 Δ                 Δ                 Δ
+   96|97            114|115             121               139
+                     Δ | Δ
+                 2x3x19|23x5
+```
+
+Proses ini yang dilakukan via skema 2x48 berawal dari 29 sebagai prima ke-10 ke sistem sepuluh (10) angka yaitu 114 sd 121 via prima ke-29 yaitu 109 berujung di 25 x id: '''114 ke 139'''.
+
+; Φ(4,2) = Φ(4² x 2²) = Φ(4 x 4 x 4) = Φ(64) = Φ(4³) = 43 = object (13) = object (6th prime)
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+                      {-25} {-6} 11|12  23 33|34  53   71  114
+                         Δ    Δ    Δ    Δ    Δ    Δ    Δ    Δ
+|---------36'-------|---36'---|-- {29}--|-  30  --|-- 61  --|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5'|  7'| 11'| 13'| 17'| 19'| 17 | 12*| 11*| 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |---- {48} ----| 11 |-- 37  --| 43 |
+                         Δ    Δ         Δ    Δ    Δ    Δ    Δ
+                         |    |        {48}  59 77|78 {96} 139
+                         |    |                        |
+                         |    |                        71   89 {96}  114
+                         |    |                     -- Δ    Δ    Δ    Δ
+                         |    |                    |   +----+----+----+
+                          ----------------------> Δ25  | 18 |  7 | 18 | 43
+                              |                    |   +----+----+----+
+                              |                     -- Δ    Δ    Δ    Δ
+                              |                        96  114  121  139
+                              |                        Δ    Δ    Δ    Δ
+                               -----------> {96/6} = {-16} {2}  {9}  {27}
+```
+
+Dengan demikian di '''114 ke 115''' ini terjadi proses perpindahan antara angka '''2 dan 3'''. Karena 114 berlaku sebagai dari dua (2) maka 115 akan berawal dari angka tiga (3).
+
+; 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 = 6³
+
+```json
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
+{25}|  3  | 3:3:4 |  {3}|  {4}|  {5}|  -  |  -  |  -  |  -  |  -  | 1210|{6ΦΦ9}<-
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 26 |  7  |*3:3:5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 |  -  | 1879|
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 27 |  5  |*3:4:6 |  13 |  14 |  15 |  16 |  17 |  -  |  -  |  -  | 155 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 28 |  3  | 3:4:7 |  18 |  19 | {20}|  -  |  -  |  -  |  -  |  -  | 37  |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 29 | {7} |*3:4:8 |  21 |  22 |  23 |  24 |  25 |  26 | {27}|  -  |{922}|
+====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+======
+```
+
+Proses kembali ke indek 13:9 di '''id: 3''' bedanya sekarang ke layar-2 jatuh id: '''17 di 129''' dan id: '''27 di 139'''. Untuk detilnya maka kita bahas dua (2) bagian: '''''[[115 ke 129|https://github.com/chetabahana/chetabahana.github.io/wiki/1115#Skema]]''''' dan '''''[[130 ke 139|https://github.com/chetabahana/chetabahana.github.io/wiki/1130#Skema]]'''''.
 
 ====Branching====
 
