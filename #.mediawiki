@@ -728,7 +728,6 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 
 ==Konsep==
 
-===Logics===
 
 ```json
   3x    3x    5x
@@ -738,8 +737,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
    1     1     1
 ```
 
-====Umum====
-
+===Logics===
 
 ```json
    1     1
@@ -750,7 +748,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 +-----+-----+-----+
 ```
 
-====Khusus====
+====Umum====
 
 ```json
 +-----+-----+                                             
@@ -763,7 +761,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
    1     1     1     1
 ```
 
-===System===
+====Khusus====
 
 ```json
   1     1     1     1        
@@ -778,7 +776,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 +-----+-----+-----+-----+
 ```
 
-====Filosofi====
+===System===
 
 ```json
 +-----+-----+-----+-----+
@@ -795,7 +793,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
    1     1     1
 ```
 
-====Analogi====
+====Filosofi====
 
 ```json
    1     1     1     1        
@@ -814,7 +812,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 +-----+-----+-----+
 ```
 
-===Pattern===
+====Analogi====
 
 ```json
 +-----+-----+-----+-----+
@@ -835,7 +833,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
    1     1     1     1     1     1     1     1     1   
 ```
 
-====Outlook====
+===Pattern===
 
 ```json
 True Prime Pairs:
@@ -901,8 +899,7 @@ True Prime Pairs:
                     Δ                 Δ                 Δ       
 ```
 
-====Scheme====
-
+====Outlook====
 
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
@@ -951,6 +948,8 @@ True Prime Pairs:
      |-------- 5¨ -------|
      |--- 2¨ --|
 ```
+
+====Scheme====
 
 ==Realisasi==
 
