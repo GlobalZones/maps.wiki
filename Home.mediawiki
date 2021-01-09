@@ -11,7 +11,7 @@
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
       <th>[[#|:arrow_backward:]] [[#|Prev]]</th>
       <th>[[#|:repeat:]] [[#|Base]]</th>
-      <th>[[Project-Online|Next]] [[Project-Online|:arrow_forward:]]</th>
+      <th>[[Bentuk#Skema|Next]] [[Bentuk#Skema|:arrow_forward:]]</th>
       <th>[[Directions#Penyambungan|Last]] [[Directions#Penyambungan|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
       <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
@@ -925,7 +925,7 @@ Sekian.<br><br>
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
       <th>[[#|:arrow_backward:]] [[#|Prev]]</th>
       <th>[[#|:repeat:]] [[#|Base]]</th>
-      <th>[[Project-Online|Next]] [[Project-Online|:arrow_forward:]]</th>
+      <th>[[Bentuk#Skema|Next]] [[Bentuk#Skema|:arrow_forward:]]</th>
       <th>[[Directions#Penyambungan|Last]] [[Directions#Penyambungan|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
       <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
