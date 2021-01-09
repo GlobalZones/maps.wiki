@@ -1169,6 +1169,10 @@ Scheme-139:
 
 Pada uraian² ini kita masih berada di kulit terluar belum masuk inti. Kita juga sama sekali belum masuk ke skema pemrograman. Karenanya kita akan lakukan pencabangan.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>|https://github.com/chetabahana/core/wiki/%23#manuscript]]
+
+Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19'''.
+
 ; (7+13+19+9) - (20+18) = 48 - 38 = 10
 
 ```json
