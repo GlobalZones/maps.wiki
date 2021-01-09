@@ -11,7 +11,7 @@
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
       <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
       <th>[[#|:repeat:]] [[#|Base]]</th>
-      <th>[[Internal#Skema|Next]] [[Internal#Skema|:arrow_forward:]]</th>
+      <th>[[Origin#Skema|Next]] [[Origin#Skema|:arrow_forward:]]</th>
       <th>[[Identifikasi#Manuscript|Last]] [[Identifikasi#Manuscript|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
       <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
@@ -351,7 +351,7 @@ Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
       <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
       <th>[[#|:repeat:]] [[#|Base]]</th>
-      <th>[[Internal#Skema|Next]] [[Internal#Skema|:arrow_forward:]]</th>
+      <th>[[Origin#Skema|Next]] [[Origin#Skema|:arrow_forward:]]</th>
       <th>[[Identifikasi#Manuscript|Last]] [[Identifikasi#Manuscript|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
       <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
