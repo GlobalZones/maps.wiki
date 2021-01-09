@@ -227,6 +227,8 @@ Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculka
 
 Seperti yang Anda lihat daftar bilangan ini dimulai dari '''[[5 dan 7|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L1]]''' sesuai ''True Prime Pairs''. Ujungnya ada di baris '''[[165 ke 166|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L166]]''' sesuai dengan jumlah objek dari angka enam (6).
 
+[[<img width=300 src=https://user-images.githubusercontent.com/36441664/104091656-45487e80-52b1-11eb-8d29-2f246b56dd98.jpg>|https://jsonlint.com/]]
+
 ```json
 {
     "title": "skema",
