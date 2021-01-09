@@ -258,7 +258,7 @@ const csvStringToArray = strData =>
 }
 ```
 
-Berikutnya kita bahas cara menempatkan kode pada ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''.
+Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatkan kode pada ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''.
 
 ====Frame====
 ===Form===
