@@ -113,7 +113,7 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' m
 
 Proses yang terjadi pada unit objek di level berikutnya akan persis dengan proses ketika awal dia menjadi ''event''. Jadi yang berbeda adalah objek ''input dan output'' sedangkan polanya sama.
 
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#Node]]
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#Manuscript]]
 
 Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
 
