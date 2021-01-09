@@ -27,6 +27,29 @@ __TOC__
 
 ===Pola===
 
+Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
+
+; 6 x 12 = 72
+
+[[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
+
+<br>Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
+
+; (5+7) / 6 = 12 / 6 = 2 = 1st prime
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+```
+
+Proses yang terjadi pada unit objek di level berikutnya akan persis dengan proses ketika awal dia menjadi ''event''. Jadi yang berbeda adalah objek ''input dan output'' sedangkan polanya sama.
+
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#Node]]
+
+Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
+
 ====Basis====
 
 Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/skema.json#L6]]'' berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat bahwa size filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]'' hanya 2.52 KB.
