@@ -204,7 +204,6 @@ Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculka
 
 Seperti yang Anda lihat daftar bilangan ini dimulai dari '''5 dan 7''' sesuai ''True Prime Pairs''. Ujungnya ada di baris '''165 ke 166''' sesuai dengan jumlah objek dari angka enam (6).
 
-sampai 
 ====Frame====
 ===Form===
 ====Shape====
