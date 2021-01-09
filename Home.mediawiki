@@ -762,7 +762,7 @@ Dengan demikian secara garis besar proses angka² yang terjadi pada pola dari an
 
 ===Struktur===
 
-Formasi ini kita gunakan untuk ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
+Formasi ini kita gunakan untuk ''[[pencabangan|https://github.com/chetabahana/core/wiki/%23#Barnching]]'' alur '''2 ke 3''' dan '''4 ke 3''' mewakili 123 dan 43 objek prima (11,13) dengan akar digital (2,4) membentuk kembali (1,2,3) di angka '''6 ke 1''' dengan 165 objek.
 
 ```json
 id: 6
