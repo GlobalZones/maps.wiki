@@ -243,6 +243,23 @@ Bilangan² ini ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github
 
 File ini kita tempatkan di repository utama sehingga dapat diakses dimanapun kita perlukan. Cara ambil data dapat dilakukan via ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''
 
+```js
+const csvStringToArray = strData =>
+{
+    const objPattern = new RegExp(("(\\,|\\r?\\n|\\r|^)(?:\"([^\"]*(?:\"\"[^\"]*)*)\"|([^\\,\\r\\n]*))"),"gi");
+    let arrMatches = null, arrData = [[]];
+    while (arrMatches = objPattern.exec(strData)){
+        if (arrMatches[1].length && arrMatches[1] !== ",")arrData.push([]);
+        arrData[arrData.length - 1].push(arrMatches[2] ? 
+            arrMatches[2].replace(new RegExp( "\"\"", "g" ), "\"") :
+            arrMatches[3]);
+    }
+    return arrData;
+}
+```
+
+Metoda parser ''[[csvStringToArray|https://gist.github.com/Jezternz/c8e9fafc2c114e079829974e3764db75]]'' ini bisa dapat Anda simak di GitHub.
+
 ====Frame====
 ===Form===
 ====Shape====
