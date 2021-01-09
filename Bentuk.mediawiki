@@ -240,6 +240,9 @@ Bilangan² ini ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github
     "lisence": "The definite key to identify whether you use our concept is when there a kind of development item lies a unified assignment in hexagonal form by six (6) corresponding sets while each sets pick a combination of six (6) routes with a pairing of six (6) to six (6) of all channels."
 }
 ```
+
+Cara akses dapat dilakukan via Situs GitHub dengan menggunakan [[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]
+
 ====Frame====
 ===Form===
 ====Shape====
