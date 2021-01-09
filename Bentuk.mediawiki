@@ -227,6 +227,15 @@ Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculka
 
 Seperti yang Anda lihat daftar bilangan ini dimulai dari '''[[5 dan 7|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L1]]''' sesuai ''True Prime Pairs''. Ujungnya ada di baris '''[[165 ke 166|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L166]]''' sesuai dengan jumlah objek dari angka enam (6).
 
+```json
+{
+    "title": "skema",
+    "style": {},
+    "skema": "Title: Bagan Eksekusi\nparticipant Buka Toko\nparticipant Stok Barang\nparticipant Merchant Center\nparticipant Peluang Terbaik\nparticipant Portfolio\nparticipant Network\nBuka Toko-->Stok Barang: Optimasi\nStok Barang->Merchant Center: Cloud-Task-API\nMerchant Center->Peluang Terbaik: Cloud-Site-API\nPeluang Terbaik->>Portfolio: Google-Ads-API\nPortfolio->>Stok Barang: Google-Trend-API\nPortfolio-->>Network: eShop SEO\n",
+    "primes": "(5,2,1,0),(7,3,1,0)",
+    "lisence": "The definite key to identify whether you use our concept is when there a kind of development item lies a unified assignment in hexagonal form by six (6) corresponding sets while each sets pick a combination of six (6) routes with a pairing of six (6) to six (6) of all channels."
+}
+```
 ====Frame====
 ===Form===
 ====Shape====
