@@ -261,7 +261,10 @@ const csvStringToArray = strData =>
 Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatkan kode pada ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''.
 
 ====Frame====
+
 ===Form===
+
+[[<img width=800 src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
 
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
