@@ -1315,7 +1315,7 @@ Dari skema di atas dapat dilihat pola angka enam (6) ini melakukan transformasi 
 
 ====Manuscript====
 
-Akar digital 19 adalah satu (1). Maka format translasi adalah via angka 39 dari format (7,13,19) sehingga menjadi '''165 ke 65''' maka akar digital 66 ke 11 masuk skema ''True Prime Pairs''.
+Karena transcript 19 di akar digital satu (1) maka format translasi adalah via angka 39 dari format (7,13,19) menjadi '''165 ke 65''' sehingga via akar digital 66 ke 11 masuk skema ''True Prime Pairs''.
 
 [[0#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/104045168-bbe16f80-5210-11eb-951d-bb1dddaae8a9.png width=300>]]
 
