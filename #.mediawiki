@@ -974,6 +974,13 @@ Dengan demikian untuk tahu jika bilangan prima ada batas atau tidak maka itu sam
 
 [[#|<img width=600 src=https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif>]]
 
+Nah sekarang bagaimana pendapat Anda dengan gambar yang sering dqn berulang saya munculkan dengan tanda panah metah seperti berikut ini.
+
+[[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
+
+Jadi yang menjadi batas adalah black hole ini.<br>
+Bagaimana pula skema nya?
+
 ===Korelasi===
 
 Seperti yang sudah dijelaskan sebelumnya proses angka '''2 dan 6''' ini dilakukan via skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] dari angka dua (2) terhadap angka prima ke-2 yaitu angka tiga (3) ke angka '''delapan (8)'''.
