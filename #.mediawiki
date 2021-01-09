@@ -1489,7 +1489,7 @@ Dari skema di atas dapat dilihat pola angka enam (6) ini melakukan transformasi 
 
 <br>[[0#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/104045168-bbe16f80-5210-11eb-951d-bb1dddaae8a9.png width=300>]]
 
-Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19'''.
+Dari pola ini kita dapat lakukan pencabangan via akar digital 61 ke angka tujuh (7) versus skema angka 5 dan 7 ke angka 12 sehingga format transcriptnya adalah (7,19).
 
 ; (7+13+19+9) - (20+18) = 48 - 38 = 10
 
@@ -1513,7 +1513,7 @@ id: 6
 ---+-----+-----+-----+-----+
 ```
 
-Dari pola ini kita dapat lakukan pencabangan via akar digital 61 ke angka tujuh (7) versus skema angka 5 dan 7 ke angka 12 sehingga format transcriptnya adalah (7,19).
+Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19'''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>|https://github.com/chetabahana/core/wiki/%23#manuscript]]
 
