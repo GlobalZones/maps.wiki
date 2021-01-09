@@ -1244,7 +1244,7 @@ Dengan demikian di '''114 ke 115''' ini terjadi proses perpindahan antara angka 
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+======
 ```
 
-Proses kembali ke indek 13:9 di '''id: 3''' bedanya sekarang ke layar-2 jatuh id: '''17 di 129''' dan id: '''27 di 139'''. Untuk detilnya maka kita bahas dua (2) bagian: '''''[[115 ke 129|https://github.com/chetabahana/chetabahana.github.io/wiki/1115#Skema]]''''' dan '''''[[130 ke 139|https://github.com/chetabahana/chetabahana.github.io/wiki/1130#Skema]]'''''.
+Proses kembali ke indek 13:9 di '''id: 3''' bedanya sekarang ke layar-2 jatuh id: '''17 di 129''' dan id: '''27 di 139'''. Untuk detilnya maka kita bahas dua (2) bagian: '''''[[115 ke 129|https://github.com/chetabahana/chetabahana.github.io/wiki/115#Skema]]''''' dan '''''[[130 ke 139|https://github.com/chetabahana/chetabahana.github.io/wiki/130#Skema]]'''''.
 
 ====Branching====
 
