@@ -1517,11 +1517,11 @@ Karena transcript 19 di akar digital satu (1) maka format translasi adalah via a
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>|https://github.com/chetabahana/core/wiki/%23#manuscript]]
 
-Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19''' yang berujung di angka sembilan (9).
+Disini kita akan korelasikan antara pola angka enam (6) dan formasi pasangan prima '''5 dan 7''' yang menjadi pijakan awal polaritas menuju angka '''13 dan 19''' yang berujung di angka ''[[9#Pola|sembilan (9)]]''.
 
 ====Manuscript====
 
-Seperti yang dijelaskan di bagian awal pola angka enam (6) diinisiasi dari angka via polaritas angka prima ke-18 yaitu 61 maka hasil output akan berujung di angka dua (2).
+Seperti yang dijelaskan di bagian awal pola angka enam (6) diinisiasi dari angka '''dua (2)''' via prima ke-18 yaitu 61 maka hasil output '''2 dan 9''' akan berujung di angka ''[[11#Pola|sebelas (11)]]''.
 
 ```json
 Compositions
