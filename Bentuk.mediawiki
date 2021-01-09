@@ -202,7 +202,7 @@ Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculka
 (997, 3, 1, -3)
 ```
 
-Seperti yang Anda lihat daftar bilangan ini dimulai dari '''[[5 dan 7|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L166]]''' sesuai ''True Prime Pairs''. Ujungnya ada di baris '''[[165 ke 166|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L166]]''' sesuai dengan jumlah objek dari angka enam (6).
+Seperti yang Anda lihat daftar bilangan ini dimulai dari '''[[5 dan 7|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L1]]''' sesuai ''True Prime Pairs''. Ujungnya ada di baris '''[[165 ke 166|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L166]]''' sesuai dengan jumlah objek dari angka enam (6).
 
 ====Frame====
 ===Form===
