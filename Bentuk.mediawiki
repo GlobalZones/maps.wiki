@@ -19,7 +19,7 @@
   </tbody>
 </table>
 
-Alur '''[[5 ke 4|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#MlFaktor]]''' berasal dari alur [[Layout|3 ke 5]] adalah proses ke-2/3 Formasi '''18-20 (id: 81)''' pada [[Struktur|Partisi ke-3]] atau ke-5/12 dari Flowchart. Scope: Grup-2 Formasi-1729 yaitu Blok 19 ke (25,26) via 16.
+Alur '''[[1 ke 3|https://github.com/chetabahana/core/wiki/%23#Branching]]''' berasal dari alur [[Layout|3 ke 5]] adalah proses ke-2/3 Formasi '''18-20 (id: 81)''' pada [[Struktur|Partisi ke-3]] atau ke-5/12 dari Flowchart. Scope: Grup-2 Formasi-1729 yaitu Blok 19 ke (25,26) via 16.
 
 __TOC__
 
