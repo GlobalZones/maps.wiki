@@ -236,11 +236,11 @@ layer| 1st |   2nd (Route)   |           3rd (Channel)           |∑(2,3)
      |-- {12¨} --|
 ```
 
-Kendalanya adalah kita tidak menemukan hubungan signifikan antara angka '''2 dan 6'''. Berikutnya kita bahas bagaimana pola 114 angka ini dengan formasi ''prime hexagon''. 
+Kendalanya adalah kita tidak menemukan hubungan signifikan antara angka '''2 dan 6'''. Berikutnya kita bahas bagaimana pola 114 angka ini dengan formasi ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. 
 
 ===Form===
 
-Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang dimunculkan berdasarkan kaidah ''prime hexagon''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
+Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[Bentuk#Pola|dimunculkan]]'' berdasarkan kaidah ''prime hexagon''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
 
 ; 619 = 114th prime
 
