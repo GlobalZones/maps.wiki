@@ -52,7 +52,7 @@ Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 
 
 ====Basis====
 
-Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/skema.json#L6]]'' berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat bahwa size filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]'' hanya 2.52 KB.
+Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang  berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat bahwa size filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]'' hanya 2.52 KB.
 
 ; 619 = 114th prime
 
@@ -228,6 +228,8 @@ Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang ''[[dimunculka
 Seperti yang Anda lihat daftar bilangan ini dimulai dari '''[[5 dan 7|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L1]]''' sesuai ''True Prime Pairs''. Ujungnya ada di baris '''[[165 ke 166|https://github.com/chetabahana/hexagon/tree/master/output-1000-values.txt#L166]]''' sesuai dengan jumlah objek dari angka enam (6).
 
 [[<img width=300 src=https://user-images.githubusercontent.com/36441664/104091656-45487e80-52b1-11eb-8d29-2f246b56dd98.jpg>|https://jsonlint.com/]]
+
+Bilangan² ini ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/skema.json#L6]]'' dengan cara memasukannya sebagai text atau ''string'' dalam format json. Kita bisa padatkan spasi yang tidak diperlukan kemudian lakukan validasi.
 
 ```json
 {
