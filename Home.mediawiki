@@ -98,7 +98,7 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' m
 
 ; 6 x 12 = 72
 
-[[Bentuk#Frames|<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png>]]
+[[Bentuk#Frames|<img width=400 src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png>]]
 
 <br>Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
 
