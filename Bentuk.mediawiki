@@ -111,7 +111,7 @@ Dari pola angka enam (6) dapat dilihat bahwa angka 61 inilah yang kemudian menga
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>|https://github.com/chetabahana/core/wiki/%23#manuscript]]
 
-<br>Dari sini ketemu bagaimana proses angka 61 terjadi dari angka 18 karena setiap proses palindrome ini berlaku simetri pada angka '''3,6,9''' yang berjumlah delapan belas (18).
+<br>Dari sini ketemu bagaimana proses angka 61 terjadi dari angka 18 karena setiap adanya proses palindrome ini berlaku simetri pada angka '''3,6,9''' yang berjumlah delapan belas (18).
 
 ; 6 x 12 = 72
 
