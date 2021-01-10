@@ -25,6 +25,17 @@ __TOC__
 
 ==Skema==
 
+Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
+
+; (5+7) / 6 = 12 / 6 = 2 = 1st prime
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+```
+
 [[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>]]
 
 Angka prima pertama bukan angka satu (1) melainkan dua (2) dimana dia tepat memiliki polaritas di angka '''delapanbelas (18)''' maka setiap proses angka ini akan melibatkan angka enam (6).
@@ -117,17 +128,6 @@ Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari '''18
 ```
 
 ===Pola===
-
-Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
-
-; (5+7) / 6 = 12 / 6 = 2 = 1st prime
-
-```json
-  #1  |------ {5®} -------|------------ {7®} ------------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-```
 
 Proses yang terjadi pada unit objek di level berikutnya akan persis dengan proses ketika awal dia menjadi ''event''. Jadi yang berbeda adalah objek ''input dan output'' sedangkan polanya sama.
 
