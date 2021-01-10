@@ -66,6 +66,8 @@ Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
 
+Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari '''18 putaran''' polarisasi angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]]. Angka² yang keluar lingkup hexagon sentral saya tandai warna merah.
+
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
 -----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
