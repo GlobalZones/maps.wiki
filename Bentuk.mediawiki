@@ -377,6 +377,22 @@ Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatka
 
 ====Frame====
 
+Halaman akan selalu hanya memperhitungkan <code>_config.yml</code> file tingkat root.
+
+Ini berarti bahwa file konfigurasi apa pun di dalam repositori submodule Anda akan diabaikan saat diimpor, yang berarti bahwa tema tertentu yang Anda pilih akan diabaikan.
+
+Alternatif lain adalah menghosting situs Halaman terpisah dari setiap repositori Anda. Untuk menjaga URL yang ada tetap sama, Anda harus mengganti nama repositori Anda menjadi <code><akun>/<akun>.github.io.</code> 
+
+Melakukan hal ini akan memungkinkan domain kustom ini diwarisi oleh semua situs Halaman lain yang terdaftar di bawah akun Anda alih-alih dihosting dari sebuah alamat github.io.
+
+Setelah Anda membuat perubahan itu, Anda kemudian dapat pergi ke repositori lain yang dihosting di bawah akun GitHub Anda dan mengaktifkan Halaman dalam pengaturan repositori mereka.
+
+Repositori apa pun yang Anda gunakan untuk melakukan ini akan tersedia di <code>https://<akun>.github.io/repository-name/</code>
+
+Jika Anda tidak senang mengubah nama, maka Anda masih dapat melakukannya, meskipun domain apa pun yang ada tidak akan berfungsi lagi dan situs Halaman di luar repositori ini akan dihosting dari <code>github.io</code> (kecuali Anda menambahkan domain / subdomain khusus yang berbeda ke mereka dalam pengaturan repositori).
+
+Anda dapat memilih untuk mencampur dan mencocokkan pendekatan ini — di mana beberapa repositori disertakan sebagai submodul dan yang lainnya dihosting sebagai situs terpisah — tetapi situs Jekyll apa pun perlu dihosting sebagai repositori terpisah atau perlu bergantung pada file konfigurasi dari root gudang.
+
 ===Form===
 
 
