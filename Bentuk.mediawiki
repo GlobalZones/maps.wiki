@@ -77,7 +77,7 @@ Proses yang terjadi pada unit objek di level berikutnya akan persis dengan prose
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#Node]]
 
-Dengan demikian pola input ini terjadi dari proses angka '''2 dan 3''' ke angka '''5 dan 7'''. Dimana angka tiga (3) mengantar polaritas angka delapan belas (18) via angka enam (6).
+Dengan demikian pola input ini terjadi dari proses angka '''2 dan 3''' ke angka '''5 dan 7'''. Dimana angka tiga (3) mengantar polaritas angka delapan belas (18) dari angka dua (2) via angka enam (6).
 
 ; 6 x 12 = 72
 
