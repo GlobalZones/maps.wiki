@@ -27,7 +27,7 @@ __TOC__
 
 [[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>]]
 
-Angka prima pertama bukan angka satu (1) melainkan dua (2) dimana dia tepat memiliki polaritas di angka delapanbelas (18) maka setiap proses angka ini akan melibatkan angka enam (6).
+Angka prima pertama bukan angka satu (1) melainkan dua (2) dimana dia tepat memiliki polaritas di angka '''delapanbelas (18)''' maka setiap proses angka ini akan melibatkan angka enam (6).
 
 ```json
 id: 2
