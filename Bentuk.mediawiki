@@ -105,6 +105,10 @@ id: 6
 ---+-----+-----+-----+-----+
 ```
 
+Dari pola angka enam (6) dapat dilihat bahwa angka 61 inilah yang kemudian mengantar angka '''5 ke 7''' dan prosesnya dilakukan secara palindrome via akar digital 61 ke angka tujuh (7).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>|https://github.com/chetabahana/core/wiki/%23#manuscript]]
+
 ; 6 x 12 = 72
 
 [[<img width=700 src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
