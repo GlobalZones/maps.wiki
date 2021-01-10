@@ -83,6 +83,10 @@ Dengan demikian pola input ini terjadi dari proses angka '''2 dan 3''' ke angka 
 
 [[<img width=700 src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
 
+Karenanya event 0 ke 1 terjadi dari putaran 18 ke 19. Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
+
 Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari '''18 putaran''' polarisasi angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]]. Angka² yang keluar lingkup hexagon sentral saya tandai warna merah.
 
 ```json
