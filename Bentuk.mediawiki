@@ -364,21 +364,12 @@ Bilangan² ini ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github
 }
 ```
 
-File ini kita tempatkan di repository utama sehingga dapat diakses dimanapun kita perlukan. Cara ambil data dapat dilakukan via metoda parser ''[[csvStringToArray|https://gist.github.com/Jezternz/c8e9fafc2c114e079829974e3764db75]]''.
+File ini kita tempatkan di repository utama sehingga dapat diakses dimanapun kita perlukan. Cara ambil data dapat dilakukan via metoda parser ''[[<code>split ()</code>|https://www.w3schools.com/jsref/jsref_split.asp]]''.
 
 ```js
-const csvStringToArray = strData =>
-{
-    const objPattern = new RegExp(("(\\,|\\r?\\n|\\r|^)(?:\"([^\"]*(?:\"\"[^\"]*)*)\"|([^\\,\\r\\n]*))"),"gi");
-    let arrMatches = null, arrData = [[]];
-    while (arrMatches = objPattern.exec(strData)){
-        if (arrMatches[1].length && arrMatches[1] !== ",")arrData.push([]);
-        arrData[arrData.length - 1].push(arrMatches[2] ? 
-            arrMatches[2].replace(new RegExp( "\"\"", "g" ), "\"") :
-            arrMatches[3]);
-    }
-    return arrData;
-}
+var primes = '5,2,1,0,7,3,1,0,13,5,1,0,17,0,1,1,19,1,1,1,23,2,1,1,29,2,...';
+var prime = primes.split(',', 10);
+console.log(prime);
 ```
 
 Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatkan kode pada ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''.
