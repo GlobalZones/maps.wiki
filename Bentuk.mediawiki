@@ -364,14 +364,13 @@ Bilangan² ini ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github
 }
 ```
 
-File ini kita tempatkan di repository utama sehingga dapat diakses dimanapun kita perlukan. Cara ambil data dapat dilakukan via metoda ''[[<code>split ()</code>|https://www.w3schools.com/jsref/jsref_split.asp]]'' seperti ini:
+File ini kita tempatkan di repository utama sehingga dapat diakses dimanapun kita perlukan. Cara ambil data dapat dilakukan via metoda parse ''[[<code>split ()</code>|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split]]'' seperti ini:
 
 ```js
-const primes = '5,2,1,0,7,3,1,0,13,5,1,0,17,0,1,1,19,1,1,1,23,2,1,1,29,2,...';
 const prime = primes.split(',');
-console.log(parseInt(prime[12]));
+console.log(parseInt(prime[(114-4)*4]));
 
-//Output> 17
+//Output> 619
 ```
 
 Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatkan kode pada ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''.
