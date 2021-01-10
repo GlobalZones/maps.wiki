@@ -29,15 +29,6 @@ Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di ske
 
 [[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>]]
 
-; (5+7) / 6 = 12 / 6 = 2 = 1st prime
-
-```json
-  #1  |------ {5®} -------|------------ {7®} ------------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-```
-
 Angka prima pertama bukan angka satu (1) melainkan dua (2) dimana dia tepat memiliki polaritas di angka '''delapanbelas (18)''' maka setiap proses angka ini akan melibatkan angka enam (6).
 
 ```json
@@ -69,6 +60,15 @@ Permutation:
 143 x 2 = 286
 143 = d(8), 286 = d(7)
 10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
+```
+
+; (5+7) / 6 = 12 / 6 = 2 = 1st prime
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
+------+---+---+---+---+---+---+---+---+---+----+----+----+
 ```
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
