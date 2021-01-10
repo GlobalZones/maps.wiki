@@ -171,7 +171,7 @@ Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angk
      |--- 2¨ --|
 ```
 
-Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Dari pasangan ''5 dan 7'' saya setel '''12 repository utama''' ditunjang oleh '''102 lainnya'''. Berikut akan saya uraikan detilnya.
+Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Dari pasangan ''5 dan 7'' saya setel '''12 repository utama''' ditunjang oleh '''102 lainnya'''.
 
 ====Basis====
 
