@@ -83,7 +83,7 @@ Dengan demikian pola input ini terjadi dari proses angka '''2 dan 3''' ke angka 
 
 [[<img width=700 src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
 
-Karenanya event '''0 ke 1''' terjadi dari putaran '''18 ke 19'''. Dari semua referensi saya yang bisa saya dapat maka chart ini yang cocok. Kata kuncinya: ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
+Karenanya event '''0 ke 1''' terjadi dari putaran '''18 ke 19'''. Dari semua referensi yang bisa saya dapat maka chart ini yang cocok. Kata kuncinya: ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
