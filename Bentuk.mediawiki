@@ -79,6 +79,32 @@ Proses yang terjadi pada unit objek di level berikutnya akan persis dengan prose
 
 Dengan demikian pola input ini terjadi dari proses angka '''2 dan 3''' ke angka '''5 dan 7'''. Dimana angka tiga (3) mengantar polaritas angka delapan belas (18) dari angka dua (2) via angka enam (6).
 
+===Pola===
+
+Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu proses pola angka enam (6) akan ditrigger oleh angka prima terkecil yang memunculkan polaritas ini.
+
+; 61 = 18th prime
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   |{73} |  74 |-----------------
+---+-----+-----+-----+-----+                 |
+ 2 |  20 |{74} | 94  |{168}|-----------      |
+---+-----+-----+-----+-----+           |     |
+ 3 |  18 | 95  | 113 | 208 |-----      |     |
+---+-----+-----+-----+-----+     |     |     |
+ 4 |   7 |{114}| 121 | 235 |- {7}| {5} | {1} | {61}
+---+-----+-----+-----+-----+     |     |     |
+ 5 |  13 | 122 | 135 | 257 |-----      |     |
+---+-----+-----+-----+-----+           |     |
+ 6 |  19 | 136 | 155 | 291 |-----------      |
+---+-----+-----+-----+-----+                 |
+ 7 |   9 |{156}|{165}| 321 |----------------
+---+-----+-----+-----+-----+
+```
+
 ; 6 x 12 = 72
 
 [[<img width=700 src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png>|https://github.com/chetabahana/core/wiki/%23#Shape]]
@@ -139,7 +165,7 @@ Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari '''18
 
 Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
 
-===Pola===
+====Basis====
 
 Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang  berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat bahwa size filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]'' hanya 2.52 KB.
 
@@ -348,8 +374,6 @@ const csvStringToArray = strData =>
 ```
 
 Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatkan kode pada ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''.
-
-====Basis====
 
 ====Frame====
 
