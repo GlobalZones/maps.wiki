@@ -181,6 +181,60 @@ Berikut saya uraikan detilnya.
 
 ====Basis====
 
+```json
+True Prime Vektors ζ(s):
+(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
+
+----------------------+-----+-----+-----+                                    ---
+     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
+     |                +-----+-----+-----+-----+                        |      |
+     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
+     |  |             +-----+-----+-----+-----+             |          |      |
+     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
+     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
+      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
+        |  |          +-----+-----+-----+-----+                 |      |      |
+         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
+289        |          +-----+-----+-----+-----+-----+                  |      |
+ |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
+  --------------------+-----+-----+-----+-----+-----+                  |     ---
+     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
+     |                +-----+-----+-----+                              |      |
+     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
+     |  |             +-----+-----+-----+                       |      |      |
+     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «--- Δ (Rep Fork)  | {2®} |      |
+     |  |  |          +-----+-----+-----+                       |      |     ---
+     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
+     |  |             +-----+-----+-----+                              |      |
+     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨
+329  |                +-----+-----+-----+                                     |
+  |   ‹--------- 19:12|  10 |  60 | {70} (36) ‹--------------------- Φ        |
+   -------------------+-----+-----+                                          ---
+    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
+     |                +-----+-----+                                           |
+     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨
+     |  |             +-----+-----+-----+-----+-----+                  |      |
+     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
+     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
+      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
+        |  |          +-----+-----+                               |           |
+         --|---› 28:17| 100 | {100} (50) ------------------------»           19¨
+168        |          +-----+                                                 |
+|         102 -› 29:18| 50  | 50(68) ---------> Δ                             |
+----------------------+-----+
+```
+
+====Frame====
+
+===Form===
+
+====Shape====
+====Profile====
+===Node===
+====Theory====
+====Outline====
+
+==Konsep==
 Di bawah ini adalah polarisasi bilangan² prima yang ada dalam lingkup angka 1000 berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat bahwa size filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]'' hanya 2.52 KB.
 
 ; 619 = 114th prime
@@ -381,9 +435,17 @@ console.log(parseInt(prime[(114-4)*4]));
 
 Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatkan kode pada ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''.
 
-====Frame====
+===Logics===
+====Umum====
+====Khusus====
+===System===
+====Filosofi====
+====Analogi====
+===Pattern===
+====Outlook====
+====Scheme====
 
-===Form===
+==Realisasi==
 
 Halaman akan selalu hanya memperhitungkan <code>_config.yml</code> file tingkat root.
 
@@ -401,24 +463,6 @@ Jika Anda tidak senang mengubah nama, maka Anda masih dapat melakukannya, meskip
 
 Anda dapat memilih untuk mencampur dan mencocokkan pendekatan ini — di mana beberapa repositori disertakan sebagai submodul dan yang lainnya dihosting sebagai situs terpisah — tetapi situs Jekyll apa pun perlu dihosting sebagai repositori terpisah atau perlu bergantung pada file konfigurasi dari root gudang.
 
-====Shape====
-====Profile====
-===Node===
-====Theory====
-====Outline====
-
-==Konsep==
-===Logics===
-====Umum====
-====Khusus====
-===System===
-====Filosofi====
-====Analogi====
-===Pattern===
-====Outlook====
-====Scheme====
-
-==Realisasi==
 ===Korelasi===
 ====Grounds====
 ====Diagram====
