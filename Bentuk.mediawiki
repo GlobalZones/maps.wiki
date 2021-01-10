@@ -364,7 +364,7 @@ Bilangan² ini ''[[dimunculkan|https://github.com/chetabahana/chetabahana.github
 }
 ```
 
-File ini kita tempatkan di repository utama sehingga dapat diakses dimanapun kita perlukan. Cara ambil data dapat dilakukan via metoda parser ''[[<code>split ()</code>|https://www.w3schools.com/jsref/jsref_split.asp]]''.
+File ini kita tempatkan di repository utama sehingga dapat diakses dimanapun kita perlukan. Cara ambil data dapat dilakukan via metoda ''[[<code>split ()</code>|https://www.w3schools.com/jsref/jsref_split.asp]]'' seperti ini:
 
 ```js
 var primes = '5,2,1,0,7,3,1,0,13,5,1,0,17,0,1,1,19,1,1,1,23,2,1,1,29,2,...';
