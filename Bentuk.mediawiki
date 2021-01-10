@@ -141,8 +141,6 @@ Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 
 
 ===Pola===
 
-====Basis====
-
 Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang  berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat bahwa size filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]'' hanya 2.52 KB.
 
 ; 619 = 114th prime
@@ -350,6 +348,8 @@ const csvStringToArray = strData =>
 ```
 
 Kode ini bisa Anda gunakan pada Situs Web. Berikutnya kita bahas cara menempatkan kode pada ''[[Situs GitHub|https://github.com/chetabahana/chetabahana.github.io/wiki/Situs-GitHub]]'' dengan menggunakan ''[[javascript|https://github.com/chetabahana/skema/tree/gh-pages/js/draw.js#L251]]''.
+
+====Basis====
 
 ====Frame====
 
