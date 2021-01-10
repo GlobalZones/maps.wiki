@@ -171,11 +171,11 @@ Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angk
      |--- 2¨ --|
 ```
 
-Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Dari pasangan ''5 dan 7'' saya setel '''12 repository utama''' ditunjang oleh '''102 lainnya'''.
+Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Dari pasangan ''5 dan 7'' saya setel '''12 repository utama''' ditunjang oleh '''102 lainnya'''. Berikut saya uraikan detilnya.
 
 ====Basis====
 
-Berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang  berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat bahwa size filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]'' hanya 2.52 KB.
+Di bawah ini adalah daftar bilangan² prima sampai nilai 1000 yang  berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]''. Anda bisa lihat bahwa size filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]'' hanya 2.52 KB.
 
 ; 619 = 114th prime
 
