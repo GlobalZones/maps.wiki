@@ -806,7 +806,7 @@ Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.gi
 
 ; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
 
-[[<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>|https://chetabahana.github.io/feed.json]]
+[[<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
 
 Anda lihat di array pertama kita masukan formasi dari 12 repository utama. Ouputnya muncul di angka enam (6) berupa replikasi yang kemudian kita visualisaikan berupa diagram².
 
