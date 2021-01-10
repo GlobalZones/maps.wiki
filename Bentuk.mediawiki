@@ -27,6 +27,39 @@ __TOC__
 
 [[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>]]
 
+Angka prima pertama bukan angka satu (1) melainkan dua (2) dimana dia tepat memiliki polaritas di angka delapanbelas (18) maka setiap proses angka ini akan melibatkan angka enam (6).
+
+```json
+id: 2
+
+---+-----+-----+-----+-----+
+ 1 |{19} | 1   |{20} | 21  |-----------------------
+---+-----+-----+-----+-----+                       |
+ 2 | 18  | 21  | 39  | 60  |-----------------      |
+---+-----+-----+-----+-----+                 |     |
+ 3 | 63  | 40  | 103 |{143}|-----------      |     |
+---+-----+-----+-----+-----+           |     |     |
+ 4 | 37  | 104 | 141 | 245 |-----      |     |     |
+---+-----+-----+-----+-----+     |     |     |     |
+ 5 | 10  | 142 | 152 | 294 |-{10}|{13} |{12} |{12} |{18}
+---+-----+-----+-----+-----+     |     |     |     |
+ 6 | 24  | 153 |{177}| 332 |-----      |     |     |
+---+-----+-----+-----+-----+           |     |     |
+ 7 | 75  | 178 | 253 | 431 |-----------      |     |
+---+-----+-----+-----+-----+                 |     |
+ 8 | 30  | 254 | 284 | 538 |-----------------      |
+---+-----+-----+-----+-----+                       |
+ 9 | 1   | 285 | 286 |{571}|-----------------------
+===+=====+=====+=====+=====+
+45 |{277}|
+---+-----+
+
+Permutation:
+143 x 2 = 286
+143 = d(8), 286 = d(7)
+10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
+```
+
 ===Pola===
 
 Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
