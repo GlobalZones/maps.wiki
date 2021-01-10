@@ -81,7 +81,7 @@ Dengan demikian pola input ini terjadi dari proses angka '''2 dan 3''' ke angka 
 
 ===Pola===
 
-Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu proses pola angka enam (6) akan ditrigger oleh angka prima terkecil yang memunculkan polaritas ini.
+Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu proses pola angka enam (6) akan ditrigger angka dua (2) prima terkecil yang memunculkan polaritas 18.
 
 ; 61 = 18th prime
 
