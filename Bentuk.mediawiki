@@ -121,7 +121,7 @@ Karenanya event '''0 ke 1''' terjadi dari putaran '''18 ke 19'''. Dari semua ref
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
-Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' berujung 6x19 di angka 114. Angka² yang keluar lingkup 18 saya tandai warna merah.
+Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' sehingga berujung 6x19 di angka 114. Angka² yang keluar lingkup 18 saya tandai warna merah.
 
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
