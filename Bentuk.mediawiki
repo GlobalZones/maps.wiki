@@ -181,7 +181,7 @@ Berikut saya uraikan detilnya.
 
 ====Basis====
 
-Seperti sudah dibahas, proses angka 61 terjadi dari angka 18 dimana setiap adanya proses palindrome berlaku simetri pada angka '''3,6,9''' yang berjumlah delapan belas (18).
+Seperti sudah dibahas, proses angka 61 terjadi dari angka 18 dimana setiap proses palindrome berlaku simetri pada angka '''3,6,9''' yang berjumlah delapan belas (18).
 
 ; 3 x 9 = 3³ = 27 mirror 72
 
