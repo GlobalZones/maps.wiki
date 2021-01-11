@@ -754,6 +754,8 @@ True Prime Pairs:
                     Δ                 Δ                 Δ       
 ```
 
+[[https://user-images.githubusercontent.com/36441664/104137860-808e9e80-53d2-11eb-944c-ee8fd0b37504.png]]
+
 ; 73 » 7 x 3 = 21 = d(3)
 
 ```json
