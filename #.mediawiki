@@ -941,34 +941,6 @@ Berikutnya saya uraikan cara merealisasikan koneksi ini.
 
 ==Realisasi==
 
-[[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/104076594-1ac2db00-5249-11eb-900d-b2008dbb3642.jpg>]]
-
-[[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/104076489-cddf0480-5248-11eb-8cc0-e89103271f54.jpg>]]
-
-[[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/104076488-ccadd780-5248-11eb-837d-0b2a576cbfb3.jpg>]]
-
-[[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/86006504-41a18880-ba40-11ea-974c-12883aba9348.gif>]]
-
-[[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/100797238-674e1600-3454-11eb-8f03-826286068796.gif>]]
-
-[[#|<img width=300 src=https://user-images.githubusercontent.com/36441664/73613129-23686580-4625-11ea-9f19-5588a3c33e80.gif>]]
-
-[[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg>]]
-
-Dengan demikian untuk tahu jika bilangan prima ada batas atau tidak maka itu sama saja dengan pertanyaan apakah alam semesta ini berbatas atau tidak sedangkan dia itu terus melebar.
-
-[[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/104078053-c6225e80-524e-11eb-9842-c24f11edb219.jpg>]]
-
-Femomena yang sudah diketahui adalah bahwasanya alam semesta ini ada sentralnya. Dia akan menelan atau melempar balik apapun yang menuju kepadanya termasuk cahaya.
-
-[[#|<img width=600 src=https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif>]]
-
-Nah sekarang bagaimana pendapat Anda dengan gambar yang sering berulang saya munculkan dengan tanda panah merah untuk ditelan menuju sentral seperti berikut ini.
-
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#node]]
-
-Jadi yang menjadi batas patokan sebenarnya adalah titik sentral yang berwujud seperti black hole ini. Berikut akan saya uraikan korelasi dengan topik yang sedang dibahas.
-
 ===Korelasi===
 
 Seperti yang sudah dijelaskan sebelumnya proses angka '''2 dan 6''' ini dilakukan via skema [[expansi|https://github.com/chetabahana/core/wiki/%23#Skema]] dari angka dua (2) terhadap angka prima ke-2 yaitu angka tiga (3) ke angka '''delapan (8)'''.
