@@ -181,6 +181,8 @@ Berikut saya uraikan detilnya.
 
 ====Basis====
 
+; 114 - 19 = 95
+
 ```json
 True Prime Vektors ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
@@ -277,6 +279,8 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 ```
 
 ====Frame====
+
+; d(95) = 14
 
 ```json
 True Prime Vektors ζ(s):
