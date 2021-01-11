@@ -181,7 +181,7 @@ Berikut saya uraikan detilnya.
 
 ====Basis====
 
-; 114 - 19 = 95
+; 114 - 19 = 95 = 19 x 5
 
 ```json
 True Prime Vektors ζ(s):
