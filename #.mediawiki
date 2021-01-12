@@ -71,6 +71,10 @@ id: 6
 ---+-----+-----+-----+-----+
 ```
 
+Cari sana-sini akhirnya saya temukan gambar ''[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]'' yang cocok menggambarkan bagaimana pertemuan dari '''dua (2)''' buah lingkaran yang membentuk bidang segi '''enam (6)''':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/91134745-0934c880-e6d8-11ea-8569-ef12bdc35dbe.gif>|https://en.wikipedia.org/wiki/Hexagon]]
+
 Angka prima pertama bukan angka satu (1) melainkan dua (2) dimana dia tepat memiliki polaritas di angka delapanbelas (18) maka setiap proses angka ini akan melibatkan angka enam (6).
 
 ```json
