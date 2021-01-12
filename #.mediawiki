@@ -689,7 +689,7 @@ Angka lain akan melakukan proses lain lagi. Jadi tiap angka akan berfungsi sesua
 ```
 
 
-``json
+```json
   #2  | - | 1   2   3   4 | 5   6   7   8    9   10  {11}|
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
  repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | ∑id = 84 - 85 (2x)
@@ -701,9 +701,8 @@ Angka lain akan melakukan proses lain lagi. Jadi tiap angka akan berfungsi sesua
 +-----+-----+                                             
 |  9‘ | 10‘ | {2¤}  ∑id = 89 - 90
 +-----+-----+     
-
-
 ```
+
 ====Umum====
 
 ```json
