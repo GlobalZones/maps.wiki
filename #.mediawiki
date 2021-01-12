@@ -556,7 +556,7 @@ Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewak
 
 ====Theory====
 
-Berikut ilustrasi dari Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada Bagan Sequence. Perhatikan bahwa '''156 ke 165''' adalah palindrom yang berlaku sebagai alur ''titik sentral''.
+Berikut ilustrasi dari Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada Bagan Sequence. Perhatikan bahwa '''156 ke 165''' adalah palindrom enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://chetabahana.github.io/feed.json]]
 
