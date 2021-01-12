@@ -661,8 +661,6 @@ Konsep yang dilakukan adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemu
                         - id 75 -
 ```
 
-Dari formasi ini Anda bisa lihat jika hal ini sulit dilakukan dengan rumus², kita hanya bergantung pada komposisi angka² yang dibentuk oleh [[prime hexagon|https://github.com/chetabahana/core/wiki/%23#Form]].
-
 ===Logics===
 
 ```json
@@ -758,6 +756,8 @@ Dari formasi ini Anda bisa lihat jika hal ini sulit dilakukan dengan rumus², ki
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
    1     1     1     1     1     1     1     1     1   
 ```
+
+Dari konfigurasi ini Anda bisa lihat jika hal ini sulit dilakukan dengan rumus², kita hanya bergantung pada komposisi angka² yang dibentuk oleh [[prime hexagon|https://github.com/chetabahana/core/wiki/%23#Form]].
 
 ===Pattern===
 
