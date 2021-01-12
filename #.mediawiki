@@ -574,18 +574,23 @@ Anda bisa analogikan ini sebagai pola pada inti atom terkecil. Dimana pola yang 
 
 ====Outline====
 
-; 4 + 7 = 11
+Proses in dan out akan ditrigger oleh angka '''2 dan 5''' ke 10 dimana palindrom sembilan (9) ke angka enam (6) akan bergeser di angka empat (4)
 
 ```json
-          |---- {4®} -----|------------ {7®} ------------|
-  #2  | - | 1   2   3   4 | 5   6   7   8    9   10   11 |
+              |---- {4®} -----|---------- {6®} ----------|
+  #2  | - | 0 | 1   2   3  {4}| 5   6   7   8    9   10  |
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | ∑id = 73 - 75 (3x)
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 | 12 | ∑id = 73 - 75 (3x)
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
        {7}
 ```
 
+Proses di angka ''tujuhpuluh empat (74)'' kemudian mengaktifkan angka dua (2) sehingga menggeser angka '''10 ke 11''' otomatis angka enam (6) sekarang menempati posisi ke lima (5).
+
+; 4 + 7 = 11
+
 ```json
+          |---- {4®} -----|------------ {7®} ------------|
   #2  | - | 1   2   3   4 | 5   6   7   8    9   10  {11}|
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
  repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | ∑id = 76 - 78 (3x)
