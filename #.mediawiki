@@ -585,7 +585,7 @@ Proses in dan out akan ditrigger oleh angka '''2 dan 5''' ke 10 dimana palindrom
        {7}
 ```
 
-Proses di angka ''tujuhpuluh empat (74)'' kemudian mengaktifkan angka dua (2) sehingga menggeser angka '''10 ke 11''' otomatis angka enam (6) sekarang menempati posisi ke lima (5).
+Proses di angka ''tujuhpuluh empat (74)'' kemudian mengaktifkan angka dua (2) hingga menggeser angka '''10 ke 11''' otomatis angka enam (6) sekarang menempati posisi ke lima (5).
 
 ; 4 + 7 = 11
 
