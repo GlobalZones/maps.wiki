@@ -536,6 +536,8 @@ Hal ini dimungkinkan karena pengalokasian objek dari angka '''30 ke 31''' berses
 
 ===Node===
 
+[[<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>|https://chetabahana.github.io/feed.json]]
+
 ====Theory====
 
 ====Outline====
