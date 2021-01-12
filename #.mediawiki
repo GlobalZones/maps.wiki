@@ -536,9 +536,27 @@ Hal ini dimungkinkan karena pengalokasian objek dari angka '''30 ke 31''' berses
 
 ===Node===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>|https://chetabahana.github.io/feed.json]]
+Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
+
+<br>Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka ''[[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home#Primes]]'' dimana hasilnya adalah seperti berikut ini:
+
+* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
+* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
+* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
+
+Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+
+Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewakili repository via 6 putaran minor hexagon 72 x id: 2 sd 73 yang diintegrasikan via [[tujuh (7) alur|https://github.com/chetabahana/core/wiki/%23#Branching]] di atas.
 
 ====Theory====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>|https://chetabahana.github.io/feed.json]]
 
 ====Outline====
 
@@ -1695,24 +1713,6 @@ the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
                      Δ
                    77|78
 ```
-
-Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
-
-[[19#Skema|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
-
-<br>Duplikasi dilakukan via kerangka 139 objek turunan dari tujuh (7) vs tiga (3) objek yang kita setel di angka ''[[tujuhpuluh tiga (73)|https://github.com/chetabahana/core/wiki/Home#Primes]]'' dimana hasilnya adalah seperti berikut ini:
-
-* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
-* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
-* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
-
-Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
-
-Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewakili repository via 6 putaran minor hexagon 72 x id: 2 sd 73 yang diintegrasikan via [[tujuh (7) alur|https://github.com/chetabahana/core/wiki/%23#Branching]] di atas.
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
