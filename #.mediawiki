@@ -697,10 +697,13 @@ Angka lain akan melakukan proses lain lagi. Jadi tiap angka akan berfungsi sesua
                                              
 
 
-   6x   6x
+   1     1
 +-----+-----+                                             
 |  9‘ | 10‘ | {2¤}  ∑id = 89 - 90
-+-----+-----+     
++-----+-----+-----+           
+| 11‘ | 12‘ | 13‘ | 3¤      
++-----+-----+-----+
+
 ```
 
 ====Umum====
