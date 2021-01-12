@@ -562,7 +562,7 @@ Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png>|https://chetabahana.github.io/feed.json]]
 
-<br>Filosofi dari titik sentral ini adalah bahwasanya proses bisa lain tapi polanya sama. Jadi yang lain adalah input dan output. Kenapa bisa sama? Karena mesinnya sama yaitu pola angka².
+<br>Asas ''[[Filosofi|]]'' titik sentral ini adalah bahwasanya proses bisa lain tapi polanya sama. Jadi yang lain adalah input dan output. Kenapa bisa sama? Karena mesinnya sama yaitu pola angka².
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pattern]]
 
