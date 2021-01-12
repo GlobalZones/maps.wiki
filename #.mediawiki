@@ -558,7 +558,7 @@ Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewak
 
 Berikut ilustrasi dari Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada Bagan Sequence. Perhatikan bahwa '''156 ke 165''' adalah palindrom dari enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
 
-[[<img src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://chetabahana.github.io/feed.json]]
+[[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png>|https://chetabahana.github.io/feed.json]]
 
 Filosofi dari titik sentral ini adalah bahwasanya proses bisa lain tapi polanya sama. Jadi yang lain adalah input dan output sedangkan polanya sama yaitu pola dari ''True Prime Pairs''.
 
