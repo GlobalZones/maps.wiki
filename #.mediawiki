@@ -574,7 +574,7 @@ Anda bisa analogikan ini sebagai pola pada inti atom terkecil. Dimana pola yang 
 
 ====Outline====
 
-Proses in dan out akan ditrigger oleh angka '''2 dan 5''' ke 10 dimana palindrom 3,6,9 menempatkan angka enam (6) akan di posisi ke angka empat (4).
+Proses in dan out akan ditrigger oleh angka '''2 dan 5''' ke 10 dimana palindrom 3,6,9 menempatkan angka enam (6) akan berada di posisi ke angka empat (4) sampai adanya unit di angka 19.
 
 ; 4 + 6 = 10 = d(73)
 
