@@ -560,7 +560,7 @@ Berikut ilustrasi dari Skema '''''[[in-out|https://github.com/chetabahana/chetab
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://chetabahana.github.io/feed.json]]
 
-Filosofi dari titik sentral ini adalah bahwasanya proses bisa lain tapi polanya sama. Jadi yang lain adalah input dan output sedangkan polanya sama.
+Filosofi dari titik sentral ini adalah bahwasanya proses bisa lain tapi polanya sama. Jadi yang lain adalah input dan output sedangkan polanya sama yaitu pola dari ''True Prime Pairs''.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pattern]]
 
