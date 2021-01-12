@@ -556,7 +556,7 @@ Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewak
 
 ====Theory====
 
-Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada Bagan Sequence dimana '''156 ke 165''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
+Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''156 ke 165''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
 
 ; 6 & 7 = 67 = 19th prime
 
