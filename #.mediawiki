@@ -574,7 +574,9 @@ Anda bisa analogikan ini sebagai pola pada inti atom terkecil. Dimana pola yang 
 
 ====Outline====
 
-Proses in dan out akan ditrigger oleh angka '''2 dan 5''' ke 10 dimana palindrom sembilan (9) ke angka enam (6) akan bergeser di angka empat (4)
+Proses in dan out akan ditrigger oleh angka '''2 dan 5''' ke 10 dimana palindrom 3,6,9 menempatkan angka enam (6) akan di posisi ke angka empat (4).
+
+; 4 + 6 = 10 = d(73)
 
 ```json
               |---- {4®} -----|---------- {6®} ----------|
@@ -587,7 +589,7 @@ Proses in dan out akan ditrigger oleh angka '''2 dan 5''' ke 10 dimana palindrom
 
 Proses di angka ''tujuhpuluh empat (74)'' kemudian mengaktifkan angka dua (2) hingga menggeser angka '''10 ke 11''' otomatis angka enam (6) sekarang menempati posisi ke lima (5).
 
-; 4 + 7 = 11
+; 4 + 7 = 11 = d(74)
 
 ```json
           |---- {4®} -----|------------ {7®} ------------|
