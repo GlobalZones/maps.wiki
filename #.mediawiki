@@ -425,7 +425,7 @@ Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran minor hexago
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
-Berikut ini saya tabulasikan angka berdasarkan tiga (3) kali enam (6) dari '''18 putaran''' polarisasi angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]]. Angka² yang keluar lingkup hexagon sentral saya tandai warna merah.
+Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' sehingga berujung 6x19 di angka '''114'''. Angka² yang keluar lingkup 18 saya tandai warna merah.
 
 ```json
 True Prime Pairs:
@@ -583,7 +583,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 
 ==Konsep==
 
-Setelah proses dari pasangan pertama ''True Prime Pairs'' yaitu 5 dan 7 kita masuk ke pasangan kedua 11 dan 13. Perhatikan jika di kolom 11 berisi 10 id yaitu dari '''76 sd 85'''.
+Setelah proses dari pasangan pertama ''True Prime Pairs'' yaitu 5 dan 7 kita masuk ke pasangan kedua '''11 dan 13'''. Perhatikan jika polarisasi di kolom 11 berisi 10 id yaitu dari '''76 sd 85'''.
 
 ```json
   3x    3x    5x
