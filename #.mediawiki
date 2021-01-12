@@ -593,7 +593,7 @@ Setelah proses dari pasangan pertama ''True Prime Pairs'' yaitu 5 dan 7 kita mas
    1     1     1
 ```
 
-Konsep yang dilakukan adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemudian angka 75 akan memilih sub unit ke '''7 dan 5''' yang id nya berjumlah 12 dan 13 digabung di '''10 ke 11''' x id.
+Konsep yang dilakukan adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemudian angka 75 akan memilih sub '''7 dan 5''' yang jumlah id nya 12 dan 13. Hasilnya digabung di '''10 ke 11''' format (3x,3x,5x).
 
 ```json
           |---- {4®} -----|------------ {7®} ------------|
