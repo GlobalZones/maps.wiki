@@ -592,6 +592,8 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
    1     1     1
 ```
 
+Konsep yang dilakukan disini adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemudian angka 75 akan memilih sub unit ke '''7 dan 5''' yang id nya berjumlah 12 dan 13.
+
 ```json
           |---- {4®} -----|------------ {7®} ------------|
   #2  | - | 1   2   3   4 | 5   6   7   8    9   10   11 |
