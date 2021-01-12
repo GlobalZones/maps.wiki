@@ -592,7 +592,7 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
    1     1     1
 ```
 
-Konsep yang dilakukan adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemudian angka 75 akan memilih sub unit ke '''7 dan 5''' yang id nya berjumlah 12 dan 13 tergabung di 10 ke 11.
+Konsep yang dilakukan adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemudian angka 75 akan memilih sub unit ke '''7 dan 5''' yang id nya berjumlah 12 dan 13 digabung di 10 ke 11.
 
 ```json
           |---- {4®} -----|------------ {7®} ------------|
@@ -660,6 +660,7 @@ Konsep yang dilakukan adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemu
                         - id 75 -
 ```
 
+Dari formasi ini Anda bisa lihat jika hal ini sulit dilakukan dengan rumus², kita hanya bergantung pada komposisi angka² yang dibentuk oleh prime hexagon.
 
 ===Logics===
 
