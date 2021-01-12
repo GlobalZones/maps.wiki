@@ -757,7 +757,7 @@ Konsep yang dilakukan adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemu
    1     1     1     1     1     1     1     1     1   
 ```
 
-Dari konfigurasi ini Anda bisa lihat jika hal ini sulit dilakukan dengan rumus² yang umum dipakai, kita hanya bergantung pada komposisi angka² yang dibentuk oleh [[prime hexagon|https://github.com/chetabahana/core/wiki/%23#Form]].
+Dari konfigurasi yang diuraikan di atas ini Anda bisa lihat jika pada prosesnya kita hanya bergantung pada komposisi angka² yang dibentuk oleh [[prime hexagon|https://github.com/chetabahana/core/wiki/%23#Form]].
 
 ===Pattern===
 
