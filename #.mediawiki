@@ -536,7 +536,7 @@ Hal ini dimungkinkan karena pengalokasian objek dari angka '''30 ke 31''' berses
 
 ===Node===
 
-Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+Secara ''[[https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
 
 ; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
 
@@ -555,6 +555,8 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 Pada bagan ini id: 1 kita tempatkan sebagai kotak judul, 12 kotak masing² mewakili repository via 6 putaran minor hexagon 72 x id: 2 sd 73 yang diintegrasikan via [[tujuh (7) alur|https://github.com/chetabahana/core/wiki/%23#Branching]] di atas.
 
 ====Theory====
+
+Berikut ilustrasi dari Skema '''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''' yang diterakan pada Bagan Sequenve. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://chetabahana.github.io/feed.json]]
 
