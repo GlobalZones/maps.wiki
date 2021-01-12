@@ -673,7 +673,7 @@ Konsep yang dilakukan adalah '''diatas 74 ada 19''' yang sudah berupa unit. Kemu
                         - id 75 -
 ```
 
-Anda bisa lihat bahwa disini angka ''[[tujuhpuluh empat (74)]]'' ambil input dari angka ''[[19#Pola|sembilan belas]]'' sedangkan ''[[75#Pola|tujuhpuluh lima (75)]]'' memilah data dari angka ''[[73#Pola|tujuhpuluh tiga (73)]]''. 
+Anda bisa lihat bahwa disini angka ''[[tujuhpuluh empat (74)]]'' ambil input dari ''[[19#Pola|sembilan belas (19)]]'' sedangkan ''[[75#Pola|tujuhpuluh lima (75)]]'' memilah data dari angka ''[[73#Pola|tujuhpuluh tiga (73)]]''. 
 
 Angka lain akan melakukan proses lain lagi. Jadi tiap angka akan berfungsi sesuai propertinya masing². Untuk detilnya kita bahas terpisah pada halaman angka² terkait.
 
