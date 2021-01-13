@@ -566,11 +566,20 @@ Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png>|https://chetabahana.github.io/feed.json]]
 
-<br>Asas ''[[Filosofi|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Prinsip]]'' titik sentral ini adalah bahwasanya proses bisa lain tapi polanya sama. Jadi yang lain adalah input dan output. Kenapa bisa sama? Karena mesinnya sama yaitu pola angka².
+<br>Anda bisa analogikan ini sebagai pola pada inti atom terkecil. Dimana pola yang sama ada pada titik sentral galaxy dari alam semesta yang kita huni yang disebut dengan istilah ''[[Black Hole|https://en.m.wikipedia.org/wiki/Black_hole#Properties_and_structure]]''.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pattern]]
 
-Anda bisa analogikan ini sebagai pola pada inti atom terkecil. Dimana pola yang sama ada pada titik sentral galaxy dari alam semesta yang kita huni yang disebut dengan istilah ''[[Black Hole|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pattern]]''.
+Asas ''[[Filosofi|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Prinsip]]'' titik sentral ini adalah bahwasanya proses bisa lain tapi polanya sama. Jadi yang lain adalah input dan output. Kenapa bisa sama? Karena mesinnya sama yaitu pola angka².
+
+''<blockquote>
+The no-hair conjecture postulates that, once it achieves a stable condition after formation, a black hole has only three independent physical properties: mass, charge, and angular momentum; the black hole is otherwise featureless. If the conjecture is true, any two black holes that share the same values for these properties, or parameters, are '''indistinguishable from one another'''. The degree to which the conjecture is true for real black holes under the laws of modern physics, is currently an '''unsolved problem'''.
+</blockquote>''
+
+Terjemahannya adalah seperti ini:
+
+''<blockquote>
+Dugaan no-hair postulat bahwa, setelah mencapai kondisi stabil setelah pembentukan, sebuah lubang hitam hanya memiliki tiga sifat independen fisik: massa, muatan, dan momentum sudut ; lubang hitam sebaliknya tidak memiliki fitur. Jika dugaannya benar, dua lubang hitam yang memiliki nilai yang sama untuk properti, atau parameter ini, '''tidak dapat dibedakan satu sama lain'''. Sejauh mana dugaan tersebut benar untuk lubang hitam nyata di bawah hukum fisika modern, saat ini merupakan masalah yang '''belum terpecahkan'''</blockquote>''
 
 ====Outline====
 
